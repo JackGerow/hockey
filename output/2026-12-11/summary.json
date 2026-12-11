@@ -18,7 +18,7 @@
         "name": "Red Wings"
       },
       "sims": 100000,
-      "home_win_prob": 0.4841,
+      "home_win_prob": 0.4821,
       "mean_score": [
         3.3,
         3.2
@@ -35,7 +35,7 @@
         3,
         2
       ],
-      "mode_count": 6361,
+      "mode_count": 6334,
       "video": "output/2026-12-11/NYR_at_DET/score_sims.csv",
       "players": [
         {
@@ -47,9 +47,9 @@
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482157.png",
           "minutes": 15.4,
-          "goals": 0.34,
+          "goals": 0.35,
           "assists": 0.07,
-          "points": 0.4,
+          "points": 0.41,
           "sog": 2.1,
           "hits": 7.3,
           "blocks": 0.6
@@ -63,10 +63,10 @@
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476468.png",
           "minutes": 16.0,
-          "goals": 0.37,
-          "assists": 0.63,
-          "points": 1.01,
-          "sog": 2.2,
+          "goals": 0.38,
+          "assists": 0.64,
+          "points": 1.03,
+          "sog": 2.3,
           "hits": 1.1,
           "blocks": 0.8
         },
@@ -78,7 +78,7 @@
           "position": "R",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8475765.png",
-          "minutes": 14.3,
+          "minutes": 14.4,
           "goals": 0.06,
           "assists": 0.01,
           "points": 0.06,
@@ -99,7 +99,7 @@
           "assists": 0.05,
           "points": 0.29,
           "sog": 2.0,
-          "hits": 4.7,
+          "hits": 4.6,
           "blocks": 1.3
         },
         {
@@ -112,8 +112,8 @@
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476459.png",
           "minutes": 17.9,
           "goals": 0.27,
-          "assists": 0.43,
-          "points": 0.7,
+          "assists": 0.44,
+          "points": 0.71,
           "sog": 1.8,
           "hits": 2.5,
           "blocks": 1.6
@@ -127,10 +127,10 @@
           "starter": 1,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482109.png",
           "minutes": 16.7,
-          "goals": 0.27,
-          "assists": 0.44,
-          "points": 0.72,
-          "sog": 2.3,
+          "goals": 0.28,
+          "assists": 0.45,
+          "points": 0.73,
+          "sog": 2.4,
           "hits": 2.5,
           "blocks": 0.8
         },
@@ -142,10 +142,10 @@
           "position": "C",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8484136.png",
-          "minutes": 13.1,
+          "minutes": 13.0,
           "goals": 0.27,
-          "assists": 0.1,
-          "points": 0.36,
+          "assists": 0.07,
+          "points": 0.35,
           "sog": 2.4,
           "hits": 0.3,
           "blocks": 2.4
@@ -158,13 +158,13 @@
           "position": "C",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8480802.png",
-          "minutes": 12.1,
-          "goals": 0.2,
-          "assists": 0.1,
-          "points": 0.3,
-          "sog": 1.8,
-          "hits": 0.2,
-          "blocks": 0.1
+          "minutes": 15.4,
+          "goals": 0.16,
+          "assists": 0.18,
+          "points": 0.33,
+          "sog": 1.4,
+          "hits": 0.3,
+          "blocks": 0.2
         },
         {
           "team": "NYR",
@@ -174,10 +174,10 @@
           "position": "R",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482877.png",
-          "minutes": 12.3,
+          "minutes": 12.2,
           "goals": 0.04,
-          "assists": 0.22,
-          "points": 0.25,
+          "assists": 0.18,
+          "points": 0.21,
           "sog": 0.3,
           "hits": 5.5,
           "blocks": 0.8
@@ -191,7 +191,7 @@
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8477320.png",
           "minutes": 10.4,
-          "goals": 0.14,
+          "goals": 0.15,
           "assists": 0.0,
           "points": 0.15,
           "sog": 1.4,
@@ -207,9 +207,9 @@
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8483690.png",
           "minutes": 12.7,
-          "goals": 0.05,
-          "assists": 0.21,
-          "points": 0.26,
+          "goals": 0.06,
+          "assists": 0.22,
+          "points": 0.27,
           "sog": 0.5,
           "hits": 3.8,
           "blocks": 1.1
@@ -240,7 +240,7 @@
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8478882.png",
           "minutes": 18.9,
           "goals": 0.13,
-          "assists": 0.09,
+          "assists": 0.08,
           "points": 0.22,
           "sog": 1.4,
           "hits": 1.5,
@@ -255,9 +255,9 @@
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479323.png",
           "minutes": 20.8,
-          "goals": 0.14,
-          "assists": 0.8,
-          "points": 0.95,
+          "goals": 0.15,
+          "assists": 0.79,
+          "points": 0.94,
           "sog": 0.9,
           "hits": 1.0,
           "blocks": 3.2
@@ -272,8 +272,8 @@
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8477969.png",
           "minutes": 21.1,
           "goals": 0.03,
-          "assists": 0.23,
-          "points": 0.26,
+          "assists": 0.22,
+          "points": 0.25,
           "sog": 0.2,
           "hits": 2.5,
           "blocks": 4.0
@@ -288,8 +288,8 @@
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8480434.png",
           "minutes": 21.2,
           "goals": 0.26,
-          "assists": 0.29,
-          "points": 0.56,
+          "assists": 0.28,
+          "points": 0.55,
           "sog": 2.1,
           "hits": 1.8,
           "blocks": 2.3
@@ -303,8 +303,8 @@
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482666.png",
           "minutes": 14.1,
-          "goals": 0.15,
-          "assists": 0.19,
+          "goals": 0.16,
+          "assists": 0.18,
           "points": 0.34,
           "sog": 1.6,
           "hits": 1.4,
@@ -319,9 +319,9 @@
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8481525.png",
           "minutes": 14.5,
-          "goals": 0.08,
+          "goals": 0.09,
           "assists": 0.01,
-          "points": 0.09,
+          "points": 0.1,
           "sog": 0.8,
           "hits": 2.2,
           "blocks": 1.4
@@ -341,9 +341,9 @@
           "sog": 0,
           "hits": 0,
           "blocks": 0,
-          "saves": 23.9,
+          "saves": 24.0,
           "shots_against": 27.0,
-          "goals_against": 3.02
+          "goals_against": 3.03
         },
         {
           "team": "DET",
@@ -404,7 +404,7 @@
           "minutes": 15.7,
           "goals": 0.36,
           "assists": 0.15,
-          "points": 0.5,
+          "points": 0.51,
           "sog": 3.1,
           "hits": 1.4,
           "blocks": 0.8
@@ -439,7 +439,7 @@
           "points": 0.96,
           "sog": 1.6,
           "hits": 0.6,
-          "blocks": 1.1
+          "blocks": 1.0
         },
         {
           "team": "DET",
@@ -514,7 +514,7 @@
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8478434.png",
           "minutes": 8.2,
-          "goals": 0.06,
+          "goals": 0.07,
           "assists": 0.03,
           "points": 0.1,
           "sog": 0.5,
@@ -547,8 +547,8 @@
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8481542.png",
           "minutes": 23.8,
           "goals": 0.3,
-          "assists": 0.53,
-          "points": 0.84,
+          "assists": 0.54,
+          "points": 0.83,
           "sog": 2.8,
           "hits": 2.9,
           "blocks": 3.7
@@ -594,7 +594,7 @@
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8481607.png",
           "minutes": 18.2,
-          "goals": 0.09,
+          "goals": 0.1,
           "assists": 0.16,
           "points": 0.26,
           "sog": 0.9,
@@ -650,63 +650,60 @@
           "blocks": 0,
           "saves": 21.4,
           "shots_against": 24.5,
-          "goals_against": 3.12
+          "goals_against": 3.14
         }
       ],
       "goals": [
         {
           "period": 1,
-          "clock": "16:46",
+          "clock": "11:29",
           "team": "NYR",
-          "scorer": "Alexis Lafreni\u00e8re",
+          "scorer": "Tye Kartye",
           "assists": [
-            "Adam Fox"
-          ],
-          "kind": "PP"
-        },
-        {
-          "period": 1,
-          "clock": "13:25",
-          "team": "NYR",
-          "scorer": "Max Sasson",
-          "assists": [
-            "Scott Morrow",
-            "Jaroslav Chmelar"
+            "Mika Zibanejad"
           ],
           "kind": "ES"
         },
         {
           "period": 1,
-          "clock": "00:42",
+          "clock": "10:28",
           "team": "DET",
-          "scorer": "Albert Johansson",
+          "scorer": "Moritz Seider",
           "assists": [
             "J.T. Compher",
-            "Michael Brandsegg-Nyg\u00e5rd"
+            "Ben Chiarot"
           ],
           "kind": "ES"
         },
         {
           "period": 2,
-          "clock": "09:17",
-          "team": "DET",
-          "scorer": "Alex DeBrincat",
-          "assists": [
-            "Viktor Arvidsson",
-            "Anton Johansson"
-          ],
-          "kind": "ES"
-        },
-        {
-          "period": 2,
-          "clock": "05:34",
+          "clock": "15:27",
           "team": "NYR",
-          "scorer": "Alexis Lafreni\u00e8re",
+          "scorer": "Anton Blidh",
           "assists": [
-            "Tye Kartye",
-            "Adam Fox"
+            "Noah Laba",
+            "Scott Morrow"
           ],
           "kind": "ES"
+        },
+        {
+          "period": 2,
+          "clock": "06:12",
+          "team": "DET",
+          "scorer": "Simon Edvinsson",
+          "assists": [
+            "Andrew Copp",
+            "Lucas Raymond"
+          ],
+          "kind": "ES"
+        },
+        {
+          "period": 5,
+          "clock": "SO",
+          "team": "NYR",
+          "scorer": "Shootout",
+          "assists": [],
+          "kind": "SO"
         }
       ],
       "lineup_source": "nhl-projections"
@@ -727,7 +724,7 @@
         "name": "Flyers"
       },
       "sims": 100000,
-      "home_win_prob": 0.4998,
+      "home_win_prob": 0.4945,
       "mean_score": [
         3.3,
         3.3
@@ -744,7 +741,7 @@
         3,
         2
       ],
-      "mode_count": 6178,
+      "mode_count": 6186,
       "video": "output/2026-12-11/CGY_at_PHI/score_sims.csv",
       "players": [
         {
@@ -755,13 +752,13 @@
           "position": "L",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8480797.png",
-          "minutes": 16.1,
-          "goals": 0.29,
+          "minutes": 16.4,
+          "goals": 0.3,
           "assists": 0.27,
-          "points": 0.56,
+          "points": 0.57,
           "sog": 2.5,
-          "hits": 1.3,
-          "blocks": 2.0
+          "hits": 1.4,
+          "blocks": 2.1
         },
         {
           "team": "CGY",
@@ -771,13 +768,13 @@
           "position": "C",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8480028.png",
-          "minutes": 14.0,
-          "goals": 0.22,
-          "assists": 0.12,
-          "points": 0.34,
-          "sog": 1.5,
-          "hits": 1.9,
-          "blocks": 1.5
+          "minutes": 14.3,
+          "goals": 0.14,
+          "assists": 0.08,
+          "points": 0.23,
+          "sog": 1.0,
+          "hits": 2.0,
+          "blocks": 1.6
         },
         {
           "team": "CGY",
@@ -787,10 +784,10 @@
           "position": "R",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8482679.png",
-          "minutes": 14.0,
+          "minutes": 14.3,
           "goals": 0.19,
-          "assists": 0.21,
-          "points": 0.4,
+          "assists": 0.22,
+          "points": 0.41,
           "sog": 1.6,
           "hits": 0.2,
           "blocks": 0.4
@@ -803,13 +800,13 @@
           "position": "C",
           "starter": 1,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8482209.png",
-          "minutes": 13.2,
-          "goals": 0.18,
-          "assists": 0.11,
-          "points": 0.29,
-          "sog": 1.6,
-          "hits": 0.3,
-          "blocks": 0.1
+          "minutes": 15.0,
+          "goals": 0.26,
+          "assists": 0.01,
+          "points": 0.26,
+          "sog": 1.7,
+          "hits": 0.4,
+          "blocks": 1.5
         },
         {
           "team": "CGY",
@@ -819,13 +816,13 @@
           "position": "C",
           "starter": 1,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8474150.png",
-          "minutes": 16.1,
-          "goals": 0.31,
-          "assists": 0.27,
-          "points": 0.58,
-          "sog": 3.1,
-          "hits": 0.5,
-          "blocks": 1.0
+          "minutes": 15.2,
+          "goals": 0.29,
+          "assists": 0.28,
+          "points": 0.57,
+          "sog": 2.8,
+          "hits": 0.4,
+          "blocks": 0.9
         },
         {
           "team": "CGY",
@@ -835,13 +832,13 @@
           "position": "C",
           "starter": 1,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481068.png",
-          "minutes": 17.0,
-          "goals": 0.16,
-          "assists": 0.14,
-          "points": 0.3,
-          "sog": 1.2,
+          "minutes": 16.1,
+          "goals": 0.15,
+          "assists": 0.15,
+          "points": 0.29,
+          "sog": 1.1,
           "hits": 0.2,
-          "blocks": 1.8
+          "blocks": 1.7
         },
         {
           "team": "CGY",
@@ -851,10 +848,10 @@
           "position": "R",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8484860.png",
-          "minutes": 13.9,
-          "goals": 0.2,
-          "assists": 0.32,
-          "points": 0.52,
+          "minutes": 14.2,
+          "goals": 0.21,
+          "assists": 0.33,
+          "points": 0.55,
           "sog": 1.8,
           "hits": 0.2,
           "blocks": 1.3
@@ -867,12 +864,12 @@
           "position": "C",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481028.png",
-          "minutes": 12.8,
+          "minutes": 13.2,
           "goals": 0.16,
           "assists": 0.07,
           "points": 0.23,
-          "sog": 1.2,
-          "hits": 10.7,
+          "sog": 1.3,
+          "hits": 11.0,
           "blocks": 0.5
         },
         {
@@ -883,10 +880,10 @@
           "position": "C",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8476458.png",
-          "minutes": 12.7,
+          "minutes": 13.0,
           "goals": 0.1,
           "assists": 0.21,
-          "points": 0.31,
+          "points": 0.32,
           "sog": 0.9,
           "hits": 0.3,
           "blocks": 0.8
@@ -899,12 +896,12 @@
           "position": "R",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8484958.png",
-          "minutes": 11.0,
-          "goals": 0.18,
+          "minutes": 11.3,
+          "goals": 0.19,
           "assists": 0.13,
-          "points": 0.31,
+          "points": 0.32,
           "sog": 1.5,
-          "hits": 4.8,
+          "hits": 4.9,
           "blocks": 1.3
         },
         {
@@ -915,13 +912,13 @@
           "position": "C",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8484154.png",
-          "minutes": 11.6,
+          "minutes": 11.9,
           "goals": 0.12,
           "assists": 0.11,
           "points": 0.23,
           "sog": 1.1,
           "hits": 3.7,
-          "blocks": 1.7
+          "blocks": 1.8
         },
         {
           "team": "CGY",
@@ -931,12 +928,12 @@
           "position": "R",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8483609.png",
-          "minutes": 11.7,
+          "minutes": 12.0,
           "goals": 0.18,
-          "assists": 0.12,
-          "points": 0.3,
+          "assists": 0.13,
+          "points": 0.31,
           "sog": 2.0,
-          "hits": 6.5,
+          "hits": 6.7,
           "blocks": 1.2
         },
         {
@@ -948,10 +945,10 @@
           "starter": 1,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8478136.png",
           "minutes": 19.3,
-          "goals": 0.13,
-          "assists": 0.44,
-          "points": 0.57,
-          "sog": 1.0,
+          "goals": 0.12,
+          "assists": 0.45,
+          "points": 0.58,
+          "sog": 0.9,
           "hits": 2.2,
           "blocks": 2.5
         },
@@ -964,9 +961,9 @@
           "starter": 1,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8480727.png",
           "minutes": 19.8,
-          "goals": 0.11,
+          "goals": 0.12,
           "assists": 0.1,
-          "points": 0.21,
+          "points": 0.22,
           "sog": 1.2,
           "hits": 2.4,
           "blocks": 3.0
@@ -982,9 +979,9 @@
           "minutes": 16.7,
           "goals": 0.06,
           "assists": 0.07,
-          "points": 0.12,
+          "points": 0.13,
           "sog": 0.5,
-          "hits": 1.4,
+          "hits": 1.5,
           "blocks": 3.1
         },
         {
@@ -996,9 +993,9 @@
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8483495.png",
           "minutes": 16.9,
-          "goals": 0.3,
-          "assists": 0.47,
-          "points": 0.77,
+          "goals": 0.29,
+          "assists": 0.5,
+          "points": 0.79,
           "sog": 2.2,
           "hits": 0.3,
           "blocks": 2.4
@@ -1029,8 +1026,8 @@
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8484768.png",
           "minutes": 17.6,
           "goals": 0.15,
-          "assists": 0.48,
-          "points": 0.62,
+          "assists": 0.5,
+          "points": 0.64,
           "sog": 1.1,
           "hits": 0.0,
           "blocks": 2.4
@@ -1052,7 +1049,7 @@
           "blocks": 0,
           "saves": 24.0,
           "shots_against": 27.2,
-          "goals_against": 3.19
+          "goals_against": 3.16
         },
         {
           "team": "PHI",
@@ -1064,9 +1061,9 @@
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8478439.png",
           "minutes": 16.4,
           "goals": 0.23,
-          "assists": 0.23,
+          "assists": 0.22,
           "points": 0.46,
-          "sog": 1.9,
+          "sog": 2.0,
           "hits": 7.9,
           "blocks": 0.7
         },
@@ -1080,9 +1077,9 @@
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8480220.png",
           "minutes": 15.8,
           "goals": 0.14,
-          "assists": 0.21,
-          "points": 0.35,
-          "sog": 1.2,
+          "assists": 0.2,
+          "points": 0.34,
+          "sog": 1.3,
           "hits": 3.3,
           "blocks": 0.6
         },
@@ -1095,9 +1092,9 @@
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484387.png",
           "minutes": 17.1,
-          "goals": 0.31,
-          "assists": 0.45,
-          "points": 0.76,
+          "goals": 0.32,
+          "assists": 0.43,
+          "points": 0.75,
           "sog": 2.2,
           "hits": 0.7,
           "blocks": 1.1
@@ -1112,9 +1109,9 @@
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8483787.png",
           "minutes": 12.7,
           "goals": 0.12,
-          "assists": 0.05,
-          "points": 0.17,
-          "sog": 0.9,
+          "assists": 0.04,
+          "points": 0.16,
+          "sog": 0.8,
           "hits": 1.6,
           "blocks": 1.4
         },
@@ -1127,10 +1124,10 @@
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484142.png",
           "minutes": 15.4,
-          "goals": 0.34,
-          "assists": 0.67,
-          "points": 1.01,
-          "sog": 2.8,
+          "goals": 0.33,
+          "assists": 0.63,
+          "points": 0.96,
+          "sog": 2.7,
           "hits": 2.1,
           "blocks": 0.6
         },
@@ -1143,10 +1140,10 @@
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482159.png",
           "minutes": 15.8,
-          "goals": 0.2,
-          "assists": 0.28,
-          "points": 0.47,
-          "sog": 2.3,
+          "goals": 0.19,
+          "assists": 0.25,
+          "points": 0.45,
+          "sog": 2.2,
           "hits": 7.5,
           "blocks": 0.6
         },
@@ -1162,7 +1159,7 @@
           "goals": 0.17,
           "assists": 0.12,
           "points": 0.29,
-          "sog": 1.1,
+          "sog": 1.2,
           "hits": 1.5,
           "blocks": 1.0
         },
@@ -1176,9 +1173,9 @@
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8477989.png",
           "minutes": 17.6,
           "goals": 0.11,
-          "assists": 0.19,
-          "points": 0.3,
-          "sog": 0.9,
+          "assists": 0.18,
+          "points": 0.29,
+          "sog": 1.0,
           "hits": 2.3,
           "blocks": 0.7
         },
@@ -1207,10 +1204,10 @@
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8478047.png",
           "minutes": 12.3,
-          "goals": 0.28,
+          "goals": 0.3,
           "assists": 0.15,
-          "points": 0.42,
-          "sog": 2.3,
+          "points": 0.45,
+          "sog": 2.5,
           "hits": 1.9,
           "blocks": 0.9
         },
@@ -1223,10 +1220,10 @@
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8476461.png",
           "minutes": 14.1,
-          "goals": 0.07,
+          "goals": 0.08,
           "assists": 0.17,
-          "points": 0.24,
-          "sog": 0.7,
+          "points": 0.25,
+          "sog": 0.8,
           "hits": 2.9,
           "blocks": 0.6
         },
@@ -1239,9 +1236,9 @@
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8478569.png",
           "minutes": 13.8,
-          "goals": 0.05,
-          "assists": 0.22,
-          "points": 0.27,
+          "goals": 0.06,
+          "assists": 0.23,
+          "points": 0.28,
           "sog": 0.5,
           "hits": 5.3,
           "blocks": 3.1
@@ -1254,13 +1251,13 @@
           "position": "D",
           "starter": 1,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8477948.png",
-          "minutes": 23.7,
-          "goals": 0.13,
-          "assists": 0.17,
-          "points": 0.3,
-          "sog": 1.4,
+          "minutes": 24.2,
+          "goals": 0.14,
+          "assists": 0.18,
+          "points": 0.32,
+          "sog": 1.5,
           "hits": 0.9,
-          "blocks": 2.6
+          "blocks": 2.7
         },
         {
           "team": "PHI",
@@ -1270,13 +1267,13 @@
           "position": "D",
           "starter": 1,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8477499.png",
-          "minutes": 21.5,
-          "goals": 0.24,
-          "assists": 0.08,
-          "points": 0.32,
-          "sog": 2.5,
-          "hits": 3.7,
-          "blocks": 2.3
+          "minutes": 22.0,
+          "goals": 0.26,
+          "assists": 0.09,
+          "points": 0.35,
+          "sog": 2.7,
+          "hits": 3.8,
+          "blocks": 2.4
         },
         {
           "team": "PHI",
@@ -1286,12 +1283,12 @@
           "position": "D",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8481546.png",
-          "minutes": 22.0,
-          "goals": 0.25,
-          "assists": 0.1,
-          "points": 0.35,
-          "sog": 2.1,
-          "hits": 1.9,
+          "minutes": 22.5,
+          "goals": 0.13,
+          "assists": 0.06,
+          "points": 0.18,
+          "sog": 1.3,
+          "hits": 2.0,
           "blocks": 3.7
         },
         {
@@ -1302,13 +1299,13 @@
           "position": "D",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482142.png",
-          "minutes": 22.4,
+          "minutes": 22.9,
           "goals": 0.19,
-          "assists": 0.49,
-          "points": 0.68,
+          "assists": 0.5,
+          "points": 0.69,
           "sog": 1.3,
           "hits": 0.5,
-          "blocks": 3.1
+          "blocks": 3.2
         },
         {
           "team": "PHI",
@@ -1318,13 +1315,13 @@
           "position": "D",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8476372.png",
-          "minutes": 15.3,
+          "minutes": 14.3,
           "goals": 0.07,
-          "assists": 0.13,
-          "points": 0.2,
+          "assists": 0.1,
+          "points": 0.16,
           "sog": 0.7,
-          "hits": 2.8,
-          "blocks": 4.2
+          "hits": 2.6,
+          "blocks": 4.0
         },
         {
           "team": "PHI",
@@ -1334,13 +1331,13 @@
           "position": "D",
           "starter": 0,
           "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8483460.png",
-          "minutes": 13.2,
-          "goals": 0.18,
-          "assists": 0.04,
-          "points": 0.22,
-          "sog": 1.6,
-          "hits": 0.4,
-          "blocks": 0.5
+          "minutes": 14.3,
+          "goals": 0.22,
+          "assists": 0.15,
+          "points": 0.37,
+          "sog": 1.7,
+          "hits": 1.4,
+          "blocks": 1.4
         },
         {
           "team": "PHI",
@@ -1357,66 +1354,63 @@
           "sog": 0,
           "hits": 0,
           "blocks": 0,
-          "saves": 23.5,
-          "shots_against": 26.6,
-          "goals_against": 3.16
+          "saves": 23.2,
+          "shots_against": 26.4,
+          "goals_against": 3.15
         }
       ],
       "goals": [
         {
           "period": 1,
-          "clock": "10:24",
-          "team": "PHI",
-          "scorer": "Rasmus Ristolainen",
+          "clock": "18:07",
+          "team": "CGY",
+          "scorer": "Jake Middleton",
           "assists": [
-            "Travis Konecny",
-            "Noah Cates"
+            "Matvei Gridin",
+            "Martin Pospisil"
+          ],
+          "kind": "ES"
+        },
+        {
+          "period": 1,
+          "clock": "04:17",
+          "team": "PHI",
+          "scorer": "Trevor Zegras",
+          "assists": [
+            "Jamie Drysdale"
+          ],
+          "kind": "PP"
+        },
+        {
+          "period": 1,
+          "clock": "02:22",
+          "team": "PHI",
+          "scorer": "Jamie Drysdale",
+          "assists": [
+            "Matvei Michkov"
+          ],
+          "kind": "PP"
+        },
+        {
+          "period": 2,
+          "clock": "16:42",
+          "team": "CGY",
+          "scorer": "Joel Farabee",
+          "assists": [
+            "Matt Coronato",
+            "Zayne Parekh"
           ],
           "kind": "ES"
         },
         {
           "period": 2,
-          "clock": "03:49",
+          "clock": "04:44",
           "team": "CGY",
-          "scorer": "Joel Farabee",
+          "scorer": "Simon Nemec",
           "assists": [
-            "Zach Whitecloud",
-            "Jake Middleton"
+            "Matvei Gridin"
           ],
-          "kind": "ES"
-        },
-        {
-          "period": 3,
-          "clock": "18:57",
-          "team": "PHI",
-          "scorer": "Tyson Foerster",
-          "assists": [
-            "Denver Barkey",
-            "Nick Seeler"
-          ],
-          "kind": "ES"
-        },
-        {
-          "period": 3,
-          "clock": "18:27",
-          "team": "CGY",
-          "scorer": "Yan Kuznetsov",
-          "assists": [
-            "Adam Klapka",
-            "Jonathan Castagna"
-          ],
-          "kind": "ES"
-        },
-        {
-          "period": 3,
-          "clock": "14:55",
-          "team": "CGY",
-          "scorer": "Matvei Gridin",
-          "assists": [
-            "Jake Middleton",
-            "Martin Pospisil"
-          ],
-          "kind": "ES"
+          "kind": "PP"
         }
       ],
       "lineup_source": "nhl-projections"

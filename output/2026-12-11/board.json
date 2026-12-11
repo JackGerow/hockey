@@ -76,26 +76,10 @@
       "position": "C",
       "jersey": "10",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476468.png",
-      "points": 1.01,
-      "goals": 0.37,
-      "assists": 0.63,
+      "points": 1.03,
+      "goals": 0.38,
+      "assists": 0.64,
       "minutes": 16.0
-    },
-    {
-      "person_id": 8484142,
-      "name": "Denver Barkey",
-      "team": "PHI",
-      "opponent": "CGY",
-      "slug": "CGY_at_PHI",
-      "game_id": "2026020511",
-      "starter": false,
-      "position": "C",
-      "jersey": "86",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484142.png",
-      "points": 1.01,
-      "goals": 0.34,
-      "assists": 0.67,
-      "minutes": 15.4
     },
     {
       "person_id": 8482078,
@@ -130,6 +114,22 @@
       "minutes": 15.7
     },
     {
+      "person_id": 8484142,
+      "name": "Denver Barkey",
+      "team": "PHI",
+      "opponent": "CGY",
+      "slug": "CGY_at_PHI",
+      "game_id": "2026020511",
+      "starter": false,
+      "position": "C",
+      "jersey": "86",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484142.png",
+      "points": 0.96,
+      "goals": 0.33,
+      "assists": 0.63,
+      "minutes": 15.4
+    },
+    {
       "person_id": 8479323,
       "name": "Adam Fox",
       "team": "NYR",
@@ -140,9 +140,9 @@
       "position": "D",
       "jersey": "23",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479323.png",
-      "points": 0.95,
-      "goals": 0.14,
-      "assists": 0.8,
+      "points": 0.94,
+      "goals": 0.15,
+      "assists": 0.79,
       "minutes": 20.8
     },
     {
@@ -204,10 +204,26 @@
       "position": "D",
       "jersey": "53",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8481542.png",
-      "points": 0.84,
+      "points": 0.83,
       "goals": 0.3,
-      "assists": 0.53,
+      "assists": 0.54,
       "minutes": 23.8
+    },
+    {
+      "person_id": 8483495,
+      "name": "Simon Nemec",
+      "team": "CGY",
+      "opponent": "PHI",
+      "slug": "CGY_at_PHI",
+      "game_id": "2026020511",
+      "starter": false,
+      "position": "D",
+      "jersey": "71",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8483495.png",
+      "points": 0.79,
+      "goals": 0.29,
+      "assists": 0.5,
+      "minutes": 16.9
     },
     {
       "person_id": 8482809,
@@ -242,22 +258,6 @@
       "minutes": 16.7
     },
     {
-      "person_id": 8483495,
-      "name": "Simon Nemec",
-      "team": "CGY",
-      "opponent": "PHI",
-      "slug": "CGY_at_PHI",
-      "game_id": "2026020511",
-      "starter": false,
-      "position": "D",
-      "jersey": "71",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8483495.png",
-      "points": 0.77,
-      "goals": 0.3,
-      "assists": 0.47,
-      "minutes": 16.9
-    },
-    {
       "person_id": 8484387,
       "name": "Matvei Michkov",
       "team": "PHI",
@@ -268,9 +268,9 @@
       "position": "R",
       "jersey": "39",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484387.png",
-      "points": 0.76,
-      "goals": 0.31,
-      "assists": 0.45,
+      "points": 0.75,
+      "goals": 0.32,
+      "assists": 0.43,
       "minutes": 17.1
     },
     {
