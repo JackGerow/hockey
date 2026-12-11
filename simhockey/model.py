@@ -1,8 +1,10 @@
 """Team ratings and even-strength groups from the raw NHL dump.
 
-Ice time and linemates come from shift charts. Shooting, assists, hits, and
-goalie saves come from the box scores of the same recent games. Injured
-reserve and out players are removed before a group is used.
+Ice time for the projection is each skater's own recent games. Linemates
+still come from shift charts or the published lineup. Shooting, assists, hits,
+and goalie saves come from the box scores of those recent games. A player new
+to the team keeps the rates from the games he already played. Injured reserve
+and out players are removed before a group is used.
 """
 
 from __future__ import annotations
@@ -20,6 +22,11 @@ LEAGUE_GF = 3.05
 PP_SH = 0.155
 RECENT_GAMES = 12
 DECAY = 0.88
+# Newer games count more. 0.80 had the lowest error of the decays tested on
+# every finished skater game this season: about 1.8 minutes, and no pregame
+# feature got that under a minute.
+TOI_DECAY = 0.80
+STARTER_MINUTES = 60.0
 
 
 @dataclass
@@ -37,6 +44,7 @@ class Skater:
     es_seconds: float
     pp_seconds: float
     sh_seconds: float
+    minutes: float = 0.0
 
 
 @dataclass
@@ -72,6 +80,8 @@ class TeamModel:
     pp_for: float
     pp_against: float
     script: list[tuple[float, tuple[int, ...]]] = field(default_factory=list)
+    pool: list[Skater] = field(default_factory=list)
+    goalies: list[Goalie] = field(default_factory=list)
 
 
 @dataclass
@@ -355,6 +365,218 @@ def attribute_shots(
     return credited
 
 
+def _player_game_index(store: Store) -> dict[int, list[dict]]:
+    """Games each player dressed for this season, from every team's box scores."""
+    cached = getattr(store, "_player_games", None)
+    if cached is not None:
+        return cached
+    found: dict[int, list[dict]] = {}
+    folder = store.raw / "boxscore" / "20262027"
+    if not folder.exists():
+        store._player_games = found
+        return found
+    for path in folder.glob("*.json"):
+        game_id = path.stem
+        if len(game_id) < 6 or game_id[4:6] != "02":
+            continue
+        box = load_json(path)
+        if not box or box.get("gameState") not in {"OFF", "FINAL"}:
+            continue
+        home = box.get("homeTeam") or {}
+        away = box.get("awayTeam") or {}
+        game = {
+            "id": str(box.get("id") or game_id),
+            "date": str(box.get("gameDate") or ""),
+            "home": text(home.get("abbrev")),
+            "away": text(away.get("abbrev")),
+            "home_score": home.get("score"),
+            "away_score": away.get("score"),
+        }
+        for side, team in (("homeTeam", game["home"]), ("awayTeam", game["away"])):
+            for player in box_side(box, side):
+                player_id = int(player.get("playerId") or 0)
+                if not player_id or clock(player.get("toi")) <= 0:
+                    continue
+                row = dict(game)
+                row["team"] = team
+                row["toi"] = clock(player.get("toi")) / 60.0
+                row["position"] = text(player.get("position")) or "C"
+                found.setdefault(player_id, []).append(row)
+    store._player_games = found
+    return found
+
+
+def skater_minutes(history: list[float], decay: float = TOI_DECAY) -> float | None:
+    """Decay-weighted average of a skater's own time on ice, newest last."""
+    if not history:
+        return None
+    weight = 0.0
+    total = 0.0
+    for age, value in enumerate(reversed(history)):
+        w = decay**age
+        weight += w
+        total += w * value
+    return total / weight if weight else None
+
+
+def projected_skater_minutes(store: Store, player_id: int, through: str) -> float | None:
+    """Minutes from games strictly before the slate, on any team."""
+    played = [
+        game
+        for game in _player_game_index(store).get(player_id, [])
+        if game["date"] < through and game.get("position") != "G" and float(game.get("toi") or 0) > 0
+    ]
+    played.sort(key=lambda game: (game["date"], game["id"]))
+    return skater_minutes([float(game["toi"]) for game in played])
+
+
+def assign_projected_minutes(model: TeamModel, store: Store, through: str) -> None:
+    """Use each dressed skater's own recent minutes. A starting goalie is 60."""
+    for skater in model.skaters:
+        projected = projected_skater_minutes(store, skater.player_id, through)
+        if projected:
+            skater.minutes = projected
+    model.goalie.minutes = STARTER_MINUTES
+
+
+def recent_player_games(store: Store, player_id: int, through: str) -> list[dict]:
+    """The player's own last games, including the team he just left."""
+    picked = []
+    seen: set[str] = set()
+    games = [game for game in _player_game_index(store).get(player_id, []) if game["date"] <= through]
+    games.sort(key=lambda game: (game["date"], game["id"]), reverse=True)
+    for game in games:
+        if game["id"] in seen:
+            continue
+        seen.add(game["id"])
+        picked.append(game)
+        if len(picked) >= RECENT_GAMES:
+            break
+    return picked
+
+
+def _positions_from_box(box: dict) -> dict[int, str]:
+    found = {}
+    for side in ("homeTeam", "awayTeam"):
+        for player in box_side(box, side):
+            player_id = int(player.get("playerId") or 0)
+            if player_id:
+                found[player_id] = text(player.get("position")) or "C"
+    return found
+
+
+def borrow_skater(store: Store, player: dict, through: str) -> Skater | None:
+    """Rates for a roster player who has not played for his current team."""
+    games = recent_player_games(store, player["id"], through)
+    if not games:
+        return None
+    es_sog = es_goals = es_seconds = 0.0
+    assists = hits = blocks = 0.0
+    stint_weight = 0.0
+    for index, game in enumerate(games):
+        weight = DECAY**index
+        season = season_of(game["id"])
+        box = store.read("boxscore", season, f"{game['id']}.json")
+        if not box:
+            continue
+        shifts = store.read("shifts", season, f"{game['id']}.json")
+        pbp = store.read("play-by-play", season, f"{game['id']}.json")
+        team = game["team"]
+        positions = _positions_from_box(box)
+        stints = even_strength_stints(shifts, team, positions) if shifts and int(shifts.get("total") or 0) else []
+        credited = attribute_shots(pbp, game["home"], game["away"], {team: stints}).get(team, {}) if stints and pbp else {}
+        player_seconds = 0.0
+        if stints:
+            for period, start, end, skaters in stints:
+                if player["id"] in skaters:
+                    player_seconds += float(end - start)
+        side = "homeTeam" if game["home"] == team else "awayTeam"
+        for row in box_side(box, side):
+            if int(row.get("playerId") or 0) != player["id"] or text(row.get("position")) == "G":
+                continue
+            assists += float(row.get("assists") or 0) * weight
+            hits += float(row.get("hits") or 0) * weight
+            blocks += float(row.get("blockedShots") or 0) * weight
+            if not stints:
+                pp_goals = float(row.get("powerPlayGoals") or 0)
+                es_sog += max(0.0, float(row.get("sog") or 0) - pp_goals / PP_SH) * weight
+                es_goals += max(0.0, float(row.get("goals") or 0) - pp_goals) * weight
+                player_seconds = float(clock(row.get("toi"))) * 0.8
+        if player_seconds <= 0:
+            continue
+        if stints:
+            shot_n, goal_n = credited.get(player["id"], [0, 0])
+            es_sog += shot_n * weight
+            es_goals += goal_n * weight
+        es_seconds += player_seconds * weight
+        stint_weight += weight
+    if stint_weight <= 0 or es_seconds < 60:
+        return None
+    per_sec, shoot = _finish_rates(es_sog, es_goals, es_seconds)
+    per_60 = 3600 / es_seconds
+    pp_sec, sh_sec = special_teams_time(store).get(player["id"], (0.0, 0.0))
+    teams = []
+    for game in games:
+        if game["team"] not in teams:
+            teams.append(game["team"])
+    print(f"  {player['name']} rated from {len(games)} games with {', '.join(teams)}", flush=True)
+    return Skater(
+        player_id=player["id"],
+        name=player["name"],
+        jersey=player["jersey"],
+        position=player["position"],
+        headshot=player["headshot"],
+        shots_per_sec=per_sec,
+        shoot_pct=shoot,
+        assists_per_60=assists * per_60,
+        hits_per_60=hits * per_60,
+        blocks_per_60=blocks * per_60,
+        es_seconds=es_seconds / stint_weight,
+        pp_seconds=pp_sec,
+        sh_seconds=sh_sec,
+    )
+
+
+def borrow_goalie(store: Store, player: dict, through: str) -> Goalie | None:
+    """Save percentage for a goalie who has not played for his current team."""
+    games = recent_player_games(store, player["id"], through)
+    if not games:
+        return None
+    saves = shots = start_toi = start_weight = 0.0
+    for index, game in enumerate(games):
+        weight = DECAY**index
+        box = store.read("boxscore", season_of(game["id"]), f"{game['id']}.json")
+        if not box:
+            continue
+        side = "homeTeam" if game["home"] == game["team"] else "awayTeam"
+        for row in box_side(box, side):
+            if int(row.get("playerId") or 0) != player["id"] or text(row.get("position")) != "G":
+                continue
+            toi = float(clock(row.get("toi")))
+            saves += float(row.get("saves") or 0) * weight
+            shots += float(row.get("shotsAgainst") or 0) * weight
+            if toi >= 20 * 60:
+                start_toi += toi * weight
+                start_weight += weight
+    if shots <= 0:
+        return None
+    teams = []
+    for game in games:
+        if game["team"] not in teams:
+            teams.append(game["team"])
+    print(f"  {player['name']} rated from {len(games)} games with {', '.join(teams)}", flush=True)
+    save_pct = (saves + 250 * LEAGUE_SV) / (shots + 250)
+    return Goalie(
+        player_id=player["id"],
+        name=player["name"],
+        jersey=player["jersey"],
+        headshot=player["headshot"],
+        save_pct=min(0.945, max(0.860, save_pct)),
+        minutes=(start_toi / 60 / start_weight) if start_weight else 0.0,
+        starter=False,
+    )
+
+
 def _finish_rates(total_sog: float, total_goals: float, total_seconds: float) -> tuple[float, float]:
     shoot = (total_goals + 25 * LEAGUE_SH) / (total_sog + 25) if total_sog + 25 else LEAGUE_SH
     per_sec = total_sog / total_seconds if total_seconds > 30 else 7.0 / 3600
@@ -478,9 +700,9 @@ def build_team(
     es_budget = es_budget / stint_weight if es_budget else 46 * 60
     es_budget = min(54 * 60, max(36 * 60, es_budget))
 
-    skaters: list[Skater] = []
+    pool: list[Skater] = []
     for player_id, meta in roster_by_id.items():
-        if meta["position"] == "G" or player_id in sitting:
+        if meta["position"] == "G":
             continue
         seconds = es_seconds.get(player_id, 0.0)
         if seconds < 60 and player_id not in es_sog:
@@ -488,7 +710,7 @@ def build_team(
         per_sec, shoot = _finish_rates(es_sog.get(player_id, 0.0), es_goals.get(player_id, 0.0), max(seconds, 1.0))
         per_60 = 3600 / max(seconds, 1.0)
         pp_sec, sh_sec = specials.get(player_id, (0.0, 0.0))
-        skaters.append(
+        pool.append(
             Skater(
                 player_id=player_id,
                 name=meta["name"],
@@ -505,7 +727,8 @@ def build_team(
                 sh_seconds=sh_sec,
             )
         )
-    skaters.sort(key=lambda skater: skater.es_seconds, reverse=True)
+    pool.sort(key=lambda skater: skater.es_seconds, reverse=True)
+    skaters = [skater for skater in pool if skater.player_id not in sitting]
     by_id = {skater.player_id: skater for skater in skaters}
 
     groups: list[Group] = []
@@ -523,18 +746,18 @@ def build_team(
                 chosen.append(player_id)
                 continue
             position = positions.get(player_id, "C")
-            pool = [
+            candidates = [
                 skater
                 for skater in skaters
                 if skater.player_id not in chosen
                 and skater.player_id not in sitting
                 and (skater.position == "D") == (position == "D")
             ]
-            if not pool:
+            if not candidates:
                 failed = True
                 break
-            pool.sort(key=lambda skater: (extra.get(skater.player_id, 0.0) / max(skater.es_seconds, 60.0), -skater.es_seconds))
-            pick = pool[0].player_id
+            candidates.sort(key=lambda skater: (extra.get(skater.player_id, 0.0) / max(skater.es_seconds, 60.0), -skater.es_seconds))
+            pick = candidates[0].player_id
             chosen.append(pick)
             added.append(pick)
         repaired = tuple(chosen)
@@ -556,9 +779,8 @@ def build_team(
         if meta["position"] != "G":
             continue
         shots = goalie_shots.get(player_id, 0.0)
-        if shots <= 0 and player_id in sitting:
-            continue
         save_pct = (goalie_saves.get(player_id, 0.0) + 250 * LEAGUE_SV) / (shots + 250)
+        starts = goalie_start_weight.get(player_id) or (weight_sum if goalie_toi.get(player_id) else 0.0)
         goalies.append(
             (
                 last_start.get(player_id, 99),
@@ -568,17 +790,21 @@ def build_team(
                     jersey=meta["jersey"],
                     headshot=meta["headshot"],
                     save_pct=min(0.945, max(0.860, save_pct)),
-                    minutes=(goalie_start_toi.get(player_id) or goalie_toi.get(player_id, 0.0))
-                    / 60
-                    / (goalie_start_weight.get(player_id) or weight_sum),
+                    minutes=((goalie_start_toi.get(player_id) or goalie_toi.get(player_id, 0.0)) / 60 / starts) if starts else 0.0,
                     starter=False,
                 ),
             )
         )
-    goalies = [goalie for order, goalie in sorted(goalies, key=lambda item: (item[0], -item[1].minutes)) if goalie.player_id not in sitting]
-    if not goalies:
-        goalies = [Goalie(0, "Goalie", "", "", LEAGUE_SV, 60.0, True)]
-    goalies[0].starter = True
+    goalies = [goalie for _, goalie in sorted(goalies, key=lambda item: (item[0], -item[1].minutes))]
+    available = [goalie for goalie in goalies if goalie.player_id not in sitting]
+    if not available:
+        available = goalies
+    if not available:
+        available = [Goalie(0, "Goalie", "", "", LEAGUE_SV, 60.0, True)]
+        goalies = available
+    for goalie in goalies:
+        goalie.starter = False
+    available[0].starter = True
 
     forwards = [skater.player_id for skater in skaters if skater.position != "D"]
     defense = [skater.player_id for skater in skaters if skater.position == "D"]
@@ -590,7 +816,7 @@ def build_team(
         city="",
         name=abbrev,
         skaters=skaters,
-        goalie=goalies[0],
+        goalie=available[0],
         groups=groups,
         pp_ids=pp_ids,
         es_budget=es_budget,
@@ -599,6 +825,8 @@ def build_team(
         pp_for=pp_for / weight_sum,
         pp_against=pp_against / weight_sum,
         script=script,
+        pool=pool,
+        goalies=goalies,
     )
 
 
@@ -651,6 +879,25 @@ def _script(groups: list[Group], targets: dict[int, float], budget: float) -> li
             if bucket:
                 script.append(bucket.pop())
     return script
+
+
+def refresh_rosters(raw: Path, abbrevs: set[str]) -> None:
+    """Pull the current NHL roster for each team on the slate so same-day call-ups match."""
+    import urllib.request
+
+    if not abbrevs:
+        return
+    dest = raw / "rosters" / "current"
+    dest.mkdir(parents=True, exist_ok=True)
+    for abbrev in sorted(abbrevs):
+        url = f"https://api-web.nhle.com/v1/roster/{abbrev}/current"
+        request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
+        try:
+            with urllib.request.urlopen(request, timeout=20) as response:
+                payload = response.read()
+            (dest / f"{abbrev}.json").write_bytes(payload)
+        except Exception as exc:
+            print(f"Could not refresh the {abbrev} roster ({exc}). Using the saved roster.", flush=True)
 
 
 def team_directory(store: Store) -> dict[str, str]:
@@ -719,10 +966,11 @@ def build_world(raw: Path, day: str) -> tuple[list[SlateGame], dict[str, TeamMod
     store = Store(raw)
     games = schedule_games(store)
     slate = slate_on(games, day)
-    rosters = roster_players(store)
-    positions = {player["id"]: player["position"] for people in rosters.values() for player in people}
     specials = special_teams_time(store)
     needed = {abbrev for game in slate for abbrev in (game.home, game.away)}
+    refresh_rosters(raw, needed)
+    rosters = roster_players(store)
+    positions = {player["id"]: player["position"] for people in rosters.values() for player in people}
     sitting, injury_rows = injuries_for(store, {abbrev: rosters.get(abbrev, []) for abbrev in needed}, {})
     models: dict[str, TeamModel] = {}
     for abbrev in sorted(needed):

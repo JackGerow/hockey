@@ -3,8 +3,12 @@
 from __future__ import annotations
 
 import argparse
+import copy
 import csv
 import json
+import os
+import shutil
+import subprocess
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
@@ -12,7 +16,8 @@ from pathlib import Path
 import numpy as np
 
 from simhockey.engine import simulate_many, simulate_one
-from simhockey.model import EASTERN, build_world
+from simhockey.lineups import apply_lineup, fetch_article, match_slate, parse_article
+from simhockey.model import EASTERN, Store, assign_projected_minutes, build_world, roster_players
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
@@ -75,7 +80,7 @@ def _starters(model) -> set[int]:
     return set(first)
 
 
-def run_game(home, away, game, n_sims: int, seed: int, out_dir: Path) -> dict:
+def run_game(home, away, game, n_sims: int, seed: int, out_dir: Path, through: str = "") -> dict:
     label = f"{away.abbrev} @ {home.abbrev}"
     print(f"Simulating {label}  ({n_sims:,} games)", flush=True)
     print(
@@ -84,13 +89,13 @@ def run_game(home, away, game, n_sims: int, seed: int, out_dir: Path) -> dict:
         f"  ES target {away.es_gf:.2f}-{home.es_gf:.2f}",
         flush=True,
     )
-    batch = simulate_many(home, away, n_sims, seed)
+    batch = simulate_many(home, away, n_sims, seed, through)
     pairs = list(zip(batch.away_score.astype(int).tolist(), batch.home_score.astype(int).tolist()))
     counts = Counter(pairs)
     selected, mode_count = counts.most_common(1)[0]
     filmed = None
     for offset in range(400):
-        filmed = simulate_one(home, away, seed + 50_000 + offset)
+        filmed = simulate_one(home, away, seed + 50_000 + offset, through)
         if (filmed.away_score, filmed.home_score) == selected:
             break
     slug = f"{away.abbrev}_at_{home.abbrev}"
@@ -113,7 +118,7 @@ def run_game(home, away, game, n_sims: int, seed: int, out_dir: Path) -> dict:
             players.append(
                 _player_row(model.abbrev, skater, batch.goals, batch.assists, batch.sog, batch.hits, batch.blocks, minutes, skater.player_id in starters)
             )
-        minutes = model.goalie.minutes or 58.0
+        minutes = float((batch.home_goalie_min if model is home else batch.away_goalie_min).mean())
         shots = batch.home_goalie_sa if model is home else batch.away_goalie_sa
         against = batch.home_goalie_ga if model is home else batch.away_goalie_ga
         players.append(_goalie_row(model.abbrev, model.goalie, minutes, shots, against))
@@ -178,10 +183,12 @@ def _board(day: str, summaries: list[dict], injuries: list[dict]) -> dict:
 
 
 def main(argv: list[str] | None = None) -> None:
-    parser = argparse.ArgumentParser(description="Simulate today's NHL slate from shift charts and recent results.")
+    parser = argparse.ArgumentParser(description="Simulate today's NHL slate from recent results and, when published, NHL.com projected lines.")
     parser.add_argument("--date", help="Slate date YYYY-MM-DD. Defaults to today in Eastern time.")
     parser.add_argument("--sims", type=int, default=10000)
     parser.add_argument("--seed", type=int, default=20261209)
+    parser.add_argument("--no-lineups", action="store_true", help="Keep shift-chart groups and the most recent starting goalie.")
+    parser.add_argument("--no-compare", action="store_true", help="Skip the shift-chart run when projected lines are used.")
     args = parser.parse_args(argv)
     day = args.date or _today()
     slate, models, injuries = build_world(RAW, day)
@@ -189,14 +196,32 @@ def main(argv: list[str] | None = None) -> None:
         print(f"No NHL games scheduled on {day}.")
         return
     print(f"{day}  {len(slate)} games  {args.sims:,} simulations", flush=True)
-    for abbrev, model in models.items():
+    for abbrev in models:
         sitting = [row["name"] for row in injuries if row["teamAbbr"] == abbrev and row["sits"]]
-        print(f"  {abbrev} goalie {model.goalie.name}  sitting {', '.join(sitting) if sitting else 'none'}", flush=True)
+        print(f"  {abbrev} sitting {', '.join(sitting) if sitting else 'none'}", flush=True)
+    reports, historical = _apply_projected_lines(slate, models, args.no_lineups, day)
+    if reports:
+        _print_lineups(slate, reports)
+    minute_store = Store(RAW)
+    for model in models.values():
+        assign_projected_minutes(model, minute_store, day)
     out_dir = ROOT / "output" / day
     out_dir.mkdir(parents=True, exist_ok=True)
     summaries = []
+    comparisons = []
     for index, game in enumerate(slate):
-        summaries.append(run_game(models[game.home], models[game.away], game, args.sims, args.seed + index * 1009, out_dir))
+        seed = args.seed + index * 1009
+        chart = None
+        if historical and not args.no_compare and (game.home in reports or game.away in reports):
+            print(f"Shift charts {game.away} @ {game.home}  ({args.sims:,} games)", flush=True)
+            chart_batch = simulate_many(historical[game.home], historical[game.away], args.sims, seed, day)
+            chart = _means(chart_batch)
+            del chart_batch
+        summary = run_game(models[game.home], models[game.away], game, args.sims, seed, out_dir, day)
+        summary["lineup_source"] = "nhl-projections" if game.home in reports or game.away in reports else "shift-charts"
+        summaries.append(summary)
+        if chart:
+            comparisons.append((summary, chart))
     payload = {"date": day, "sims_per_game": args.sims, "games": summaries}
     (out_dir / "summary.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
     (out_dir / "board.json").write_text(json.dumps(_board(day, summaries, injuries), indent=2), encoding="utf-8")
@@ -211,3 +236,166 @@ def main(argv: list[str] | None = None) -> None:
             f"   {home} {game['home_win_prob']:.1%}"
             f"   filmed {sel_a}-{sel_h} ({game['mode_count']} of {game['sims']:,})"
         )
+    if comparisons:
+        print()
+        print("Shift charts vs projected lines")
+        for summary, chart in comparisons:
+            away, home = summary["away"]["abbrev"], summary["home"]["abbrev"]
+            mean_a, mean_h, win = chart
+            proj_a, proj_h = summary["mean_score"]
+            print(
+                f"{away} @ {home}   charts {mean_a:.1f}-{mean_h:.1f}  {home} {win:.1%}"
+                f"    projected {proj_a:.1f}-{proj_h:.1f}  {home} {summary['home_win_prob']:.1%}"
+            )
+    _publish_results(out_dir)
+
+
+def _apply_projected_lines(slate, models, skip: bool, day: str):
+    if skip:
+        return {}, None
+    try:
+        matched = match_slate(slate, parse_article(fetch_article()))
+    except Exception as exc:
+        print(f"Projected lineups unavailable ({exc}). Using shift charts.", flush=True)
+        return {}, None
+    if not matched:
+        print("No projected lineup matched this slate. Using shift charts.", flush=True)
+        return {}, None
+    historical = copy.deepcopy(models)
+    rosters = roster_players(Store(RAW))
+    reports = {}
+    for abbrev, lineup in matched.items():
+        report = apply_lineup(models[abbrev], lineup, rosters, Store(RAW), day)
+        if report:
+            reports[abbrev] = report
+        else:
+            print(f"  {abbrev} lineup could not be read. Keeping shift-chart groups.", flush=True)
+    if not reports:
+        return {}, None
+    return reports, historical
+
+
+def _print_lineups(slate, reports) -> None:
+    print("Projected lines from NHL.com. Shot and save rates still come from recent games.", flush=True)
+    for game in slate:
+        used = [abbrev for abbrev in (game.away, game.home) if abbrev in reports]
+        if not used:
+            continue
+        print(f"{game.away} @ {game.home}", flush=True)
+        for abbrev in (game.away, game.home):
+            report = reports.get(abbrev)
+            if not report:
+                print(f"  {abbrev}  shift charts", flush=True)
+                continue
+            change = ""
+            if report.goalie_before != report.goalie_after:
+                change = f"  charts had {report.goalie_before} ({report.save_before:.3f})"
+            print(
+                f"  {abbrev}  {report.goalie_after} ({report.save_after:.3f}){change}"
+                f"  {report.chart_groups} chart groups -> {report.projected_groups} units",
+                flush=True,
+            )
+            for index, line in enumerate(report.lines, start=1):
+                print(f"    L{index} {line}", flush=True)
+            for index, pair in enumerate(report.pairs, start=1):
+                print(f"    D{index} {pair}", flush=True)
+            if report.scratched:
+                print(f"    scratched  {', '.join(report.scratched)}", flush=True)
+            if report.removed:
+                print(f"    out vs charts  {', '.join(report.removed)}", flush=True)
+            if report.added:
+                print(f"    in vs charts  {', '.join(report.added)}", flush=True)
+            if report.missing:
+                print(f"    unmatched  {', '.join(report.missing)}", flush=True)
+            if report.chart_group:
+                print(f"    heaviest chart group  {report.chart_group}", flush=True)
+
+
+def _means(batch) -> tuple[float, float, float]:
+    return (
+        float(batch.away_score.mean()),
+        float(batch.home_score.mean()),
+        float(np.mean(batch.home_score > batch.away_score)),
+    )
+
+
+def _git_executable() -> str:
+    """Find the git binary on macOS, Linux, and Windows."""
+    found = shutil.which("git")
+    if os.name != "nt":
+        if found:
+            return found
+        for path in (
+            Path("/usr/bin/git"),
+            Path("/opt/homebrew/bin/git"),
+            Path("/usr/local/bin/git"),
+        ):
+            if path.is_file():
+                return str(path)
+        raise FileNotFoundError("git was not found. Install git or add it to PATH.")
+
+    # Python on Windows cannot launch git.cmd, so a PATH entry that points at
+    # the cmd shim still has to be turned into git.exe.
+    if found and found.lower().endswith(".exe"):
+        return found
+    candidates: list[Path] = []
+    if found:
+        candidates.append(Path(found).with_suffix(".exe"))
+    roots = [
+        os.environ.get("ProgramFiles", r"C:\Program Files"),
+        os.environ.get("ProgramFiles(x86)", r"C:\Program Files (x86)"),
+        os.environ.get("LocalAppData", ""),
+    ]
+    for root in roots:
+        if not root:
+            continue
+        base = Path(root) / "Git"
+        candidates.extend(
+            [
+                base / "cmd" / "git.exe",
+                base / "bin" / "git.exe",
+                base / "mingw64" / "bin" / "git.exe",
+                Path(root) / "Programs" / "Git" / "cmd" / "git.exe",
+            ]
+        )
+    for path in candidates:
+        if path.is_file():
+            return str(path)
+    raise FileNotFoundError("git was not found. Install Git for Windows or add it to PATH.")
+
+
+def _git(args: list[str]) -> subprocess.CompletedProcess[str]:
+    return subprocess.run(
+        [_git_executable(), *args],
+        cwd=ROOT,
+        check=False,
+        capture_output=True,
+        text=True,
+    )
+
+
+def _publish_results(out_dir: Path) -> None:
+    """Commit this slate's output and push it to origin."""
+    rel = out_dir.relative_to(ROOT).as_posix()
+    try:
+        added = _git(["add", "--", rel])
+    except FileNotFoundError as exc:
+        print(str(exc), flush=True)
+        return
+    if added.returncode != 0:
+        print(added.stderr.strip() or "Could not stage the sim results.", flush=True)
+        return
+    staged = _git(["diff", "--cached", "--quiet", "--", rel])
+    if staged.returncode == 0:
+        print("Sim results already match the repo. Nothing to push.", flush=True)
+        return
+    committed = _git(["commit", "-m", f"Add {out_dir.name} simulation results."])
+    if committed.returncode != 0:
+        detail = (committed.stderr or committed.stdout).strip()
+        print(detail or "Could not commit the sim results.", flush=True)
+        return
+    pushed = _git(["push", "origin", "HEAD"])
+    if pushed.returncode != 0:
+        print((pushed.stderr or pushed.stdout).strip() or "Could not push the sim results.", flush=True)
+        return
+    print(f"Pushed {rel} to origin.", flush=True)
