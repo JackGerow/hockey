@@ -16,7 +16,7 @@ from pathlib import Path
 import numpy as np
 
 from simhockey.engine import simulate_many, simulate_one
-from simhockey.lineups import apply_lineup, fetch_article, match_slate, parse_article
+from simhockey.lineups import apply_lineup, fetch_rotogrinders, load_lineups, match_slate
 from simhockey.model import EASTERN, Store, assign_projected_minutes, build_world, roster_players
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -112,7 +112,8 @@ def run_game(home, away, game, n_sims: int, seed: int, out_dir: Path, through: s
     players = []
     for model, starters in ((away, away_starters), (home, home_starters)):
         for skater in model.skaters:
-            minutes = batch.toi.get(str(skater.player_id), 0.0)
+            played = batch.toi.get(str(skater.player_id))
+            minutes = float(np.mean(played)) if played is not None else 0.0
             if minutes < MINUTES_FLOOR:
                 continue
             players.append(
@@ -250,11 +251,19 @@ def main(argv: list[str] | None = None) -> None:
     _publish_results(out_dir)
 
 
+def _projected_games():
+    saved = load_lineups(RAW / "lineups" / "projections.json")
+    if saved:
+        return saved
+    print("No saved lineup projections. Fetching RotoGrinders.", flush=True)
+    return fetch_rotogrinders()
+
+
 def _apply_projected_lines(slate, models, skip: bool, day: str):
     if skip:
         return {}, None
     try:
-        matched = match_slate(slate, parse_article(fetch_article()))
+        matched = match_slate(slate, _projected_games())
     except Exception as exc:
         print(f"Projected lineups unavailable ({exc}). Using shift charts.", flush=True)
         return {}, None
@@ -276,7 +285,7 @@ def _apply_projected_lines(slate, models, skip: bool, day: str):
 
 
 def _print_lineups(slate, reports) -> None:
-    print("Projected lines from NHL.com. Shot and save rates still come from recent games.", flush=True)
+    print("Projected lines from RotoGrinders. Shot and save rates still come from recent games.", flush=True)
     for game in slate:
         used = [abbrev for abbrev in (game.away, game.home) if abbrev in reports]
         if not used:
@@ -290,8 +299,9 @@ def _print_lineups(slate, reports) -> None:
             change = ""
             if report.goalie_before != report.goalie_after:
                 change = f"  charts had {report.goalie_before} ({report.save_before:.3f})"
+            status = " likely" if report.goalie_status == "likely" else ""
             print(
-                f"  {abbrev}  {report.goalie_after} ({report.save_after:.3f}){change}"
+                f"  {abbrev}  {report.goalie_after} ({report.save_after:.3f}){status}{change}"
                 f"  {report.chart_groups} chart groups -> {report.projected_groups} units",
                 flush=True,
             )
@@ -299,6 +309,10 @@ def _print_lineups(slate, reports) -> None:
                 print(f"    L{index} {line}", flush=True)
             for index, pair in enumerate(report.pairs, start=1):
                 print(f"    D{index} {pair}", flush=True)
+            if report.pp1:
+                print(f"    PP1 {' -- '.join(report.pp1)}", flush=True)
+            if report.pp2:
+                print(f"    PP2 {' -- '.join(report.pp2)}", flush=True)
             if report.scratched:
                 print(f"    scratched  {', '.join(report.scratched)}", flush=True)
             if report.removed:

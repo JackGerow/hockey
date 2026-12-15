@@ -16,6 +16,9 @@ Sources (no API key):
       plus one shift chart per completed game
   https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/injuries
       current injury status. The NHL feeds do not publish injuries.
+  https://rotogrinders.com/lineups/nhl
+      today's four forward lines, defensive pairs, starting goalie, and
+      PP1 and PP2. The stats API has no lineup feed.
 
 Season ids look like 20252026. Game ids from the schedule are
 {startYear}{gameType}{number}, for example 2024020001.
@@ -40,6 +43,12 @@ ROOT = Path(__file__).resolve().parent.parent
 WEB_BASE = "https://api-web.nhle.com/v1"
 STATS_BASE = "https://api.nhle.com/stats/rest/en"
 INJURY_URL = "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/injuries"
+LINEUP_URL = "https://rotogrinders.com/lineups/nhl"
+LINEUP_HEADERS = {
+    "User-Agent": "Mozilla/5.0",
+    "Accept": "text/html",
+    "Accept-Encoding": "gzip",
+}
 FINAL_STATES = {"OFF", "FINAL"}
 PAGE_SIZE = 100
 SHIFT_PAGE_SIZE = 500
@@ -177,6 +186,38 @@ class Client:
             if not isinstance(payload, dict):
                 raise PermanentError(f"Expected a JSON object from {url}")
             return payload
+        raise PermanentError(f"{url} failed after {self.retries} tries: {last_error}")
+
+    def get_text(self, url: str, headers: dict | None = None) -> str:
+        last_error: Exception | None = None
+        for attempt in range(self.retries):
+            self.limiter.wait()
+            request = urllib.request.Request(url, headers=headers or HEADERS)
+            try:
+                with urllib.request.urlopen(request, timeout=self.timeout) as response:
+                    raw = response.read()
+                if raw[:2] == b"\x1f\x8b":
+                    raw = gzip.decompress(raw)
+                return raw.decode("utf-8", "replace")
+            except urllib.error.HTTPError as exc:
+                detail = exc.read()[:300]
+                if exc.code == 404:
+                    raise NotFound(url) from exc
+                if exc.code in {400, 422}:
+                    raise PermanentError(f"HTTP {exc.code} for {url}: {detail!r}") from exc
+                last_error = exc
+                time.sleep(_retry_delay(exc, attempt))
+                continue
+            except (
+                urllib.error.URLError,
+                TimeoutError,
+                ConnectionError,
+                OSError,
+                gzip.BadGzipFile,
+            ) as exc:
+                last_error = exc
+                time.sleep(min(30, 2**attempt))
+                continue
         raise PermanentError(f"{url} failed after {self.retries} tries: {last_error}")
 
 
@@ -486,6 +527,24 @@ class Puller:
         count = sum(len(team.get("injuries") or []) for team in teams)
         log(f"injuries: {count} players on {len(teams)} team lists, dated {payload.get('timestamp')}")
 
+    def pull_lineups(self) -> None:
+        """Four forward lines, defensive pairs, the starter, and power-play units."""
+        if str(ROOT) not in sys.path:
+            sys.path.insert(0, str(ROOT))
+        from simhockey.lineups import dump_lineups, parse_rotogrinders
+
+        log("lineups: RotoGrinders lines, pairs, and goalies")
+        page = self.client.get_text(LINEUP_URL, LINEUP_HEADERS)
+        games = parse_rotogrinders(page)
+        if not games:
+            raise PermanentError("RotoGrinders returned no NHL lineups")
+        payload = dump_lineups(games)
+        payload["fetched"] = datetime.now().isoformat(timespec="seconds")
+        write_json(self.raw / "lineups" / "projections.json", payload)
+        teams = [team for game in games for team in game.teams.values()]
+        complete = sum(1 for team in teams if len(team.lines) >= 4 and len(team.pairs) >= 3 and team.goalie)
+        log(f"lineups: {len(games)} games, {complete} teams with four lines, three pairs, and a goalie")
+
     def pull_players(self) -> None:
         all_ids, current_ids = self._player_ids()
         jobs = []
@@ -748,6 +807,10 @@ def main() -> None:
         puller.pull_injuries()
     except Exception as exc:
         puller.fail("injuries", exc)
+    try:
+        puller.pull_lineups()
+    except Exception as exc:
+        puller.fail("lineups", exc)
     if not args.skip_players:
         puller.pull_players()
     if not args.skip_games:

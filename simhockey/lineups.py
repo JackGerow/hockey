@@ -1,9 +1,9 @@
-"""Tonight's lines and starting goalies from the NHL.com projections article.
+"""Tonight's lines and starting goalies from RotoGrinders.
 
-The stats API has no lineup feed. The daily story publishes a NewsArticle
-JSON-LD block whose articleBody is the lines, scratches, and goalies. Player
-shot and save rates stay on the shift-chart model. This only replaces who
-shares the ice and which goalie starts.
+The stats API has no lineup feed. RotoGrinders publishes the day's four
+forward lines, defensive pairs, the likely or confirmed starter, and PP1
+and PP2 when they have them. Player shot and save rates stay on the
+shift-chart model. This only replaces who shares the ice and which goalie starts.
 """
 
 from __future__ import annotations
@@ -30,12 +30,10 @@ from simhockey.model import (
     norm,
 )
 
-ARTICLE_URL = "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season"
-LINE_SPLIT = re.compile(r"\s*(?:--|–|—)\s*")
-GAME_HEADER = re.compile(
-    r"([A-Z][A-Z .'\-]+?)\s+\(\d+-\d+-\d+\)\s+at\s+([A-Z][A-Z .'\-]+?)\s+\(\d+-\d+-\d+\)"
-)
-LINEUP_HEADER = re.compile(r"\*\*(.+?) projected lineup\s*\*\*", re.IGNORECASE)
+LINEUP_URL = "https://rotogrinders.com/lineups/nhl"
+# RotoGrinders still uses the old Montreal code.
+ABBREV_FIX = {"MON": "MTL"}
+SECTION = re.compile(r'<span class="bold small[^"]*">\s*(Line \d+|Defensive Pairs)\s*</span>')
 FORWARD_SLOT = (16 * 60, 14 * 60, 12 * 60, 9 * 60, 8 * 60)
 DEFENSE_SLOT = (20 * 60, 17 * 60, 14 * 60, 12 * 60)
 
@@ -43,9 +41,23 @@ DEFENSE_SLOT = (20 * 60, 17 * 60, 14 * 60, 12 * 60)
 @dataclass
 class TeamLineup:
     label: str
-    rows: list[list[str]]
+    abbrev: str
+    lines: list[list[str]]
+    pairs: list[list[str]]
+    goalie: str
+    pp1: list[str] = field(default_factory=list)
+    pp2: list[str] = field(default_factory=list)
+    goalie_status: str = "likely"
+    positions: dict[str, str] = field(default_factory=dict)
     scratched: list[str] = field(default_factory=list)
     injured: list[str] = field(default_factory=list)
+
+    @property
+    def rows(self) -> list[list[str]]:
+        rows = [list(line) for line in self.lines] + [list(pair) for pair in self.pairs]
+        if self.goalie:
+            rows.append([self.goalie])
+        return rows
 
 
 @dataclass
@@ -53,6 +65,8 @@ class ProjectedGame:
     away: str
     home: str
     teams: dict[str, TeamLineup]
+    away_name: str = ""
+    home_name: str = ""
 
 
 @dataclass
@@ -71,30 +85,206 @@ class AppliedLineup:
     chart_group: str
     chart_groups: int
     projected_groups: int
+    pp1: list[str] = field(default_factory=list)
+    pp2: list[str] = field(default_factory=list)
+    goalie_status: str = ""
 
 
-def fetch_article() -> str:
-    request = urllib.request.Request(ARTICLE_URL, headers={"User-Agent": "Mozilla/5.0"})
+def _nhl_abbrev(code: str) -> str:
+    return ABBREV_FIX.get(code, code)
+
+
+def _nameplates(chunk: str, default: str = "") -> list[dict]:
+    marks = list(re.finditer(r'data-position="([A-Z]*)"', chunk))
+    found = []
+    for index, mark in enumerate(marks):
+        end = marks[index + 1].start() if index + 1 < len(marks) else len(chunk)
+        piece = chunk[mark.start() : end]
+        name = re.search(r'player-nameplate-name"[\s\S]*?>\s*([^<]+)', piece)
+        if not name:
+            continue
+        unit = re.search(r">\s*(PP[12])\s*<", piece)
+        found.append(
+            {
+                "name": " ".join(html.unescape(name.group(1)).split()),
+                "position": mark.group(1) or default,
+                "pp": unit.group(1) if unit else "",
+            }
+        )
+    return found
+
+
+def _pair_rows(piece: str) -> list[list[str]]:
+    pairs = []
+    for part in re.split(r"<span class=lineup-card-bench>", piece):
+        names = [player["name"] for player in _nameplates(part, "D")]
+        if len(names) > 2:
+            while names:
+                pairs.append(names[:2])
+                names = names[2:]
+        elif names:
+            pairs.append(names)
+    return pairs
+
+
+def _team_card(card: str, abbrev: str, label: str) -> TeamLineup | None:
+    pitcher, _, players = card.partition("lineup-card-players")
+    goalies = [player for player in _nameplates(pitcher, "G") if player["position"] == "G"]
+    if not goalies:
+        return None
+    body = re.search(r'lineup-card-body([^"]*)"', card)
+    likely = bool(body and "unconfirmed" in body.group(1))
+    lines: list[list[str]] = []
+    pairs: list[list[str]] = []
+    pp1: list[str] = []
+    pp2: list[str] = []
+    spots = {player["name"]: player["position"] for player in goalies}
+    sections = list(SECTION.finditer(players))
+    for index, section in enumerate(sections):
+        end = sections[index + 1].start() if index + 1 < len(sections) else len(players)
+        piece = players[section.end() : end]
+        people = _nameplates(piece, "D" if section.group(1) == "Defensive Pairs" else "")
+        if section.group(1) == "Defensive Pairs":
+            pairs.extend(_pair_rows(piece))
+        elif people:
+            lines.append([player["name"] for player in people])
+        for player in people:
+            if player["position"]:
+                spots[player["name"]] = player["position"]
+            if player["pp"] == "PP1" and player["name"] not in pp1:
+                pp1.append(player["name"])
+            elif player["pp"] == "PP2" and player["name"] not in pp2:
+                pp2.append(player["name"])
+    return TeamLineup(
+        label=label,
+        abbrev=abbrev,
+        lines=lines,
+        pairs=pairs,
+        goalie=goalies[0]["name"],
+        pp1=pp1,
+        pp2=pp2,
+        goalie_status="likely" if likely else "confirmed",
+        positions=spots,
+    )
+
+
+def parse_rotogrinders(page: str) -> list[ProjectedGame]:
+    """Four lines, defensive pairs, the starter, and power-play units for each team."""
+    body = re.sub(r"<style[\s\S]*?</style>", "", page)
+    body = re.sub(r"<script[\s\S]*?</script>", "", body)
+    games = []
+    for chunk in re.split(r'<div class="game-card-teams">', body)[1:]:
+        header, _, rest = chunk.partition("game-card-lineups")
+        codes = re.findall(r'data-abbr="([A-Z]+)"', header)
+        if len(codes) < 2:
+            continue
+        names = re.findall(
+            r'team-nameplate-city">([^<]+)</span>\s*<span class="team-nameplate-mascot">([^<]+)',
+            header,
+        )
+        labels = [f"{html.unescape(city).strip()} {html.unescape(mascot).strip()}" for city, mascot in names]
+        cards = re.split(r'<div class="lineup-card">', rest)[1:3]
+        teams = {}
+        sides = []
+        for index, code in enumerate(codes[:2]):
+            abbrev = _nhl_abbrev(code)
+            label = labels[index] if index < len(labels) else abbrev
+            if index >= len(cards):
+                continue
+            team = _team_card(cards[index], abbrev, label)
+            if team is None:
+                continue
+            teams[abbrev] = team
+            sides.append(abbrev)
+        if len(sides) == 2:
+            games.append(
+                ProjectedGame(
+                    away=sides[0],
+                    home=sides[1],
+                    teams=teams,
+                    away_name=labels[0] if labels else sides[0],
+                    home_name=labels[1] if len(labels) > 1 else sides[1],
+                )
+            )
+    return games
+
+
+def dump_lineups(games: list[ProjectedGame]) -> dict:
+    payload = []
+    for game in games:
+        teams = {}
+        for abbrev, team in game.teams.items():
+            teams[abbrev] = {
+                "label": team.label,
+                "lines": team.lines,
+                "pairs": team.pairs,
+                "goalie": team.goalie,
+                "goalie_status": team.goalie_status,
+                "pp1": team.pp1,
+                "pp2": team.pp2,
+                "positions": team.positions,
+            }
+        payload.append(
+            {
+                "away": game.away,
+                "home": game.home,
+                "away_name": game.away_name,
+                "home_name": game.home_name,
+                "teams": teams,
+            }
+        )
+    return {"source": LINEUP_URL, "games": payload}
+
+
+def load_lineups(path) -> list[ProjectedGame] | None:
+    """Lineups written by scripts/pull_nhl_data.py."""
+    if not path.exists() or path.stat().st_size == 0:
+        return None
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    games = []
+    for row in payload.get("games") or []:
+        if not isinstance(row, dict):
+            continue
+        teams = {}
+        for abbrev, team in (row.get("teams") or {}).items():
+            if not isinstance(team, dict) or not team.get("goalie"):
+                continue
+            teams[abbrev] = TeamLineup(
+                label=str(team.get("label") or abbrev),
+                abbrev=abbrev,
+                lines=[list(line) for line in team.get("lines") or []],
+                pairs=[list(pair) for pair in team.get("pairs") or []],
+                goalie=str(team["goalie"]),
+                pp1=[str(name) for name in team.get("pp1") or []],
+                pp2=[str(name) for name in team.get("pp2") or []],
+                goalie_status=str(team.get("goalie_status") or "likely"),
+                positions={str(name): str(pos) for name, pos in (team.get("positions") or {}).items()},
+            )
+        away = str(row.get("away") or "")
+        home = str(row.get("home") or "")
+        if away in teams and home in teams:
+            games.append(
+                ProjectedGame(
+                    away=away,
+                    home=home,
+                    teams=teams,
+                    away_name=str(row.get("away_name") or ""),
+                    home_name=str(row.get("home_name") or ""),
+                )
+            )
+    return games or None
+
+
+def fetch_rotogrinders() -> list[ProjectedGame]:
+    request = urllib.request.Request(LINEUP_URL, headers={"User-Agent": "Mozilla/5.0", "Accept": "text/html"})
     with urllib.request.urlopen(request, timeout=30) as response:
         page = response.read().decode("utf-8", "replace")
-    for raw in re.findall(r'<script type="application/ld&#x2B;json">(.*?)</script>', page, re.S):
-        payload = json.loads(html.unescape(raw))
-        if isinstance(payload, dict) and payload.get("@type") == "NewsArticle" and payload.get("articleBody"):
-            return str(payload["articleBody"])
-    raise ValueError("The lineup article has no NewsArticle body.")
-
-
-def parse_article(body: str) -> list[ProjectedGame]:
-    text = body.replace("\xa0", " ")
-    headers = list(GAME_HEADER.finditer(text))
-    games = []
-    for index, header in enumerate(headers):
-        end = headers[index + 1].start() if index + 1 < len(headers) else len(text)
-        chunk = text[header.end() : end]
-        away = _title(header.group(1))
-        home = _title(header.group(2))
-        teams = _team_blocks(chunk)
-        games.append(ProjectedGame(away, home, teams))
+    games = parse_rotogrinders(page)
+    if not games:
+        raise ValueError("RotoGrinders returned no NHL lineups.")
     return games
 
 
@@ -103,16 +293,13 @@ def match_slate(slate, games: list[ProjectedGame]) -> dict[str, TeamLineup]:
     found: dict[str, TeamLineup] = {}
     for game in slate:
         for projected in games:
-            away_name = game.nickname.get(game.away, "")
-            home_name = game.nickname.get(game.home, "")
-            if norm(projected.away) != norm(away_name) or norm(projected.home) != norm(home_name):
-                continue
-            away = projected.teams.get(norm(projected.away))
-            home = projected.teams.get(norm(projected.home))
-            if away:
-                found[game.away] = away
-            if home:
-                found[game.home] = home
+            if projected.away == game.away and projected.home == game.home:
+                away = projected.teams.get(projected.away)
+                home = projected.teams.get(projected.home)
+                if away:
+                    found[game.away] = away
+                if home:
+                    found[game.home] = home
     return found
 
 
@@ -129,10 +316,12 @@ def apply_lineup(
     resolved_rows = []
     missing = []
     extras: dict[int, dict] = {}
+    by_source: dict[str, dict] = {}
     for row in lineup.rows:
         unit = []
         for name in row:
-            player = _match(name, roster) or _match(name, [person for people in rosters.values() for person in people], fuzzy=False)
+            spot = lineup.positions.get(name, "")
+            player = _match(name, roster, position=spot) or _match(name, [person for people in rosters.values() for person in people], fuzzy=False, position=spot)
             if not player:
                 player = _search_player(name, model.abbrev)
                 if player:
@@ -140,6 +329,7 @@ def apply_lineup(
             if not player:
                 missing.append(name)
                 continue
+            by_source[norm(name)] = player
             unit.append(player)
         if unit:
             resolved_rows.append(unit)
@@ -151,6 +341,24 @@ def apply_lineup(
             short.append(player)
     if len(lines) < 2 or len(pairs) < 2 or not goalie_rows:
         return None
+    def resolve(name: str) -> dict | None:
+        player = by_source.get(norm(name))
+        if player is not None:
+            return player
+        spot = lineup.positions.get(name, "")
+        player = _match(name, roster, position=spot) or _match(name, [person for people in rosters.values() for person in people], fuzzy=False, position=spot)
+        if not player:
+            player = _search_player(name, model.abbrev)
+            if player:
+                extras[player["id"]] = player
+        if not player:
+            missing.append(name)
+            return None
+        by_source[norm(name)] = player
+        return player
+
+    pp1_players = [player for name in lineup.pp1 if (player := resolve(name))]
+    pp2_players = [player for name in lineup.pp2 if (player := resolve(name))]
 
     chart_group = _heaviest(model)
     chart_groups = len(model.groups)
@@ -159,6 +367,11 @@ def apply_lineup(
 
     dressed_ids = [player["id"] for unit in lines + pairs for player in unit]
     dressed_ids.extend(player["id"] for player in extra_defense)
+    dressed = set(dressed_ids)
+    for player in pp1_players + pp2_players:
+        if player["id"] not in dressed:
+            dressed_ids.append(player["id"])
+            dressed.add(player["id"])
     before = {skater.player_id: skater.name for skater in model.skaters}
     skaters = []
     seen = set()
@@ -185,6 +398,10 @@ def apply_lineup(
     forwards = [skater.player_id for skater in skaters if skater.position != "D"]
     defense = [skater.player_id for skater in skaters if skater.position == "D"]
     ordered = sorted(skaters, key=lambda skater: skater.pp_seconds, reverse=True)
+    pp_ids = []
+    for player in pp1_players + pp2_players:
+        if player["id"] not in pp_ids:
+            pp_ids.append(player["id"])
     starter = _goalie(goalie_rows[0], model, store, through)
     for goalie in model.goalies:
         goalie.starter = goalie.player_id == starter.player_id
@@ -193,7 +410,10 @@ def apply_lineup(
     model.skaters = skaters
     model.groups = groups
     model.script = _script(groups, {skater.player_id: skater.es_seconds for skater in skaters}, model.es_budget)
-    model.pp_ids = _unit(ordered, forwards, defense, 3, 2) or tuple(skater.player_id for skater in ordered[:5])
+    if len(pp1_players) >= 3:
+        model.pp_ids = tuple(pp_ids[:5])
+    else:
+        model.pp_ids = _unit(ordered, forwards, defense, 3, 2) or tuple(skater.player_id for skater in ordered[:5])
     model.goalie = starter
 
     scratched = []
@@ -218,63 +438,10 @@ def apply_lineup(
         chart_group=chart_group,
         chart_groups=chart_groups,
         projected_groups=len(groups),
+        pp1=[player["name"] for player in pp1_players],
+        pp2=[player["name"] for player in pp2_players],
+        goalie_status=lineup.goalie_status,
     )
-
-
-def _title(value: str) -> str:
-    return " ".join(part.capitalize() for part in value.strip(" *#").split())
-
-
-def _team_blocks(chunk: str) -> dict[str, TeamLineup]:
-    markers = list(LINEUP_HEADER.finditer(chunk))
-    teams = {}
-    for index, marker in enumerate(markers):
-        end = markers[index + 1].start() if index + 1 < len(markers) else len(chunk)
-        block = chunk[marker.end() : end]
-        status = re.search(r"\*\*Status report\*\*", block, re.IGNORECASE)
-        if status:
-            block = block[: status.start()]
-        label = marker.group(1).strip()
-        rows, scratched, injured = _rows(block)
-        teams[norm(label)] = TeamLineup(label, rows, scratched, injured)
-    return teams
-
-
-def _rows(block: str) -> tuple[list[list[str]], list[str], list[str]]:
-    rows = []
-    scratched: list[str] = []
-    injured: list[str] = []
-    for raw in block.splitlines():
-        line = raw.strip()
-        if not line:
-            continue
-        scratch = re.search(r"scratched:\**\s*(.+)$", line, re.IGNORECASE)
-        if scratch:
-            scratched = _names(scratch.group(1))
-            continue
-        hurt = re.search(r"injured:\**\s*(.+)$", line, re.IGNORECASE)
-        if hurt:
-            injured = _names(hurt.group(1))
-            continue
-        if line.startswith("**"):
-            continue
-        cleaned = line.strip("*").strip()
-        parts = [part.strip(" *") for part in LINE_SPLIT.split(cleaned) if part.strip(" *")]
-        if parts and all(re.search(r"[A-Za-z]", part) for part in parts):
-            rows.append(parts)
-    return rows, scratched, injured
-
-
-def _names(value: str) -> list[str]:
-    cleaned = value.replace("*", "").strip()
-    if not cleaned or cleaned.lower() == "none":
-        return []
-    found = []
-    for part in cleaned.split(","):
-        name = re.sub(r"\([^)]*\)", "", part).strip()
-        if name and name.lower() != "none":
-            found.append(name)
-    return found
 
 
 def _classify(rows: list[list[dict]]) -> tuple[list, list, list, list, list]:
@@ -341,7 +508,15 @@ def _search_player(name: str, abbrev: str) -> dict | None:
     }
 
 
-def _match(name: str, roster: list[dict], fuzzy: bool = True) -> dict | None:
+def _one_letter(left: str, right: str) -> bool:
+    """True when the longer name is the shorter one plus a single letter."""
+    if abs(len(left) - len(right)) != 1:
+        return False
+    longer, shorter = (left, right) if len(left) > len(right) else (right, left)
+    return any(longer[:index] + longer[index + 1 :] == shorter for index in range(len(longer)))
+
+
+def _match(name: str, roster: list[dict], fuzzy: bool = True, position: str = "") -> dict | None:
     target = norm(name)
     exact = [player for player in roster if norm(player["name"]) == target]
     if len(exact) == 1:
@@ -356,9 +531,26 @@ def _match(name: str, roster: list[dict], fuzzy: bool = True) -> dict | None:
     if len(hits) == 1:
         return hits[0]
     first = parts[0]
-    narrowed = [player for player in hits if norm(player["name"]).startswith(first[:1])]
+    narrowed = [player for player in hits if norm(player["name"].split()[0]) == first]
     if len(narrowed) == 1:
         return narrowed[0]
+    pool = narrowed or hits
+    if position and len(pool) > 1:
+        want_defense = position == "D"
+        by_position = [player for player in pool if (player["position"] == "D") == want_defense]
+        if len(by_position) == 1:
+            return by_position[0]
+    if fuzzy and len(parts) >= 2:
+        close = []
+        for player in roster:
+            tokens = [norm(part) for part in player["name"].replace(".", " ").replace("'", "").split() if norm(part)]
+            if tokens and tokens[0] == first and _one_letter(tokens[-1], last):
+                close.append(player)
+        if position and len(close) > 1:
+            want_defense = position == "D"
+            close = [player for player in close if (player["position"] == "D") == want_defense]
+        if len(close) == 1:
+            return close[0]
     return None
 
 

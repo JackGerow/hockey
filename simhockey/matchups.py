@@ -1,10 +1,15 @@
 """On-ice shooting for the skaters actually sharing the ice.
 
-Shift charts say who was on the ice. The play-by-play says who shot. An exact
-group is used when that group has been seen enough. A group that has not
-falls back to how the player has shot next to each teammate, and to how
-opposing skaters have fared against each of those defenders. Even strength,
-the power play, and the penalty kill are kept separate.
+Shift charts say who was on the ice. The play-by-play says who shot. The book
+reads every finished regular-season game in the downloaded seasons, the same
+three-season window the basketball matchup book uses. Each shot is charged to
+the shooter, the teammates on the ice with him, and the skaters across from
+him. At even strength that is four teammates and five opponents. That full
+group rarely shares enough shots to stand on its own, so the rate also uses
+his forward line, that line against the other team's forwards, each teammate,
+and each defender.
+Even strength, the power play, and the penalty kill are kept separate. The
+goalie stays out of the group, and his save percentage is applied on top.
 """
 
 from __future__ import annotations
@@ -16,10 +21,19 @@ from pathlib import Path
 
 from simhockey.model import clock, load_json
 
-EXACT_MIN = 4
-PAIR_MIN = 20
-DEF_MIN = 60
+# Same bars as the basketball book where the sample exists: 30 shots with a
+# teammate, 80 shots against a defender. A full ten-skater group almost never
+# reaches basketball's 20, so that cell is used from 8 shots and shrunk hard.
+# The repeating hockey group is a forward line against the other forward line.
+EXACT_MIN = 8
+LINE_MIN = 8
+UNIT_MIN = 40
+PP_MIN = 20
+PK_MIN = 12
+PAIR_MIN = 30
+DEF_MIN = 80
 PRIOR_SECONDS = 240.0
+BOOK_VERSION = 3
 
 
 def _clamp(value: float, lo: float, hi: float) -> float:
@@ -35,9 +49,12 @@ class OnIceBook:
     seconds: dict[tuple[str, int], float] = field(default_factory=dict)
     pairs: dict[tuple[str, int, int], tuple[int, int]] = field(default_factory=dict)
     exact: dict[tuple, tuple[int, int, int]] = field(default_factory=dict)
+    lines: dict[tuple, tuple[int, int, int]] = field(default_factory=dict)
+    units: dict[tuple, tuple[int, int, int]] = field(default_factory=dict)
     defense: dict[tuple[str, int], tuple[int, int]] = field(default_factory=dict)
     league_finish: dict[str, float] = field(default_factory=dict)
     games: int = 0
+    version: int = BOOK_VERSION
 
 
 def _strength(own: int, opp: int) -> str:
@@ -132,33 +149,109 @@ def _lookup(
     return hits[-1]
 
 
+def _regular_season_files(raw: Path) -> list[tuple[str, Path]]:
+    """Regular-season shift charts in every downloaded season. Game type 02."""
+    root = raw / "shifts"
+    found: list[tuple[str, Path]] = []
+    if not root.exists():
+        return found
+    for season_dir in sorted(path for path in root.iterdir() if path.is_dir()):
+        for path in sorted(season_dir.glob("*.json")):
+            game_id = path.stem
+            if len(game_id) >= 6 and game_id[4:6] == "02":
+                found.append((season_dir.name, path))
+    return found
+
+
+def _skater_sides(box: dict) -> tuple[set[int], set[int]]:
+    forwards: set[int] = set()
+    defense: set[int] = set()
+    stats = box.get("playerByGameStats") or {}
+    for side in ("homeTeam", "awayTeam"):
+        block = stats.get(side) or {}
+        for player in block.get("forwards") or []:
+            player_id = int(player.get("playerId") or 0)
+            if player_id:
+                forwards.add(player_id)
+        for player in block.get("defense") or []:
+            player_id = int(player.get("playerId") or 0)
+            if player_id:
+                defense.add(player_id)
+    return forwards, defense
+
+
+def _bump(table: dict[tuple, list[int]], key: tuple, shooter: bool, goal: int) -> None:
+    cell = table.get(key)
+    if cell is None:
+        cell = [0, 0, 0]
+        table[key] = cell
+    cell[0] += 1
+    if shooter:
+        cell[1] += 1
+        cell[2] += goal
+
+
+def _shot_ladder(rows: dict[tuple, list[int]], state: str) -> str:
+    marks = (8, 12, 20, 40, 80)
+    counts = {minimum: 0 for minimum in marks}
+    for key, row in rows.items():
+        if key[0] != state:
+            continue
+        shots = row[0]
+        for minimum in marks:
+            if shots >= minimum:
+                counts[minimum] += 1
+    return "  ".join(f"{minimum}:{counts[minimum]:,}" for minimum in marks)
+
+
+def _ladder(exact: dict[tuple, list[int]], state: str, mates: int, opponents: int) -> str:
+    marks = (4, 8, 12, 20)
+    counts = {minimum: 0 for minimum in marks}
+    for key, row in exact.items():
+        if key[0] != state or len(key[2]) != mates or len(key[3]) != opponents:
+            continue
+        shots = row[0]
+        for minimum in marks:
+            if shots >= minimum:
+                counts[minimum] += 1
+    return "  ".join(f"{minimum}:{counts[minimum]:,}" for minimum in marks)
+
+
 def build_book(raw: Path, through: str = "") -> OnIceBook:
-    """Read every finished game before `through`. An empty date uses all of them."""
-    folder = raw / "shifts" / "20262027"
+    """Read every finished regular-season game before `through`. An empty date uses all of them."""
+    files = _regular_season_files(raw)
     shots: dict[tuple[str, int], list[int]] = {}
     shared: dict[tuple[str, int], int] = {}
     seconds: dict[tuple[str, int], float] = {}
     pairs: dict[tuple[str, int, int], list[int]] = {}
     exact: dict[tuple, list[int]] = {}
+    lines: dict[tuple, list[int]] = {}
+    units: dict[tuple, list[int]] = {}
     defense: dict[tuple[str, int], list[int]] = {}
     games = 0
-    paths = sorted(folder.glob("202602*.json")) if folder.exists() else []
-    for index, path in enumerate(paths):
-        if index and index % 80 == 0:
-            print(f"  on-ice book {index:,}/{len(paths):,} games", flush=True)
-        box = load_json(raw / "boxscore" / "20262027" / path.name)
+    first = ""
+    last = ""
+    print(f"Reading on-ice groups from {len(files):,} regular-season games", flush=True)
+    for index, (season, path) in enumerate(files):
+        if index and index % 400 == 0:
+            print(f"  on-ice book {index:,}/{len(files):,} games", flush=True)
+        box = load_json(raw / "boxscore" / season / path.name)
         shifts = load_json(path)
-        pbp = load_json(raw / "play-by-play" / "20262027" / path.name)
+        pbp = load_json(raw / "play-by-play" / season / path.name)
         if not box or not shifts or box.get("gameType") != 2 or box.get("gameState") not in {"OFF", "FINAL"}:
             continue
         played = str(box.get("gameDate") or "")
         if through and played >= through:
             continue
+        if not first:
+            first = played
+        last = played
         home = str((box.get("homeTeam") or {}).get("abbrev") or "")
         away = str((box.get("awayTeam") or {}).get("abbrev") or "")
         if not home or not away:
             continue
         goalies = _goalies(box)
+        forwards, _defense = _skater_sides(box)
         periods = _stints(shifts, home, away, goalies)
         if not periods:
             continue
@@ -224,6 +317,18 @@ def build_book(raw: Path, through: str = "") -> OnIceBook:
                 if player_id == shooter:
                     cell[1] += 1
                     cell[2] += goal
+                is_shooter = player_id == shooter
+                if state == "ev" and player_id in forwards:
+                    fwd_mates = tuple(sorted(other for other in offense if other in forwards and other != player_id))
+                    if len(fwd_mates) == 2:
+                        _bump(units, ("ev", player_id, fwd_mates), is_shooter, goal)
+                        opp_fwd = tuple(sorted(other for other in defenders if other in forwards))
+                        if len(opp_fwd) == 3:
+                            _bump(lines, ("ev", player_id, fwd_mates, opp_fwd), is_shooter, goal)
+                elif state == "pp" and len(mates) == 4:
+                    _bump(units, ("pp", player_id, mates), is_shooter, goal)
+                elif state == "pk" and len(mates) == 3:
+                    _bump(units, ("pk", player_id, mates), is_shooter, goal)
                 for mate in mates:
                     pair = pairs.get((state, player_id, mate))
                     if pair is None:
@@ -244,20 +349,31 @@ def build_book(raw: Path, through: str = "") -> OnIceBook:
         taken = sum(row[0] for key, row in shots.items() if key[0] == state)
         scored = sum(row[1] for key, row in shots.items() if key[0] == state)
         finish[state] = (scored / taken) if taken else 0.10
+    print(f"  5-on-5 groups by shots  {_ladder(exact, 'ev', 4, 5)}", flush=True)
+    print(f"  forward lines by shots  {_shot_ladder(units, 'ev')}", flush=True)
+    print(f"  line vs line by shots  {_shot_ladder(lines, 'ev')}", flush=True)
+    print(f"  power-play units by shots  {_shot_ladder(units, 'pp')}", flush=True)
+    print(f"  penalty-kill units by shots  {_shot_ladder(units, 'pk')}", flush=True)
     book = OnIceBook(
         shots={key: (row[0], row[1]) for key, row in shots.items()},
         shared=shared,
         seconds=seconds,
         pairs={key: (row[0], row[1]) for key, row in pairs.items() if row[0] >= PAIR_MIN},
-        exact={key: (row[0], row[1], row[2]) for key, row in exact.items() if row[0] >= EXACT_MIN},
+        exact={key: (row[0], row[1], row[2]) for key, row in exact.items() if row[0] >= 4},
+        lines={key: tuple(row) for key, row in lines.items() if row[0] >= 8},
+        units={key: tuple(row) for key, row in units.items() if row[0] >= 8},
         defense={key: (row[0], row[1]) for key, row in defense.items() if row[0] >= DEF_MIN},
         league_finish=finish,
         games=games,
+        version=BOOK_VERSION,
     )
+    five = sum(1 for key, row in book.exact.items() if len(key[2]) == 4 and len(key[3]) == 5 and row[0] >= EXACT_MIN)
+    kept_lines = sum(1 for row in book.lines.values() if row[0] >= LINE_MIN)
     print(
-        f"On-ice book  {games:,} games  "
+        f"On-ice book  {games:,} games  {first} through {last}  "
         f"{sum(row[0] for row in book.shots.values()):,} shots  "
-        f"{len(book.exact):,} groups  {len(book.pairs):,} teammate pairs",
+        f"{five:,} full 5-on-5 groups  {kept_lines:,} line matchups  "
+        f"{len(book.units):,} units  {len(book.pairs):,} teammate pairs  {len(book.defense):,} defenders",
         flush=True,
     )
     return book
@@ -276,7 +392,8 @@ def load_book(raw: Path, through: str = "") -> OnIceBook:
         try:
             with cache.open("rb") as handle:
                 book = pickle.load(handle)
-            if isinstance(book, OnIceBook) and book.games:
+            saved_version = book.__dict__.get("version", 0) if isinstance(book, OnIceBook) else 0
+            if isinstance(book, OnIceBook) and book.games and saved_version == BOOK_VERSION:
                 print(f"On-ice book  {book.games:,} games from {cache.name}", flush=True)
                 _LOADED[label] = book
                 return book
@@ -301,11 +418,43 @@ def shot_rate(book: OnIceBook, player: int, strength: str, fallback: float) -> f
     return (taken + base * PRIOR_SECONDS) / (seconds + PRIOR_SECONDS)
 
 
-def usage_multiplier(book: OnIceBook, player: int, teammates: list[int], opponents: list[int], strength: str) -> float:
-    """How this player's share of the shots moves with these teammates."""
+def _forward_ids(ids: list[int], positions: dict[int, str]) -> tuple[int, ...]:
+    return tuple(sorted(pid for pid in ids if positions.get(pid) not in {None, "D", "G"}))
+
+
+def _blend_share(mult: float, base_share: float, cell: tuple[int, int, int] | None, minimum: int) -> float:
+    if cell is None or cell[0] < minimum or base_share <= 0:
+        return mult
+    share = (cell[1] + 40.0 * base_share) / (cell[0] + 40.0)
+    exact_mult = _clamp(share / base_share, 0.45, 1.8)
+    weight = cell[0] / (cell[0] + 80.0)
+    return (1.0 - weight) * mult + weight * exact_mult
+
+
+def _blend_finish(factor: float, base: tuple[int, int] | None, cell: tuple[int, int, int] | None, minimum: int) -> float:
+    if cell is None or base is None or base[0] < 40 or cell[0] < minimum or cell[1] < 8:
+        return factor
+    base_finish = base[1] / base[0]
+    if base_finish <= 0.05:
+        return factor
+    cell_finish = (cell[2] + 25.0 * base_finish) / (cell[1] + 25.0)
+    weight = cell[1] / (cell[1] + 40.0)
+    pulled = _clamp(1.0 + weight * (cell_finish / base_finish - 1.0), 0.88, 1.12)
+    return factor * pulled
+
+
+def usage_multiplier(
+    book: OnIceBook,
+    player: int,
+    teammates: list[int],
+    opponents: list[int],
+    strength: str,
+    positions: dict[int, str] | None = None,
+) -> float:
+    """How this player's share of the shots moves with the skaters on the ice."""
     taken, _goals = book.shots.get((strength, player), (0, 0))
     shared = book.shared.get((strength, player), 0)
-    if taken < 8 or shared < 40:
+    if taken < 20 or shared < DEF_MIN:
         return 1.0
     base_share = taken / shared
     logs = []
@@ -314,18 +463,34 @@ def usage_multiplier(book: OnIceBook, player: int, teammates: list[int], opponen
         if pair is None:
             continue
         unit, used = pair
-        share = (used + 80.0 * base_share) / (unit + 80.0)
-        logs.append(math.log(_clamp(share / base_share, 0.5, 1.8)))
-    mult = math.exp(sum(logs) / len(logs)) if logs else 1.0
+        share = (used + 100.0 * base_share) / (unit + 100.0)
+        logs.append(math.log(_clamp(share / base_share, 0.45, 1.8)))
+    # Each teammate's number already includes the others he usually plays with.
+    mult = math.exp(0.5 * sum(logs) / len(logs)) if logs else 1.0
+    posted = positions or {}
+    if strength == "ev":
+        fwd_mates = _forward_ids(teammates, posted)
+        if len(fwd_mates) == 2:
+            mult = _blend_share(mult, base_share, book.units.get(("ev", player, fwd_mates)), UNIT_MIN)
+            opp_fwd = _forward_ids(opponents, posted)
+            if len(opp_fwd) == 3:
+                mult = _blend_share(mult, base_share, book.lines.get(("ev", player, fwd_mates, opp_fwd)), LINE_MIN)
+    else:
+        minimum = {"pp": PP_MIN, "pk": PK_MIN}.get(strength, UNIT_MIN)
+        mult = _blend_share(mult, base_share, book.units.get((strength, player, tuple(sorted(teammates)))), minimum)
     cell = book.exact.get((strength, player, tuple(sorted(teammates)), tuple(sorted(opponents))))
-    if cell is not None and cell[0] >= EXACT_MIN and base_share > 0:
-        exact_share = (cell[1] + 20.0 * base_share) / (cell[0] + 20.0)
-        weight = cell[0] / (cell[0] + 24.0)
-        mult = (1.0 - weight) * mult + weight * _clamp(exact_share / base_share, 0.5, 1.8)
+    mult = _blend_share(mult, base_share, cell, EXACT_MIN)
     return _clamp(mult, 0.62, 1.55)
 
 
-def shot_multiplier(book: OnIceBook, player: int, teammates: list[int], opponents: list[int], strength: str) -> float:
+def shot_multiplier(
+    book: OnIceBook,
+    player: int,
+    teammates: list[int],
+    opponents: list[int],
+    strength: str,
+    positions: dict[int, str] | None = None,
+) -> float:
     """Finish multiplier for this shooter against the skaters across from him."""
     league = book.league_finish.get(strength) or 0.10
     num = 0.0
@@ -335,18 +500,22 @@ def shot_multiplier(book: OnIceBook, player: int, teammates: list[int], opponent
         if row is None:
             continue
         shots, goals = row
-        rate = (goals + 40.0 * league) / (shots + 40.0)
-        weight = min(shots, 800)
+        rate = (goals + 80.0 * league) / (shots + 80.0)
+        weight = min(shots, 900)
         num += weight * (rate / league if league else 1.0)
         den += weight
-    defense = 1.0 if den <= 0 else _clamp(1.0 + (num / den - 1.0) * 0.65, 0.90, 1.10)
-    cell = book.exact.get((strength, player, tuple(sorted(teammates)), tuple(sorted(opponents))))
-    exact = 1.0
+    defense = 1.0 if den <= 0 else _clamp(1.0 + (num / den - 1.0) * 0.7, 0.90, 1.10)
     base = book.shots.get((strength, player))
-    if cell is not None and base is not None and base[0] >= 20 and cell[1] >= 4:
-        base_finish = base[1] / base[0]
-        cell_finish = (cell[2] + 12.0 * base_finish) / (cell[1] + 12.0)
-        if base_finish > 0.02:
-            weight = cell[1] / (cell[1] + 16.0)
-            exact = _clamp(1.0 + weight * (cell_finish / base_finish - 1.0), 0.88, 1.12)
-    return _clamp(defense * exact, 0.86, 1.14)
+    factor = 1.0
+    posted = positions or {}
+    if strength == "ev":
+        fwd_mates = _forward_ids(teammates, posted)
+        opp_fwd = _forward_ids(opponents, posted)
+        if len(fwd_mates) == 2 and len(opp_fwd) == 3:
+            factor = _blend_finish(factor, base, book.lines.get(("ev", player, fwd_mates, opp_fwd)), LINE_MIN)
+    else:
+        minimum = {"pp": PP_MIN, "pk": PK_MIN}.get(strength, UNIT_MIN)
+        factor = _blend_finish(factor, base, book.units.get((strength, player, tuple(sorted(teammates)))), minimum)
+    cell = book.exact.get((strength, player, tuple(sorted(teammates)), tuple(sorted(opponents))))
+    factor = _blend_finish(factor, base, cell, EXACT_MIN)
+    return _clamp(defense * factor, 0.86, 1.14)

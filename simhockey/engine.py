@@ -44,7 +44,7 @@ class SimBatch:
     sog: dict[str, np.ndarray]
     hits: dict[str, np.ndarray]
     blocks: dict[str, np.ndarray]
-    toi: dict[str, float]
+    toi: dict[str, np.ndarray]
     home_goalie_sa: np.ndarray
     away_goalie_sa: np.ndarray
     home_goalie_ga: np.ndarray
@@ -365,7 +365,15 @@ def _plan(model: TeamModel, marks: list[str], side: str, rng: np.random.Generato
     return plan
 
 
-def _profile(book: OnIceBook, offense: list[int], defense: list[int], strength: str, rates: dict[int, Skater], save: float) -> list[tuple[int, float, float]]:
+def _profile(
+    book: OnIceBook,
+    offense: list[int],
+    defense: list[int],
+    strength: str,
+    rates: dict[int, Skater],
+    save: float,
+    positions: dict[int, str],
+) -> list[tuple[int, float, float]]:
     rows = []
     for player_id in offense:
         skater = rates.get(player_id)
@@ -373,10 +381,10 @@ def _profile(book: OnIceBook, offense: list[int], defense: list[int], strength: 
             continue
         mates = [other for other in offense if other != player_id]
         rate = shot_rate(book, player_id, strength, skater.shots_per_sec)
-        rate *= usage_multiplier(book, player_id, mates, defense, strength)
+        rate *= usage_multiplier(book, player_id, mates, defense, strength, positions)
         ev_finish = book.league_finish.get("ev") or 0.10
         strength_finish = (book.league_finish.get(strength) or ev_finish) / ev_finish
-        finish = finish_prob(skater.shoot_pct, save) * strength_finish * shot_multiplier(book, player_id, mates, defense, strength)
+        finish = finish_prob(skater.shoot_pct, save) * strength_finish * shot_multiplier(book, player_id, mates, defense, strength, positions)
         rows.append((player_id, max(0.0, rate), min(0.45, max(0.02, finish))))
     return rows
 
@@ -406,6 +414,7 @@ def simulate_game(home: TeamModel, away: TeamModel, book: OnIceBook, seed: int, 
     home_rates = {skater.player_id: skater for skater in home.skaters}
     away_rates = {skater.player_id: skater for skater in away.skaters}
     names = {skater.player_id: skater.name for skater in home.skaters + away.skaters}
+    positions = {skater.player_id: skater.position for skater in home.skaters + away.skaters}
     marks = _special_marks(rng, _team_special_seconds(home), _team_special_seconds(away))
     home_plan = _plan(home, marks, "home", rng)
     away_plan = _plan(away, marks, "away", rng)
@@ -426,7 +435,7 @@ def simulate_game(home: TeamModel, away: TeamModel, book: OnIceBook, seed: int, 
         key = (tuple(offense), tuple(defense), strength, home_offense)
         profile = cache.get(key)
         if profile is None:
-            profile = _profile(book, offense, defense, strength, rates, save)
+            profile = _profile(book, offense, defense, strength, rates, save, positions)
             cache[key] = profile
         if not profile:
             return
