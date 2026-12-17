@@ -82,6 +82,7 @@ class TeamModel:
     script: list[tuple[float, tuple[int, ...]]] = field(default_factory=list)
     pool: list[Skater] = field(default_factory=list)
     goalies: list[Goalie] = field(default_factory=list)
+    units: list[tuple[str, tuple[int, ...]]] = field(default_factory=list)
 
 
 @dataclass

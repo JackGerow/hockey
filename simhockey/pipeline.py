@@ -29,11 +29,11 @@ def _today() -> str:
     return datetime.now(EASTERN).date().isoformat()
 
 
-def _player_row(team: str, skater, goals, assists, sog, hits, blocks, minutes: float, starter: bool) -> dict:
+def _player_row(team: str, skater, goals, assists, sog, hits, blocks, minutes: float, starter: bool, line: int | None = None, spot: int | None = None) -> dict:
     key = str(skater.player_id)
     goal_n = float(np.mean(goals.get(key, 0)))
     assist_n = float(np.mean(assists.get(key, 0)))
-    return {
+    row = {
         "team": team,
         "person_id": skater.player_id,
         "name": skater.name,
@@ -49,12 +49,16 @@ def _player_row(team: str, skater, goals, assists, sog, hits, blocks, minutes: f
         "hits": round(float(np.mean(hits.get(key, 0))), 1),
         "blocks": round(float(np.mean(blocks.get(key, 0))), 1),
     }
+    if line:
+        row["line"] = line
+        row["spot"] = spot or 0
+    return row
 
 
-def _goalie_row(team: str, goalie, minutes: float, shots, goals_against) -> dict:
+def _goalie_row(team: str, goalie, minutes: float, shots, goals_against, line: int | None = None) -> dict:
     sa = float(np.mean(shots))
     ga = float(np.mean(goals_against))
-    return {
+    row = {
         "team": team,
         "person_id": goalie.player_id,
         "name": goalie.name,
@@ -73,6 +77,22 @@ def _goalie_row(team: str, goalie, minutes: float, shots, goals_against) -> dict
         "shots_against": round(sa, 1),
         "goals_against": round(ga, 2),
     }
+    if line:
+        row["line"] = line
+        row["spot"] = 0
+    return row
+
+
+def _line_slots(model) -> dict[int, tuple[int, int]]:
+    slots: dict[int, tuple[int, int]] = {}
+    counts = {"F": 0, "D": 0, "G": 0}
+    for kind, ids in model.units:
+        if kind not in counts:
+            continue
+        counts[kind] += 1
+        for spot, player_id in enumerate(ids):
+            slots[player_id] = (counts[kind], spot)
+    return slots
 
 
 def _starters(model) -> set[int]:
@@ -111,18 +131,33 @@ def run_game(home, away, game, n_sims: int, seed: int, out_dir: Path, through: s
     away_starters = _starters(away)
     players = []
     for model, starters in ((away, away_starters), (home, home_starters)):
+        slots = _line_slots(model)
         for skater in model.skaters:
             played = batch.toi.get(str(skater.player_id))
             minutes = float(np.mean(played)) if played is not None else 0.0
             if minutes < MINUTES_FLOOR:
                 continue
+            line, spot = slots.get(skater.player_id, (None, None))
             players.append(
-                _player_row(model.abbrev, skater, batch.goals, batch.assists, batch.sog, batch.hits, batch.blocks, minutes, skater.player_id in starters)
+                _player_row(
+                    model.abbrev,
+                    skater,
+                    batch.goals,
+                    batch.assists,
+                    batch.sog,
+                    batch.hits,
+                    batch.blocks,
+                    minutes,
+                    skater.player_id in starters,
+                    line,
+                    spot,
+                )
             )
         minutes = float((batch.home_goalie_min if model is home else batch.away_goalie_min).mean())
         shots = batch.home_goalie_sa if model is home else batch.away_goalie_sa
         against = batch.home_goalie_ga if model is home else batch.away_goalie_ga
-        players.append(_goalie_row(model.abbrev, model.goalie, minutes, shots, against))
+        goalie_line = slots.get(model.goalie.player_id, (1, 0))[0] if model.units else None
+        players.append(_goalie_row(model.abbrev, model.goalie, minutes, shots, against, goalie_line))
 
     away_scores = batch.away_score
     home_scores = batch.home_score

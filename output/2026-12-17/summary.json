@@ -52,7 +52,9 @@
           "points": 0.56,
           "sog": 1.6,
           "hits": 3.7,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "STL",
@@ -68,7 +70,9 @@
           "points": 0.57,
           "sog": 2.5,
           "hits": 4.2,
-          "blocks": 1.4
+          "blocks": 1.4,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "STL",
@@ -84,7 +88,9 @@
           "points": 1.21,
           "sog": 2.8,
           "hits": 1.1,
-          "blocks": 0.6
+          "blocks": 0.6,
+          "line": 1,
+          "spot": 2
         },
         {
           "team": "STL",
@@ -100,7 +106,9 @@
           "points": 0.53,
           "sog": 2.4,
           "hits": 1.9,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "STL",
@@ -116,7 +124,9 @@
           "points": 0.39,
           "sog": 1.1,
           "hits": 1.1,
-          "blocks": 0.2
+          "blocks": 0.2,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "STL",
@@ -132,7 +142,9 @@
           "points": 0.49,
           "sog": 1.5,
           "hits": 1.0,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 2,
+          "spot": 2
         },
         {
           "team": "STL",
@@ -148,7 +160,9 @@
           "points": 0.28,
           "sog": 1.0,
           "hits": 1.2,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "STL",
@@ -164,7 +178,9 @@
           "points": 0.31,
           "sog": 1.2,
           "hits": 1.4,
-          "blocks": 1.4
+          "blocks": 1.4,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "STL",
@@ -180,7 +196,9 @@
           "points": 0.76,
           "sog": 1.5,
           "hits": 0.6,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 3,
+          "spot": 2
         },
         {
           "team": "STL",
@@ -196,7 +214,9 @@
           "points": 0.07,
           "sog": 0.5,
           "hits": 3.0,
-          "blocks": 0.3
+          "blocks": 0.3,
+          "line": 4,
+          "spot": 0
         },
         {
           "team": "STL",
@@ -212,7 +232,9 @@
           "points": 0.3,
           "sog": 1.3,
           "hits": 0.9,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 4,
+          "spot": 1
         },
         {
           "team": "STL",
@@ -228,7 +250,9 @@
           "points": 0.13,
           "sog": 1.2,
           "hits": 4.2,
-          "blocks": 0.6
+          "blocks": 0.6,
+          "line": 4,
+          "spot": 2
         },
         {
           "team": "STL",
@@ -244,7 +268,9 @@
           "points": 0.42,
           "sog": 1.7,
           "hits": 1.7,
-          "blocks": 3.5
+          "blocks": 3.5,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "STL",
@@ -260,7 +286,9 @@
           "points": 1.09,
           "sog": 1.9,
           "hits": 0.1,
-          "blocks": 1.5
+          "blocks": 1.5,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "STL",
@@ -276,7 +304,9 @@
           "points": 0.59,
           "sog": 1.2,
           "hits": 0.0,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "STL",
@@ -292,7 +322,9 @@
           "points": 0.44,
           "sog": 1.1,
           "hits": 1.9,
-          "blocks": 0.7
+          "blocks": 0.7,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "STL",
@@ -308,7 +340,9 @@
           "points": 0.41,
           "sog": 1.4,
           "hits": 1.6,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "STL",
@@ -327,7 +361,9 @@
           "blocks": 0,
           "saves": 23.9,
           "shots_against": 26.7,
-          "goals_against": 2.87
+          "goals_against": 2.87,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "BOS",
@@ -343,7 +379,9 @@
           "points": 0.85,
           "sog": 3.4,
           "hits": 1.8,
-          "blocks": 0.2
+          "blocks": 0.2,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "BOS",
@@ -359,7 +397,9 @@
           "points": 0.46,
           "sog": 1.4,
           "hits": 1.0,
-          "blocks": 0.6
+          "blocks": 0.6,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "BOS",
@@ -375,7 +415,9 @@
           "points": 0.71,
           "sog": 1.9,
           "hits": 0.4,
-          "blocks": 0.0
+          "blocks": 0.0,
+          "line": 1,
+          "spot": 2
         },
         {
           "team": "BOS",
@@ -391,7 +433,9 @@
           "points": 0.45,
           "sog": 1.9,
           "hits": 0.6,
-          "blocks": 0.2
+          "blocks": 0.2,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "BOS",
@@ -407,7 +451,9 @@
           "points": 0.2,
           "sog": 0.9,
           "hits": 1.0,
-          "blocks": 0.2
+          "blocks": 0.2,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "BOS",
@@ -423,7 +469,9 @@
           "points": 0.31,
           "sog": 1.5,
           "hits": 3.2,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 2,
+          "spot": 2
         },
         {
           "team": "BOS",
@@ -439,7 +487,9 @@
           "points": 0.86,
           "sog": 2.3,
           "hits": 1.1,
-          "blocks": 0.0
+          "blocks": 0.0,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "BOS",
@@ -455,7 +505,9 @@
           "points": 0.25,
           "sog": 1.2,
           "hits": 0.6,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "BOS",
@@ -471,7 +523,9 @@
           "points": 0.37,
           "sog": 1.7,
           "hits": 0.6,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 3,
+          "spot": 2
         },
         {
           "team": "BOS",
@@ -487,7 +541,9 @@
           "points": 0.19,
           "sog": 1.2,
           "hits": 3.7,
-          "blocks": 1.5
+          "blocks": 1.5,
+          "line": 4,
+          "spot": 0
         },
         {
           "team": "BOS",
@@ -503,7 +559,9 @@
           "points": 0.23,
           "sog": 1.0,
           "hits": 6.0,
-          "blocks": 1.2
+          "blocks": 1.2,
+          "line": 4,
+          "spot": 1
         },
         {
           "team": "BOS",
@@ -519,7 +577,9 @@
           "points": 0.27,
           "sog": 1.4,
           "hits": 0.9,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 4,
+          "spot": 2
         },
         {
           "team": "BOS",
@@ -535,7 +595,9 @@
           "points": 0.29,
           "sog": 0.9,
           "hits": 3.7,
-          "blocks": 3.1
+          "blocks": 3.1,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "BOS",
@@ -551,7 +613,9 @@
           "points": 0.81,
           "sog": 2.0,
           "hits": 4.1,
-          "blocks": 2.1
+          "blocks": 2.1,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "BOS",
@@ -567,7 +631,9 @@
           "points": 0.16,
           "sog": 0.9,
           "hits": 3.7,
-          "blocks": 2.9
+          "blocks": 2.9,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "BOS",
@@ -583,7 +649,9 @@
           "points": 0.47,
           "sog": 1.0,
           "hits": 0.9,
-          "blocks": 2.2
+          "blocks": 2.2,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "BOS",
@@ -599,7 +667,9 @@
           "points": 0.3,
           "sog": 1.0,
           "hits": 4.7,
-          "blocks": 3.6
+          "blocks": 3.6,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "BOS",
@@ -615,7 +685,9 @@
           "points": 0.37,
           "sog": 1.0,
           "hits": 0.7,
-          "blocks": 1.5
+          "blocks": 1.5,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "BOS",
@@ -634,7 +706,9 @@
           "blocks": 0,
           "saves": 22.6,
           "shots_against": 25.8,
-          "goals_against": 3.27
+          "goals_against": 3.27,
+          "line": 1,
+          "spot": 0
         }
       ],
       "goals": [
@@ -753,7 +827,9 @@
           "points": 0.38,
           "sog": 1.9,
           "hits": 1.7,
-          "blocks": 1.4
+          "blocks": 1.4,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "CGY",
@@ -769,7 +845,9 @@
           "points": 0.55,
           "sog": 2.6,
           "hits": 0.2,
-          "blocks": 0.3
+          "blocks": 0.3,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "CGY",
@@ -785,7 +863,9 @@
           "points": 0.82,
           "sog": 2.5,
           "hits": 1.1,
-          "blocks": 1.5
+          "blocks": 1.5,
+          "line": 1,
+          "spot": 2
         },
         {
           "team": "CGY",
@@ -801,7 +881,9 @@
           "points": 0.48,
           "sog": 2.4,
           "hits": 0.3,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "CGY",
@@ -817,7 +899,9 @@
           "points": 0.45,
           "sog": 1.7,
           "hits": 0.1,
-          "blocks": 1.4
+          "blocks": 1.4,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "CGY",
@@ -833,7 +917,9 @@
           "points": 0.37,
           "sog": 1.4,
           "hits": 0.2,
-          "blocks": 0.8
+          "blocks": 0.8,
+          "line": 2,
+          "spot": 2
         },
         {
           "team": "CGY",
@@ -849,7 +935,9 @@
           "points": 0.77,
           "sog": 2.2,
           "hits": 0.4,
-          "blocks": 1.2
+          "blocks": 1.2,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "CGY",
@@ -865,7 +953,9 @@
           "points": 0.28,
           "sog": 1.4,
           "hits": 8.7,
-          "blocks": 0.2
+          "blocks": 0.2,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "CGY",
@@ -881,7 +971,9 @@
           "points": 0.12,
           "sog": 1.0,
           "hits": 1.1,
-          "blocks": 0.0
+          "blocks": 0.0,
+          "line": 3,
+          "spot": 2
         },
         {
           "team": "CGY",
@@ -897,7 +989,9 @@
           "points": 0.28,
           "sog": 1.2,
           "hits": 2.5,
-          "blocks": 2.5
+          "blocks": 2.5,
+          "line": 4,
+          "spot": 0
         },
         {
           "team": "CGY",
@@ -913,7 +1007,9 @@
           "points": 0.31,
           "sog": 1.6,
           "hits": 5.1,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 4,
+          "spot": 1
         },
         {
           "team": "CGY",
@@ -929,7 +1025,9 @@
           "points": 0.2,
           "sog": 1.0,
           "hits": 3.4,
-          "blocks": 1.2
+          "blocks": 1.2,
+          "line": 4,
+          "spot": 2
         },
         {
           "team": "CGY",
@@ -945,7 +1043,9 @@
           "points": 0.4,
           "sog": 1.1,
           "hits": 1.6,
-          "blocks": 3.8
+          "blocks": 3.8,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "CGY",
@@ -961,7 +1061,9 @@
           "points": 0.49,
           "sog": 1.1,
           "hits": 1.5,
-          "blocks": 1.7
+          "blocks": 1.7,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "CGY",
@@ -977,7 +1079,9 @@
           "points": 0.67,
           "sog": 1.5,
           "hits": 0.2,
-          "blocks": 2.2
+          "blocks": 2.2,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "CGY",
@@ -993,7 +1097,9 @@
           "points": 0.09,
           "sog": 0.7,
           "hits": 1.0,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "CGY",
@@ -1009,7 +1115,9 @@
           "points": 0.63,
           "sog": 1.5,
           "hits": 0.0,
-          "blocks": 2.7
+          "blocks": 2.7,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "CGY",
@@ -1025,7 +1133,9 @@
           "points": 0.28,
           "sog": 1.1,
           "hits": 2.4,
-          "blocks": 1.6
+          "blocks": 1.6,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "CGY",
@@ -1044,7 +1154,9 @@
           "blocks": 0,
           "saves": 24.9,
           "shots_against": 28.1,
-          "goals_against": 3.16
+          "goals_against": 3.16,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "TBL",
@@ -1060,7 +1172,9 @@
           "points": 0.75,
           "sog": 2.5,
           "hits": 0.4,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "TBL",
@@ -1076,7 +1190,9 @@
           "points": 0.99,
           "sog": 2.8,
           "hits": 0.3,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "TBL",
@@ -1092,7 +1208,9 @@
           "points": 1.03,
           "sog": 3.0,
           "hits": 6.4,
-          "blocks": 3.1
+          "blocks": 3.1,
+          "line": 1,
+          "spot": 2
         },
         {
           "team": "TBL",
@@ -1108,7 +1226,9 @@
           "points": 0.38,
           "sog": 1.5,
           "hits": 5.0,
-          "blocks": 1.2
+          "blocks": 1.2,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "TBL",
@@ -1124,7 +1244,9 @@
           "points": 0.47,
           "sog": 1.4,
           "hits": 2.2,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "TBL",
@@ -1140,7 +1262,9 @@
           "points": 0.64,
           "sog": 1.8,
           "hits": 1.2,
-          "blocks": 0.1
+          "blocks": 0.1,
+          "line": 2,
+          "spot": 2
         },
         {
           "team": "TBL",
@@ -1156,7 +1280,9 @@
           "points": 0.08,
           "sog": 0.6,
           "hits": 6.7,
-          "blocks": 2.4
+          "blocks": 2.4,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "TBL",
@@ -1172,7 +1298,9 @@
           "points": 0.58,
           "sog": 1.7,
           "hits": 4.5,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "TBL",
@@ -1188,7 +1316,9 @@
           "points": 0.42,
           "sog": 1.4,
           "hits": 2.0,
-          "blocks": 0.2
+          "blocks": 0.2,
+          "line": 3,
+          "spot": 2
         },
         {
           "team": "TBL",
@@ -1204,7 +1334,9 @@
           "points": 0.23,
           "sog": 1.7,
           "hits": 3.0,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 4,
+          "spot": 0
         },
         {
           "team": "TBL",
@@ -1220,7 +1352,9 @@
           "points": 0.18,
           "sog": 1.2,
           "hits": 4.1,
-          "blocks": 0.7
+          "blocks": 0.7,
+          "line": 4,
+          "spot": 1
         },
         {
           "team": "TBL",
@@ -1236,7 +1370,9 @@
           "points": 0.69,
           "sog": 2.3,
           "hits": 1.8,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "TBL",
@@ -1252,7 +1388,9 @@
           "points": 0.41,
           "sog": 1.2,
           "hits": 1.9,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "TBL",
@@ -1268,7 +1406,9 @@
           "points": 0.18,
           "sog": 0.9,
           "hits": 0.7,
-          "blocks": 1.7
+          "blocks": 1.7,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "TBL",
@@ -1284,7 +1424,9 @@
           "points": 0.47,
           "sog": 0.9,
           "hits": 1.9,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "TBL",
@@ -1300,7 +1442,9 @@
           "points": 0.31,
           "sog": 2.0,
           "hits": 2.3,
-          "blocks": 1.4
+          "blocks": 1.4,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "TBL",
@@ -1316,7 +1460,9 @@
           "points": 0.43,
           "sog": 1.3,
           "hits": 1.1,
-          "blocks": 2.3
+          "blocks": 2.3,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "TBL",
@@ -1335,7 +1481,9 @@
           "blocks": 0,
           "saves": 24.8,
           "shots_against": 27.7,
-          "goals_against": 2.88
+          "goals_against": 2.88,
+          "line": 1,
+          "spot": 0
         }
       ],
       "goals": [
@@ -1445,7 +1593,9 @@
           "points": 1.03,
           "sog": 3.4,
           "hits": 5.3,
-          "blocks": 0.8
+          "blocks": 0.8,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "LAK",
@@ -1461,7 +1611,9 @@
           "points": 0.95,
           "sog": 2.6,
           "hits": 0.7,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "LAK",
@@ -1477,7 +1629,9 @@
           "points": 1.15,
           "sog": 2.8,
           "hits": 0.2,
-          "blocks": 0.1
+          "blocks": 0.1,
+          "line": 1,
+          "spot": 2
         },
         {
           "team": "LAK",
@@ -1493,7 +1647,9 @@
           "points": 0.9,
           "sog": 2.4,
           "hits": 2.6,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "LAK",
@@ -1509,7 +1665,9 @@
           "points": 0.39,
           "sog": 1.5,
           "hits": 0.4,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "LAK",
@@ -1525,7 +1683,9 @@
           "points": 0.49,
           "sog": 2.3,
           "hits": 0.4,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 2,
+          "spot": 2
         },
         {
           "team": "LAK",
@@ -1541,7 +1701,9 @@
           "points": 0.31,
           "sog": 1.8,
           "hits": 1.0,
-          "blocks": 0.7
+          "blocks": 0.7,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "LAK",
@@ -1557,7 +1719,9 @@
           "points": 0.32,
           "sog": 1.2,
           "hits": 1.5,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "LAK",
@@ -1573,7 +1737,9 @@
           "points": 0.37,
           "sog": 1.4,
           "hits": 3.3,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 3,
+          "spot": 2
         },
         {
           "team": "LAK",
@@ -1589,7 +1755,9 @@
           "points": 0.31,
           "sog": 0.9,
           "hits": 1.0,
-          "blocks": 0.8
+          "blocks": 0.8,
+          "line": 4,
+          "spot": 0
         },
         {
           "team": "LAK",
@@ -1605,7 +1773,9 @@
           "points": 0.11,
           "sog": 1.2,
           "hits": 3.1,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 4,
+          "spot": 1
         },
         {
           "team": "LAK",
@@ -1621,7 +1791,9 @@
           "points": 0.29,
           "sog": 0.9,
           "hits": 2.3,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 4,
+          "spot": 2
         },
         {
           "team": "LAK",
@@ -1637,7 +1809,9 @@
           "points": 0.4,
           "sog": 1.0,
           "hits": 2.7,
-          "blocks": 3.0
+          "blocks": 3.0,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "LAK",
@@ -1653,7 +1827,9 @@
           "points": 0.24,
           "sog": 1.2,
           "hits": 2.0,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "LAK",
@@ -1669,7 +1845,9 @@
           "points": 0.25,
           "sog": 1.1,
           "hits": 0.2,
-          "blocks": 1.6
+          "blocks": 1.6,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "LAK",
@@ -1685,7 +1863,9 @@
           "points": 0.61,
           "sog": 2.3,
           "hits": 0.3,
-          "blocks": 3.2
+          "blocks": 3.2,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "LAK",
@@ -1701,7 +1881,9 @@
           "points": 0.38,
           "sog": 0.8,
           "hits": 0.7,
-          "blocks": 1.9
+          "blocks": 1.9,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "LAK",
@@ -1717,7 +1899,9 @@
           "points": 0.27,
           "sog": 0.8,
           "hits": 3.5,
-          "blocks": 2.6
+          "blocks": 2.6,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "LAK",
@@ -1736,7 +1920,9 @@
           "blocks": 0,
           "saves": 25.9,
           "shots_against": 29.0,
-          "goals_against": 3.18
+          "goals_against": 3.18,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "PIT",
@@ -1752,7 +1938,9 @@
           "points": 0.95,
           "sog": 2.6,
           "hits": 1.2,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "PIT",
@@ -1768,7 +1956,9 @@
           "points": 0.68,
           "sog": 2.6,
           "hits": 0.1,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "PIT",
@@ -1784,7 +1974,9 @@
           "points": 0.56,
           "sog": 3.0,
           "hits": 0.8,
-          "blocks": 1.4
+          "blocks": 1.4,
+          "line": 1,
+          "spot": 2
         },
         {
           "team": "PIT",
@@ -1800,7 +1992,9 @@
           "points": 0.55,
           "sog": 1.9,
           "hits": 0.4,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "PIT",
@@ -1816,7 +2010,9 @@
           "points": 0.99,
           "sog": 2.6,
           "hits": 0.6,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "PIT",
@@ -1832,7 +2028,9 @@
           "points": 0.33,
           "sog": 1.9,
           "hits": 0.1,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 2,
+          "spot": 2
         },
         {
           "team": "PIT",
@@ -1848,7 +2046,9 @@
           "points": 0.22,
           "sog": 1.0,
           "hits": 1.7,
-          "blocks": 1.6
+          "blocks": 1.6,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "PIT",
@@ -1864,7 +2064,9 @@
           "points": 0.38,
           "sog": 0.9,
           "hits": 0.4,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "PIT",
@@ -1880,7 +2082,9 @@
           "points": 0.29,
           "sog": 1.1,
           "hits": 2.4,
-          "blocks": 0.0
+          "blocks": 0.0,
+          "line": 4,
+          "spot": 0
         },
         {
           "team": "PIT",
@@ -1896,7 +2100,9 @@
           "points": 0.43,
           "sog": 1.2,
           "hits": 1.4,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 4,
+          "spot": 1
         },
         {
           "team": "PIT",
@@ -1912,7 +2118,9 @@
           "points": 0.4,
           "sog": 2.0,
           "hits": 0.4,
-          "blocks": 0.0
+          "blocks": 0.0,
+          "line": 4,
+          "spot": 2
         },
         {
           "team": "PIT",
@@ -1928,7 +2136,9 @@
           "points": 0.99,
           "sog": 2.4,
           "hits": 0.3,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "PIT",
@@ -1944,7 +2154,9 @@
           "points": 0.34,
           "sog": 1.0,
           "hits": 0.0,
-          "blocks": 0.8
+          "blocks": 0.8,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "PIT",
@@ -1960,7 +2172,9 @@
           "points": 0.36,
           "sog": 1.0,
           "hits": 4.0,
-          "blocks": 2.0
+          "blocks": 2.0,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "PIT",
@@ -1976,7 +2190,9 @@
           "points": 0.17,
           "sog": 1.2,
           "hits": 1.3,
-          "blocks": 3.2
+          "blocks": 3.2,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "PIT",
@@ -1992,7 +2208,9 @@
           "points": 0.37,
           "sog": 0.9,
           "hits": 1.2,
-          "blocks": 2.8
+          "blocks": 2.8,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "PIT",
@@ -2008,7 +2226,9 @@
           "points": 0.32,
           "sog": 1.7,
           "hits": 1.2,
-          "blocks": 2.0
+          "blocks": 2.0,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "PIT",
@@ -2027,7 +2247,9 @@
           "blocks": 0,
           "saves": 26.1,
           "shots_against": 29.4,
-          "goals_against": 3.36
+          "goals_against": 3.36,
+          "line": 1,
+          "spot": 0
         }
       ],
       "goals": [
@@ -2137,7 +2359,9 @@
           "points": 0.8,
           "sog": 3.4,
           "hits": 0.7,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "DET",
@@ -2153,7 +2377,9 @@
           "points": 0.61,
           "sog": 1.9,
           "hits": 2.1,
-          "blocks": 2.0
+          "blocks": 2.0,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "DET",
@@ -2169,7 +2395,9 @@
           "points": 0.3,
           "sog": 1.6,
           "hits": 6.1,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 1,
+          "spot": 2
         },
         {
           "team": "DET",
@@ -2185,7 +2413,9 @@
           "points": 0.19,
           "sog": 1.5,
           "hits": 1.5,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "DET",
@@ -2201,7 +2431,9 @@
           "points": 0.85,
           "sog": 2.5,
           "hits": 0.3,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "DET",
@@ -2217,7 +2449,9 @@
           "points": 0.7,
           "sog": 2.7,
           "hits": 0.4,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 2,
+          "spot": 2
         },
         {
           "team": "DET",
@@ -2233,7 +2467,9 @@
           "points": 0.15,
           "sog": 0.8,
           "hits": 4.1,
-          "blocks": 0.7
+          "blocks": 0.7,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "DET",
@@ -2249,7 +2485,9 @@
           "points": 0.12,
           "sog": 1.2,
           "hits": 1.2,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "DET",
@@ -2265,7 +2503,9 @@
           "points": 0.27,
           "sog": 1.0,
           "hits": 0.5,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 3,
+          "spot": 2
         },
         {
           "team": "DET",
@@ -2281,7 +2521,9 @@
           "points": 0.1,
           "sog": 0.9,
           "hits": 0.2,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 4,
+          "spot": 0
         },
         {
           "team": "DET",
@@ -2297,7 +2539,9 @@
           "points": 0.4,
           "sog": 1.5,
           "hits": 2.4,
-          "blocks": 0.6
+          "blocks": 0.6,
+          "line": 4,
+          "spot": 1
         },
         {
           "team": "DET",
@@ -2313,7 +2557,9 @@
           "points": 0.09,
           "sog": 0.8,
           "hits": 3.1,
-          "blocks": 0.1
+          "blocks": 0.1,
+          "line": 4,
+          "spot": 2
         },
         {
           "team": "DET",
@@ -2329,7 +2575,9 @@
           "points": 0.69,
           "sog": 2.1,
           "hits": 1.6,
-          "blocks": 4.6
+          "blocks": 4.6,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "DET",
@@ -2345,7 +2593,9 @@
           "points": 0.36,
           "sog": 0.9,
           "hits": 0.8,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "DET",
@@ -2361,7 +2611,9 @@
           "points": 0.47,
           "sog": 1.1,
           "hits": 0.8,
-          "blocks": 2.6
+          "blocks": 2.6,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "DET",
@@ -2377,7 +2629,9 @@
           "points": 0.38,
           "sog": 1.6,
           "hits": 1.4,
-          "blocks": 3.4
+          "blocks": 3.4,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "DET",
@@ -2393,7 +2647,9 @@
           "points": 0.32,
           "sog": 1.0,
           "hits": 0.0,
-          "blocks": 0.6
+          "blocks": 0.6,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "DET",
@@ -2409,7 +2665,9 @@
           "points": 0.25,
           "sog": 0.9,
           "hits": 1.3,
-          "blocks": 2.3
+          "blocks": 2.3,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "DET",
@@ -2428,7 +2686,9 @@
           "blocks": 0,
           "saves": 26.5,
           "shots_against": 29.4,
-          "goals_against": 2.97
+          "goals_against": 2.97,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "WSH",
@@ -2444,7 +2704,9 @@
           "points": 0.7,
           "sog": 2.9,
           "hits": 1.9,
-          "blocks": 1.8
+          "blocks": 1.8,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "WSH",
@@ -2460,7 +2722,9 @@
           "points": 0.52,
           "sog": 1.9,
           "hits": 0.7,
-          "blocks": 0.6
+          "blocks": 0.6,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "WSH",
@@ -2476,7 +2740,9 @@
           "points": 0.46,
           "sog": 1.8,
           "hits": 0.1,
-          "blocks": 1.5
+          "blocks": 1.5,
+          "line": 1,
+          "spot": 2
         },
         {
           "team": "WSH",
@@ -2492,7 +2758,9 @@
           "points": 0.61,
           "sog": 1.6,
           "hits": 0.8,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "WSH",
@@ -2508,7 +2776,9 @@
           "points": 0.37,
           "sog": 1.8,
           "hits": 3.8,
-          "blocks": 1.7
+          "blocks": 1.7,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "WSH",
@@ -2524,7 +2794,9 @@
           "points": 0.68,
           "sog": 2.5,
           "hits": 2.3,
-          "blocks": 0.8
+          "blocks": 0.8,
+          "line": 2,
+          "spot": 2
         },
         {
           "team": "WSH",
@@ -2540,7 +2812,9 @@
           "points": 0.51,
           "sog": 1.5,
           "hits": 0.5,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "WSH",
@@ -2556,7 +2830,9 @@
           "points": 0.38,
           "sog": 1.5,
           "hits": 1.7,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "WSH",
@@ -2572,7 +2848,9 @@
           "points": 0.37,
           "sog": 1.7,
           "hits": 1.6,
-          "blocks": 0.6
+          "blocks": 0.6,
+          "line": 3,
+          "spot": 2
         },
         {
           "team": "WSH",
@@ -2588,7 +2866,9 @@
           "points": 0.25,
           "sog": 1.4,
           "hits": 1.3,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 4,
+          "spot": 0
         },
         {
           "team": "WSH",
@@ -2604,7 +2884,9 @@
           "points": 0.46,
           "sog": 1.3,
           "hits": 2.3,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 4,
+          "spot": 1
         },
         {
           "team": "WSH",
@@ -2620,7 +2902,9 @@
           "points": 0.2,
           "sog": 2.1,
           "hits": 1.4,
-          "blocks": 0.0
+          "blocks": 0.0,
+          "line": 4,
+          "spot": 2
         },
         {
           "team": "WSH",
@@ -2636,7 +2920,9 @@
           "points": 0.28,
           "sog": 1.2,
           "hits": 2.4,
-          "blocks": 2.6
+          "blocks": 2.6,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "WSH",
@@ -2652,7 +2938,9 @@
           "points": 0.39,
           "sog": 1.4,
           "hits": 2.5,
-          "blocks": 3.4
+          "blocks": 3.4,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "WSH",
@@ -2668,7 +2956,9 @@
           "points": 0.31,
           "sog": 0.9,
           "hits": 2.1,
-          "blocks": 1.7
+          "blocks": 1.7,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "WSH",
@@ -2684,7 +2974,9 @@
           "points": 0.23,
           "sog": 0.7,
           "hits": 2.1,
-          "blocks": 1.5
+          "blocks": 1.5,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "WSH",
@@ -2700,7 +2992,9 @@
           "points": 0.92,
           "sog": 2.2,
           "hits": 1.2,
-          "blocks": 0.6
+          "blocks": 0.6,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "WSH",
@@ -2716,7 +3010,9 @@
           "points": 0.14,
           "sog": 1.1,
           "hits": 0.4,
-          "blocks": 2.0
+          "blocks": 2.0,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "WSH",
@@ -2735,7 +3031,9 @@
           "blocks": 0,
           "saves": 24.7,
           "shots_against": 27.3,
-          "goals_against": 2.69
+          "goals_against": 2.69,
+          "line": 1,
+          "spot": 0
         }
       ],
       "goals": [
@@ -2847,7 +3145,9 @@
           "points": 0.75,
           "sog": 1.6,
           "hits": 1.2,
-          "blocks": 1.7
+          "blocks": 1.7,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "SEA",
@@ -2863,7 +3163,9 @@
           "points": 0.74,
           "sog": 1.5,
           "hits": 2.7,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "SEA",
@@ -2879,7 +3181,9 @@
           "points": 0.98,
           "sog": 2.1,
           "hits": 0.5,
-          "blocks": 2.1
+          "blocks": 2.1,
+          "line": 1,
+          "spot": 2
         },
         {
           "team": "SEA",
@@ -2895,7 +3199,9 @@
           "points": 0.32,
           "sog": 0.9,
           "hits": 0.5,
-          "blocks": 1.6
+          "blocks": 1.6,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "SEA",
@@ -2911,7 +3217,9 @@
           "points": 0.61,
           "sog": 2.3,
           "hits": 5.1,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "SEA",
@@ -2927,7 +3235,9 @@
           "points": 0.72,
           "sog": 1.5,
           "hits": 0.5,
-          "blocks": 2.8
+          "blocks": 2.8,
+          "line": 2,
+          "spot": 2
         },
         {
           "team": "SEA",
@@ -2943,7 +3253,9 @@
           "points": 0.48,
           "sog": 1.3,
           "hits": 1.2,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "SEA",
@@ -2959,7 +3271,9 @@
           "points": 0.53,
           "sog": 1.3,
           "hits": 1.4,
-          "blocks": 1.2
+          "blocks": 1.2,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "SEA",
@@ -2975,7 +3289,9 @@
           "points": 0.52,
           "sog": 1.7,
           "hits": 1.5,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 3,
+          "spot": 2
         },
         {
           "team": "SEA",
@@ -2991,7 +3307,9 @@
           "points": 0.23,
           "sog": 0.4,
           "hits": 0.7,
-          "blocks": 0.7
+          "blocks": 0.7,
+          "line": 4,
+          "spot": 0
         },
         {
           "team": "SEA",
@@ -3007,7 +3325,9 @@
           "points": 0.27,
           "sog": 1.2,
           "hits": 10.9,
-          "blocks": 0.8
+          "blocks": 0.8,
+          "line": 4,
+          "spot": 1
         },
         {
           "team": "SEA",
@@ -3023,7 +3343,9 @@
           "points": 0.32,
           "sog": 1.1,
           "hits": 2.1,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 4,
+          "spot": 2
         },
         {
           "team": "SEA",
@@ -3039,7 +3361,9 @@
           "points": 0.45,
           "sog": 0.9,
           "hits": 3.0,
-          "blocks": 3.7
+          "blocks": 3.7,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "SEA",
@@ -3055,7 +3379,9 @@
           "points": 0.51,
           "sog": 1.7,
           "hits": 0.6,
-          "blocks": 4.6
+          "blocks": 4.6,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "SEA",
@@ -3071,7 +3397,9 @@
           "points": 0.94,
           "sog": 2.8,
           "hits": 3.9,
-          "blocks": 4.4
+          "blocks": 4.4,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "SEA",
@@ -3087,7 +3415,9 @@
           "points": 0.23,
           "sog": 0.8,
           "hits": 1.4,
-          "blocks": 2.9
+          "blocks": 2.9,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "SEA",
@@ -3103,7 +3433,9 @@
           "points": 0.17,
           "sog": 0.6,
           "hits": 1.1,
-          "blocks": 2.1
+          "blocks": 2.1,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "SEA",
@@ -3119,7 +3451,9 @@
           "points": 0.33,
           "sog": 1.1,
           "hits": 1.5,
-          "blocks": 4.3
+          "blocks": 4.3,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "SEA",
@@ -3138,7 +3472,9 @@
           "blocks": 0,
           "saves": 25.8,
           "shots_against": 28.9,
-          "goals_against": 3.15
+          "goals_against": 3.15,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "CBJ",
@@ -3154,7 +3490,9 @@
           "points": 0.77,
           "sog": 2.0,
           "hits": 2.3,
-          "blocks": 0.2
+          "blocks": 0.2,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "CBJ",
@@ -3170,7 +3508,9 @@
           "points": 0.71,
           "sog": 2.2,
           "hits": 0.0,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "CBJ",
@@ -3186,7 +3526,9 @@
           "points": 0.52,
           "sog": 1.2,
           "hits": 0.5,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 1,
+          "spot": 2
         },
         {
           "team": "CBJ",
@@ -3202,7 +3544,9 @@
           "points": 0.38,
           "sog": 1.2,
           "hits": 1.5,
-          "blocks": 0.0
+          "blocks": 0.0,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "CBJ",
@@ -3218,7 +3562,9 @@
           "points": 0.24,
           "sog": 1.7,
           "hits": 1.8,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "CBJ",
@@ -3234,7 +3580,9 @@
           "points": 0.45,
           "sog": 2.3,
           "hits": 3.3,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 2,
+          "spot": 2
         },
         {
           "team": "CBJ",
@@ -3250,7 +3598,9 @@
           "points": 0.66,
           "sog": 2.5,
           "hits": 1.5,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "CBJ",
@@ -3266,7 +3616,9 @@
           "points": 0.8,
           "sog": 2.0,
           "hits": 2.4,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "CBJ",
@@ -3282,7 +3634,9 @@
           "points": 0.38,
           "sog": 1.7,
           "hits": 1.7,
-          "blocks": 0.2
+          "blocks": 0.2,
+          "line": 3,
+          "spot": 2
         },
         {
           "team": "CBJ",
@@ -3298,7 +3652,9 @@
           "points": 0.22,
           "sog": 0.7,
           "hits": 1.4,
-          "blocks": 0.1
+          "blocks": 0.1,
+          "line": 4,
+          "spot": 0
         },
         {
           "team": "CBJ",
@@ -3314,7 +3670,9 @@
           "points": 0.18,
           "sog": 0.6,
           "hits": 0.5,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 4,
+          "spot": 1
         },
         {
           "team": "CBJ",
@@ -3330,7 +3688,9 @@
           "points": 0.27,
           "sog": 1.5,
           "hits": 1.7,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 4,
+          "spot": 2
         },
         {
           "team": "CBJ",
@@ -3346,7 +3706,9 @@
           "points": 0.49,
           "sog": 1.3,
           "hits": 0.3,
-          "blocks": 1.9
+          "blocks": 1.9,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "CBJ",
@@ -3362,7 +3724,9 @@
           "points": 0.9,
           "sog": 3.5,
           "hits": 0.2,
-          "blocks": 2.2
+          "blocks": 2.2,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "CBJ",
@@ -3378,7 +3742,9 @@
           "points": 0.27,
           "sog": 1.2,
           "hits": 0.4,
-          "blocks": 1.2
+          "blocks": 1.2,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "CBJ",
@@ -3394,7 +3760,9 @@
           "points": 0.43,
           "sog": 1.3,
           "hits": 0.4,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "CBJ",
@@ -3410,7 +3778,9 @@
           "points": 0.46,
           "sog": 1.1,
           "hits": 2.0,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "CBJ",
@@ -3426,7 +3796,9 @@
           "points": 0.1,
           "sog": 1.0,
           "hits": 2.2,
-          "blocks": 3.2
+          "blocks": 3.2,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "CBJ",
@@ -3445,7 +3817,9 @@
           "blocks": 0,
           "saves": 21.5,
           "shots_against": 24.9,
-          "goals_against": 3.47
+          "goals_against": 3.47,
+          "line": 1,
+          "spot": 0
         }
       ],
       "goals": [
@@ -3576,7 +3950,9 @@
           "points": 0.45,
           "sog": 1.3,
           "hits": 3.2,
-          "blocks": 0.7
+          "blocks": 0.7,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "TOR",
@@ -3592,7 +3968,9 @@
           "points": 0.46,
           "sog": 2.0,
           "hits": 0.9,
-          "blocks": 0.3
+          "blocks": 0.3,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "TOR",
@@ -3608,7 +3986,9 @@
           "points": 0.84,
           "sog": 4.1,
           "hits": 1.3,
-          "blocks": 0.8
+          "blocks": 0.8,
+          "line": 1,
+          "spot": 2
         },
         {
           "team": "TOR",
@@ -3624,7 +4004,9 @@
           "points": 0.33,
           "sog": 1.5,
           "hits": 2.2,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "TOR",
@@ -3640,7 +4022,9 @@
           "points": 0.51,
           "sog": 2.3,
           "hits": 0.3,
-          "blocks": 1.4
+          "blocks": 1.4,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "TOR",
@@ -3656,7 +4040,9 @@
           "points": 0.78,
           "sog": 2.2,
           "hits": 1.8,
-          "blocks": 1.7
+          "blocks": 1.7,
+          "line": 2,
+          "spot": 2
         },
         {
           "team": "TOR",
@@ -3672,7 +4058,9 @@
           "points": 0.21,
           "sog": 1.1,
           "hits": 2.0,
-          "blocks": 1.7
+          "blocks": 1.7,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "TOR",
@@ -3688,7 +4076,9 @@
           "points": 0.79,
           "sog": 1.9,
           "hits": 0.1,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "TOR",
@@ -3704,7 +4094,9 @@
           "points": 0.71,
           "sog": 2.4,
           "hits": 0.9,
-          "blocks": 0.3
+          "blocks": 0.3,
+          "line": 3,
+          "spot": 2
         },
         {
           "team": "TOR",
@@ -3720,7 +4112,9 @@
           "points": 0.19,
           "sog": 0.9,
           "hits": 3.8,
-          "blocks": 0.6
+          "blocks": 0.6,
+          "line": 4,
+          "spot": 0
         },
         {
           "team": "TOR",
@@ -3736,7 +4130,9 @@
           "points": 0.12,
           "sog": 1.1,
           "hits": 1.2,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 4,
+          "spot": 1
         },
         {
           "team": "TOR",
@@ -3752,7 +4148,9 @@
           "points": 0.09,
           "sog": 0.7,
           "hits": 3.1,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 4,
+          "spot": 2
         },
         {
           "team": "TOR",
@@ -3768,7 +4166,9 @@
           "points": 0.31,
           "sog": 0.9,
           "hits": 1.6,
-          "blocks": 3.5
+          "blocks": 3.5,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "TOR",
@@ -3784,7 +4184,9 @@
           "points": 0.93,
           "sog": 2.7,
           "hits": 1.0,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "TOR",
@@ -3800,7 +4202,9 @@
           "points": 0.4,
           "sog": 0.9,
           "hits": 0.8,
-          "blocks": 2.1
+          "blocks": 2.1,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "TOR",
@@ -3816,7 +4220,9 @@
           "points": 0.44,
           "sog": 1.3,
           "hits": 0.8,
-          "blocks": 2.0
+          "blocks": 2.0,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "TOR",
@@ -3832,7 +4238,9 @@
           "points": 0.35,
           "sog": 0.5,
           "hits": 0.5,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "TOR",
@@ -3848,7 +4256,9 @@
           "points": 0.44,
           "sog": 1.1,
           "hits": 3.0,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "TOR",
@@ -3867,7 +4277,9 @@
           "blocks": 0,
           "saves": 28.9,
           "shots_against": 33.1,
-          "goals_against": 4.19
+          "goals_against": 4.19,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "NJD",
@@ -3883,7 +4295,9 @@
           "points": 0.8,
           "sog": 1.9,
           "hits": 0.8,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "NJD",
@@ -3899,7 +4313,9 @@
           "points": 0.97,
           "sog": 3.4,
           "hits": 2.2,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "NJD",
@@ -3915,7 +4331,9 @@
           "points": 1.49,
           "sog": 3.7,
           "hits": 0.0,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 1,
+          "spot": 2
         },
         {
           "team": "NJD",
@@ -3931,7 +4349,9 @@
           "points": 0.84,
           "sog": 2.2,
           "hits": 1.0,
-          "blocks": 0.3
+          "blocks": 0.3,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "NJD",
@@ -3947,7 +4367,9 @@
           "points": 1.24,
           "sog": 2.6,
           "hits": 2.2,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "NJD",
@@ -3963,7 +4385,9 @@
           "points": 0.8,
           "sog": 2.3,
           "hits": 1.3,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 2,
+          "spot": 2
         },
         {
           "team": "NJD",
@@ -3979,7 +4403,9 @@
           "points": 0.14,
           "sog": 1.5,
           "hits": 0.6,
-          "blocks": 0.0
+          "blocks": 0.0,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "NJD",
@@ -3995,7 +4421,9 @@
           "points": 0.51,
           "sog": 2.0,
           "hits": 1.6,
-          "blocks": 0.7
+          "blocks": 0.7,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "NJD",
@@ -4011,7 +4439,9 @@
           "points": 0.5,
           "sog": 1.8,
           "hits": 1.4,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 3,
+          "spot": 2
         },
         {
           "team": "NJD",
@@ -4027,7 +4457,9 @@
           "points": 0.24,
           "sog": 1.1,
           "hits": 1.0,
-          "blocks": 0.2
+          "blocks": 0.2,
+          "line": 4,
+          "spot": 0
         },
         {
           "team": "NJD",
@@ -4043,7 +4475,9 @@
           "points": 0.27,
           "sog": 1.0,
           "hits": 2.9,
-          "blocks": 0.2
+          "blocks": 0.2,
+          "line": 4,
+          "spot": 1
         },
         {
           "team": "NJD",
@@ -4059,7 +4493,9 @@
           "points": 0.36,
           "sog": 1.2,
           "hits": 1.0,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 4,
+          "spot": 2
         },
         {
           "team": "NJD",
@@ -4075,7 +4511,9 @@
           "points": 1.04,
           "sog": 2.6,
           "hits": 0.6,
-          "blocks": 2.2
+          "blocks": 2.2,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "NJD",
@@ -4091,7 +4529,9 @@
           "points": 0.59,
           "sog": 0.8,
           "hits": 1.3,
-          "blocks": 2.8
+          "blocks": 2.8,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "NJD",
@@ -4107,7 +4547,9 @@
           "points": 0.25,
           "sog": 1.3,
           "hits": 5.7,
-          "blocks": 1.9
+          "blocks": 1.9,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "NJD",
@@ -4123,7 +4565,9 @@
           "points": 0.57,
           "sog": 2.3,
           "hits": 1.2,
-          "blocks": 3.4
+          "blocks": 3.4,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "NJD",
@@ -4139,7 +4583,9 @@
           "points": 0.11,
           "sog": 0.8,
           "hits": 0.1,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "NJD",
@@ -4155,7 +4601,9 @@
           "points": 0.29,
           "sog": 0.6,
           "hits": 2.3,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "NJD",
@@ -4174,7 +4622,9 @@
           "blocks": 0,
           "saves": 25.8,
           "shots_against": 29.0,
-          "goals_against": 3.2
+          "goals_against": 3.2,
+          "line": 1,
+          "spot": 0
         }
       ],
       "goals": [
@@ -4303,7 +4753,9 @@
           "points": 0.47,
           "sog": 1.8,
           "hits": 4.9,
-          "blocks": 0.8
+          "blocks": 0.8,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "DAL",
@@ -4319,7 +4771,9 @@
           "points": 0.88,
           "sog": 2.1,
           "hits": 4.4,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "DAL",
@@ -4335,7 +4789,9 @@
           "points": 1.14,
           "sog": 3.4,
           "hits": 2.0,
-          "blocks": 0.0
+          "blocks": 0.0,
+          "line": 1,
+          "spot": 2
         },
         {
           "team": "DAL",
@@ -4351,7 +4807,9 @@
           "points": 0.53,
           "sog": 1.1,
           "hits": 4.6,
-          "blocks": 1.4
+          "blocks": 1.4,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "DAL",
@@ -4367,7 +4825,9 @@
           "points": 0.91,
           "sog": 2.8,
           "hits": 2.2,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "DAL",
@@ -4383,7 +4843,9 @@
           "points": 1.01,
           "sog": 2.3,
           "hits": 2.8,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 2,
+          "spot": 2
         },
         {
           "team": "DAL",
@@ -4399,7 +4861,9 @@
           "points": 0.43,
           "sog": 1.3,
           "hits": 1.2,
-          "blocks": 0.7
+          "blocks": 0.7,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "DAL",
@@ -4415,7 +4879,9 @@
           "points": 0.13,
           "sog": 1.1,
           "hits": 2.2,
-          "blocks": 0.0
+          "blocks": 0.0,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "DAL",
@@ -4431,7 +4897,9 @@
           "points": 0.3,
           "sog": 1.3,
           "hits": 2.6,
-          "blocks": 0.2
+          "blocks": 0.2,
+          "line": 3,
+          "spot": 2
         },
         {
           "team": "DAL",
@@ -4447,7 +4915,9 @@
           "points": 0.12,
           "sog": 0.9,
           "hits": 2.9,
-          "blocks": 0.8
+          "blocks": 0.8,
+          "line": 4,
+          "spot": 0
         },
         {
           "team": "DAL",
@@ -4463,7 +4933,9 @@
           "points": 0.3,
           "sog": 0.6,
           "hits": 2.6,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 4,
+          "spot": 1
         },
         {
           "team": "DAL",
@@ -4479,7 +4951,9 @@
           "points": 0.11,
           "sog": 0.9,
           "hits": 4.1,
-          "blocks": 0.0
+          "blocks": 0.0,
+          "line": 4,
+          "spot": 2
         },
         {
           "team": "DAL",
@@ -4495,7 +4969,9 @@
           "points": 0.43,
           "sog": 1.1,
           "hits": 0.8,
-          "blocks": 3.2
+          "blocks": 3.2,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "DAL",
@@ -4511,7 +4987,9 @@
           "points": 0.66,
           "sog": 1.8,
           "hits": 0.0,
-          "blocks": 2.6
+          "blocks": 2.6,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "DAL",
@@ -4527,7 +5005,9 @@
           "points": 0.41,
           "sog": 1.2,
           "hits": 0.5,
-          "blocks": 1.7
+          "blocks": 1.7,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "DAL",
@@ -4543,7 +5023,9 @@
           "points": 0.46,
           "sog": 1.9,
           "hits": 1.2,
-          "blocks": 4.3
+          "blocks": 4.3,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "DAL",
@@ -4559,7 +5041,9 @@
           "points": 0.07,
           "sog": 0.5,
           "hits": 1.0,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "DAL",
@@ -4575,7 +5059,9 @@
           "points": 0.07,
           "sog": 0.4,
           "hits": 3.2,
-          "blocks": 1.4
+          "blocks": 1.4,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "DAL",
@@ -4594,7 +5080,9 @@
           "blocks": 0,
           "saves": 25.9,
           "shots_against": 29.2,
-          "goals_against": 3.29
+          "goals_against": 3.29,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "EDM",
@@ -4610,7 +5098,9 @@
           "points": 1.52,
           "sog": 3.9,
           "hits": 1.4,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "EDM",
@@ -4626,7 +5116,9 @@
           "points": 0.49,
           "sog": 2.2,
           "hits": 5.8,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "EDM",
@@ -4642,7 +5134,9 @@
           "points": 1.36,
           "sog": 4.0,
           "hits": 1.1,
-          "blocks": 0.6
+          "blocks": 0.6,
+          "line": 1,
+          "spot": 2
         },
         {
           "team": "EDM",
@@ -4658,7 +5152,9 @@
           "points": 0.33,
           "sog": 1.5,
           "hits": 7.3,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "EDM",
@@ -4674,7 +5170,9 @@
           "points": 0.69,
           "sog": 2.1,
           "hits": 0.5,
-          "blocks": 1.5
+          "blocks": 1.5,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "EDM",
@@ -4690,7 +5188,9 @@
           "points": 0.51,
           "sog": 1.9,
           "hits": 4.0,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 2,
+          "spot": 2
         },
         {
           "team": "EDM",
@@ -4706,7 +5206,9 @@
           "points": 0.31,
           "sog": 1.1,
           "hits": 4.5,
-          "blocks": 1.6
+          "blocks": 1.6,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "EDM",
@@ -4722,7 +5224,9 @@
           "points": 0.27,
           "sog": 1.1,
           "hits": 4.1,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "EDM",
@@ -4738,7 +5242,9 @@
           "points": 0.37,
           "sog": 1.1,
           "hits": 4.9,
-          "blocks": 0.6
+          "blocks": 0.6,
+          "line": 3,
+          "spot": 2
         },
         {
           "team": "EDM",
@@ -4754,7 +5260,9 @@
           "points": 0.06,
           "sog": 0.4,
           "hits": 0.9,
-          "blocks": 0.1
+          "blocks": 0.1,
+          "line": 4,
+          "spot": 0
         },
         {
           "team": "EDM",
@@ -4770,7 +5278,9 @@
           "points": 0.06,
           "sog": 0.5,
           "hits": 4.5,
-          "blocks": 0.0
+          "blocks": 0.0,
+          "line": 4,
+          "spot": 1
         },
         {
           "team": "EDM",
@@ -4786,7 +5296,9 @@
           "points": 0.52,
           "sog": 2.0,
           "hits": 1.3,
-          "blocks": 1.5
+          "blocks": 1.5,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "EDM",
@@ -4802,7 +5314,9 @@
           "points": 1.23,
           "sog": 3.0,
           "hits": 1.5,
-          "blocks": 1.6
+          "blocks": 1.6,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "EDM",
@@ -4818,7 +5332,9 @@
           "points": 0.43,
           "sog": 0.9,
           "hits": 0.3,
-          "blocks": 1.4
+          "blocks": 1.4,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "EDM",
@@ -4834,7 +5350,9 @@
           "points": 0.22,
           "sog": 1.1,
           "hits": 1.8,
-          "blocks": 4.7
+          "blocks": 4.7,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "EDM",
@@ -4850,7 +5368,9 @@
           "points": 0.11,
           "sog": 0.9,
           "hits": 0.5,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "EDM",
@@ -4866,7 +5386,9 @@
           "points": 0.18,
           "sog": 1.4,
           "hits": 1.1,
-          "blocks": 5.1
+          "blocks": 5.1,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "EDM",
@@ -4885,7 +5407,9 @@
           "blocks": 0,
           "saves": 23.4,
           "shots_against": 26.6,
-          "goals_against": 3.22
+          "goals_against": 3.22,
+          "line": 1,
+          "spot": 0
         }
       ],
       "goals": [
@@ -4994,7 +5518,9 @@
           "points": 0.71,
           "sog": 2.6,
           "hits": 2.3,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "CAR",
@@ -5010,7 +5536,9 @@
           "points": 1.26,
           "sog": 2.6,
           "hits": 2.1,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "CAR",
@@ -5026,7 +5554,9 @@
           "points": 0.29,
           "sog": 1.4,
           "hits": 3.1,
-          "blocks": 0.7
+          "blocks": 0.7,
+          "line": 1,
+          "spot": 2
         },
         {
           "team": "CAR",
@@ -5042,7 +5572,9 @@
           "points": 0.64,
           "sog": 1.6,
           "hits": 1.4,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "CAR",
@@ -5058,7 +5590,9 @@
           "points": 0.68,
           "sog": 2.1,
           "hits": 0.6,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "CAR",
@@ -5074,7 +5608,9 @@
           "points": 1.11,
           "sog": 2.5,
           "hits": 0.0,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 2,
+          "spot": 2
         },
         {
           "team": "CAR",
@@ -5090,7 +5626,9 @@
           "points": 0.81,
           "sog": 2.6,
           "hits": 2.0,
-          "blocks": 0.8
+          "blocks": 0.8,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "CAR",
@@ -5106,7 +5644,9 @@
           "points": 0.38,
           "sog": 1.1,
           "hits": 3.2,
-          "blocks": 0.7
+          "blocks": 0.7,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "CAR",
@@ -5122,7 +5662,9 @@
           "points": 0.43,
           "sog": 2.4,
           "hits": 0.2,
-          "blocks": 1.5
+          "blocks": 1.5,
+          "line": 3,
+          "spot": 2
         },
         {
           "team": "CAR",
@@ -5138,7 +5680,9 @@
           "points": 0.37,
           "sog": 1.3,
           "hits": 0.9,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 4,
+          "spot": 0
         },
         {
           "team": "CAR",
@@ -5154,7 +5698,9 @@
           "points": 0.38,
           "sog": 1.4,
           "hits": 2.3,
-          "blocks": 0.1
+          "blocks": 0.1,
+          "line": 4,
+          "spot": 1
         },
         {
           "team": "CAR",
@@ -5170,7 +5716,9 @@
           "points": 0.26,
           "sog": 1.3,
           "hits": 1.0,
-          "blocks": 1.2
+          "blocks": 1.2,
+          "line": 4,
+          "spot": 2
         },
         {
           "team": "CAR",
@@ -5186,7 +5734,9 @@
           "points": 0.39,
           "sog": 1.3,
           "hits": 0.1,
-          "blocks": 1.6
+          "blocks": 1.6,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "CAR",
@@ -5202,7 +5752,9 @@
           "points": 0.35,
           "sog": 1.4,
           "hits": 0.0,
-          "blocks": 1.9
+          "blocks": 1.9,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "CAR",
@@ -5218,7 +5770,9 @@
           "points": 0.39,
           "sog": 1.6,
           "hits": 2.1,
-          "blocks": 1.8
+          "blocks": 1.8,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "CAR",
@@ -5234,7 +5788,9 @@
           "points": 0.36,
           "sog": 2.1,
           "hits": 1.9,
-          "blocks": 2.2
+          "blocks": 2.2,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "CAR",
@@ -5250,7 +5806,9 @@
           "points": 0.91,
           "sog": 1.8,
           "hits": 0.5,
-          "blocks": 1.7
+          "blocks": 1.7,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "CAR",
@@ -5266,7 +5824,9 @@
           "points": 0.33,
           "sog": 1.2,
           "hits": 1.6,
-          "blocks": 1.5
+          "blocks": 1.5,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "CAR",
@@ -5285,7 +5845,9 @@
           "blocks": 0,
           "saves": 26.2,
           "shots_against": 29.4,
-          "goals_against": 3.24
+          "goals_against": 3.24,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "UTA",
@@ -5301,7 +5863,9 @@
           "points": 0.91,
           "sog": 2.5,
           "hits": 0.8,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "UTA",
@@ -5317,7 +5881,9 @@
           "points": 0.68,
           "sog": 2.5,
           "hits": 0.3,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "UTA",
@@ -5333,7 +5899,9 @@
           "points": 0.46,
           "sog": 1.8,
           "hits": 5.1,
-          "blocks": 1.1
+          "blocks": 1.1,
+          "line": 1,
+          "spot": 2
         },
         {
           "team": "UTA",
@@ -5349,7 +5917,9 @@
           "points": 0.89,
           "sog": 3.1,
           "hits": 1.4,
-          "blocks": 0.3
+          "blocks": 0.3,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "UTA",
@@ -5365,7 +5935,9 @@
           "points": 0.52,
           "sog": 1.7,
           "hits": 1.5,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "UTA",
@@ -5381,7 +5953,9 @@
           "points": 0.87,
           "sog": 2.1,
           "hits": 0.8,
-          "blocks": 0.4
+          "blocks": 0.4,
+          "line": 2,
+          "spot": 2
         },
         {
           "team": "UTA",
@@ -5397,7 +5971,9 @@
           "points": 0.18,
           "sog": 1.5,
           "hits": 3.0,
-          "blocks": 1.2
+          "blocks": 1.2,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "UTA",
@@ -5413,7 +5989,9 @@
           "points": 0.46,
           "sog": 1.6,
           "hits": 0.3,
-          "blocks": 0.7
+          "blocks": 0.7,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "UTA",
@@ -5429,7 +6007,9 @@
           "points": 0.47,
           "sog": 1.2,
           "hits": 5.6,
-          "blocks": 0.5
+          "blocks": 0.5,
+          "line": 3,
+          "spot": 2
         },
         {
           "team": "UTA",
@@ -5445,7 +6025,9 @@
           "points": 0.4,
           "sog": 1.4,
           "hits": 2.4,
-          "blocks": 0.7
+          "blocks": 0.7,
+          "line": 4,
+          "spot": 0
         },
         {
           "team": "UTA",
@@ -5461,7 +6043,9 @@
           "points": 0.15,
           "sog": 1.8,
           "hits": 1.5,
-          "blocks": 0.9
+          "blocks": 0.9,
+          "line": 4,
+          "spot": 1
         },
         {
           "team": "UTA",
@@ -5477,7 +6061,9 @@
           "points": 0.26,
           "sog": 0.9,
           "hits": 0.5,
-          "blocks": 1.3
+          "blocks": 1.3,
+          "line": 4,
+          "spot": 2
         },
         {
           "team": "UTA",
@@ -5493,7 +6079,9 @@
           "points": 1.02,
           "sog": 1.6,
           "hits": 0.0,
-          "blocks": 4.2
+          "blocks": 4.2,
+          "line": 1,
+          "spot": 0
         },
         {
           "team": "UTA",
@@ -5509,7 +6097,9 @@
           "points": 0.37,
           "sog": 1.5,
           "hits": 3.3,
-          "blocks": 1.8
+          "blocks": 1.8,
+          "line": 1,
+          "spot": 1
         },
         {
           "team": "UTA",
@@ -5525,7 +6115,9 @@
           "points": 0.11,
           "sog": 0.7,
           "hits": 0.4,
-          "blocks": 1.0
+          "blocks": 1.0,
+          "line": 2,
+          "spot": 0
         },
         {
           "team": "UTA",
@@ -5541,7 +6133,9 @@
           "points": 0.13,
           "sog": 1.0,
           "hits": 2.1,
-          "blocks": 2.2
+          "blocks": 2.2,
+          "line": 2,
+          "spot": 1
         },
         {
           "team": "UTA",
@@ -5557,7 +6151,9 @@
           "points": 0.36,
           "sog": 1.5,
           "hits": 3.4,
-          "blocks": 2.4
+          "blocks": 2.4,
+          "line": 3,
+          "spot": 0
         },
         {
           "team": "UTA",
@@ -5573,7 +6169,9 @@
           "points": 0.25,
           "sog": 1.2,
           "hits": 2.8,
-          "blocks": 2.3
+          "blocks": 2.3,
+          "line": 3,
+          "spot": 1
         },
         {
           "team": "UTA",
@@ -5592,7 +6190,9 @@
           "blocks": 0,
           "saves": 28.4,
           "shots_against": 32.2,
-          "goals_against": 3.84
+          "goals_against": 3.84,
+          "line": 1,
+          "spot": 0
         }
       ],
       "goals": [

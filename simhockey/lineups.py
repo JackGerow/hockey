@@ -408,6 +408,7 @@ def apply_lineup(
     starter.starter = True
 
     model.skaters = skaters
+    model.units = _display_units(resolved_rows)
     model.groups = groups
     model.script = _script(groups, {skater.player_id: skater.es_seconds for skater in skaters}, model.es_budget)
     if len(pp1_players) >= 3:
@@ -442,6 +443,22 @@ def apply_lineup(
         pp2=[player["name"] for player in pp2_players],
         goalie_status=lineup.goalie_status,
     )
+
+
+def _display_units(rows: list[list[dict]]) -> list[tuple[str, tuple[int, ...]]]:
+    """Forward lines, defensive pairs, and the goalie, in the published order."""
+    units = []
+    for row in rows:
+        forwards = tuple(player["id"] for player in row if player["position"] not in {"D", "G"})
+        defense = tuple(player["id"] for player in row if player["position"] == "D")
+        goalies = tuple(player["id"] for player in row if player["position"] == "G")
+        if forwards:
+            units.append(("F", forwards))
+        if defense:
+            units.append(("D", defense))
+        if goalies:
+            units.append(("G", goalies))
+    return units
 
 
 def _classify(rows: list[list[dict]]) -> tuple[list, list, list, list, list]:
