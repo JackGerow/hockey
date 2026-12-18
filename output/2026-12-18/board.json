@@ -12,10 +12,10 @@
       "position": "D",
       "jersey": "26",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8480839.png",
-      "points": 1.46,
-      "goals": 0.39,
-      "assists": 1.06,
-      "minutes": 27.1
+      "points": 1.33,
+      "goals": 0.36,
+      "assists": 0.98,
+      "minutes": 27.2
     },
     {
       "person_id": 8484145,
@@ -28,26 +28,10 @@
       "position": "L",
       "jersey": "6",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8484145.png",
-      "points": 1.44,
-      "goals": 0.42,
-      "assists": 1.02,
-      "minutes": 22.7
-    },
-    {
-      "person_id": 8482116,
-      "name": "Tim St\u00fctzle",
-      "team": "OTT",
-      "opponent": "CHI",
-      "slug": "CHI_at_OTT",
-      "game_id": "2026020560",
-      "starter": false,
-      "position": "C",
-      "jersey": "18",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8482116.png",
-      "points": 1.31,
-      "goals": 0.52,
-      "assists": 0.79,
-      "minutes": 20.8
+      "points": 1.3,
+      "goals": 0.38,
+      "assists": 0.92,
+      "minutes": 22.3
     },
     {
       "person_id": 8481557,
@@ -66,22 +50,6 @@
       "minutes": 22.7
     },
     {
-      "person_id": 8479420,
-      "name": "Tage Thompson",
-      "team": "BUF",
-      "opponent": "MTL",
-      "slug": "MTL_at_BUF",
-      "game_id": "2026020559",
-      "starter": true,
-      "position": "C",
-      "jersey": "72",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8479420.png",
-      "points": 1.21,
-      "goals": 0.69,
-      "assists": 0.52,
-      "minutes": 22.7
-    },
-    {
       "person_id": 8476468,
       "name": "J.T. Miller",
       "team": "NYR",
@@ -92,10 +60,10 @@
       "position": "C",
       "jersey": "10",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476468.png",
-      "points": 1.19,
+      "points": 1.18,
       "goals": 0.34,
-      "assists": 0.85,
-      "minutes": 21.7
+      "assists": 0.84,
+      "minutes": 21.6
     },
     {
       "person_id": 8483445,
@@ -114,6 +82,22 @@
       "minutes": 20.1
     },
     {
+      "person_id": 8476887,
+      "name": "Filip Forsberg",
+      "team": "NSH",
+      "opponent": "NYR",
+      "slug": "NSH_at_NYR",
+      "game_id": "2026020561",
+      "starter": true,
+      "position": "L",
+      "jersey": "9",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8476887.png",
+      "points": 1.16,
+      "goals": 0.35,
+      "assists": 0.81,
+      "minutes": 20.3
+    },
+    {
       "person_id": 8478427,
       "name": "Sebastian Aho",
       "team": "CAR",
@@ -126,7 +110,7 @@
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8478427.png",
       "points": 1.16,
       "goals": 0.35,
-      "assists": 0.82,
+      "assists": 0.81,
       "minutes": 19.1
     },
     {
@@ -140,26 +124,26 @@
       "position": "C",
       "jersey": "90",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8475158.png",
-      "points": 1.1,
-      "goals": 0.36,
-      "assists": 0.74,
+      "points": 1.15,
+      "goals": 0.38,
+      "assists": 0.77,
       "minutes": 19.0
     },
     {
-      "person_id": 8476887,
-      "name": "Filip Forsberg",
-      "team": "NSH",
-      "opponent": "NYR",
-      "slug": "NSH_at_NYR",
-      "game_id": "2026020561",
-      "starter": true,
-      "position": "L",
-      "jersey": "9",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8476887.png",
-      "points": 1.1,
-      "goals": 0.33,
-      "assists": 0.77,
-      "minutes": 20.4
+      "person_id": 8482116,
+      "name": "Tim St\u00fctzle",
+      "team": "OTT",
+      "opponent": "CHI",
+      "slug": "CHI_at_OTT",
+      "game_id": "2026020560",
+      "starter": false,
+      "position": "C",
+      "jersey": "18",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8482116.png",
+      "points": 1.12,
+      "goals": 0.44,
+      "assists": 0.68,
+      "minutes": 21.0
     },
     {
       "person_id": 8480069,
@@ -194,6 +178,22 @@
       "minutes": 24.2
     },
     {
+      "person_id": 8479420,
+      "name": "Tage Thompson",
+      "team": "BUF",
+      "opponent": "MTL",
+      "slug": "MTL_at_BUF",
+      "game_id": "2026020559",
+      "starter": true,
+      "position": "C",
+      "jersey": "72",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8479420.png",
+      "points": 1.08,
+      "goals": 0.61,
+      "assists": 0.47,
+      "minutes": 22.3
+    },
+    {
       "person_id": 8484142,
       "name": "Denver Barkey",
       "team": "PHI",
@@ -221,9 +221,25 @@
       "jersey": "53",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8482809.png",
       "points": 1.06,
-      "goals": 0.49,
+      "goals": 0.48,
       "assists": 0.57,
       "minutes": 18.4
+    },
+    {
+      "person_id": 8474564,
+      "name": "Steven Stamkos",
+      "team": "NSH",
+      "opponent": "NYR",
+      "slug": "NSH_at_NYR",
+      "game_id": "2026020561",
+      "starter": false,
+      "position": "C",
+      "jersey": "91",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8474564.png",
+      "points": 1.05,
+      "goals": 0.37,
+      "assists": 0.68,
+      "minutes": 16.7
     },
     {
       "person_id": 8471675,
@@ -268,26 +284,10 @@
       "position": "D",
       "jersey": "23",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479323.png",
-      "points": 1.03,
+      "points": 1.02,
       "goals": 0.23,
       "assists": 0.8,
       "minutes": 23.7
-    },
-    {
-      "person_id": 8482097,
-      "name": "Jack Quinn",
-      "team": "BUF",
-      "opponent": "MTL",
-      "slug": "MTL_at_BUF",
-      "game_id": "2026020559",
-      "starter": false,
-      "position": "R",
-      "jersey": "22",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8482097.png",
-      "points": 1.03,
-      "goals": 0.44,
-      "assists": 0.59,
-      "minutes": 20.4
     },
     {
       "person_id": 8471215,
@@ -322,22 +322,6 @@
       "minutes": 23.2
     },
     {
-      "person_id": 8474564,
-      "name": "Steven Stamkos",
-      "team": "NSH",
-      "opponent": "NYR",
-      "slug": "NSH_at_NYR",
-      "game_id": "2026020561",
-      "starter": false,
-      "position": "C",
-      "jersey": "91",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8474564.png",
-      "points": 1.0,
-      "goals": 0.35,
-      "assists": 0.65,
-      "minutes": 16.7
-    },
-    {
       "person_id": 8478403,
       "name": "Jack Eichel",
       "team": "VGK",
@@ -352,22 +336,6 @@
       "goals": 0.38,
       "assists": 0.62,
       "minutes": 23.7
-    },
-    {
-      "person_id": 8476459,
-      "name": "Mika Zibanejad",
-      "team": "NYR",
-      "opponent": "NSH",
-      "slug": "NSH_at_NYR",
-      "game_id": "2026020561",
-      "starter": false,
-      "position": "C",
-      "jersey": "93",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476459.png",
-      "points": 0.98,
-      "goals": 0.37,
-      "assists": 0.62,
-      "minutes": 21.4
     },
     {
       "person_id": 8482078,
@@ -402,6 +370,54 @@
       "minutes": 18.7
     },
     {
+      "person_id": 8474600,
+      "name": "Roman Josi",
+      "team": "NSH",
+      "opponent": "NYR",
+      "slug": "NSH_at_NYR",
+      "game_id": "2026020561",
+      "starter": true,
+      "position": "D",
+      "jersey": "59",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8474600.png",
+      "points": 0.97,
+      "goals": 0.37,
+      "assists": 0.6,
+      "minutes": 24.8
+    },
+    {
+      "person_id": 8476459,
+      "name": "Mika Zibanejad",
+      "team": "NYR",
+      "opponent": "NSH",
+      "slug": "NSH_at_NYR",
+      "game_id": "2026020561",
+      "starter": false,
+      "position": "C",
+      "jersey": "93",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476459.png",
+      "points": 0.97,
+      "goals": 0.36,
+      "assists": 0.61,
+      "minutes": 21.2
+    },
+    {
+      "person_id": 8480018,
+      "name": "Nick Suzuki",
+      "team": "MTL",
+      "opponent": "BUF",
+      "slug": "MTL_at_BUF",
+      "game_id": "2026020559",
+      "starter": true,
+      "position": "C",
+      "jersey": "14",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8480018.png",
+      "points": 0.97,
+      "goals": 0.25,
+      "assists": 0.72,
+      "minutes": 20.1
+    },
+    {
       "person_id": 8484387,
       "name": "Matvei Michkov",
       "team": "PHI",
@@ -434,22 +450,6 @@
       "minutes": 22.0
     },
     {
-      "person_id": 8480018,
-      "name": "Nick Suzuki",
-      "team": "MTL",
-      "opponent": "BUF",
-      "slug": "MTL_at_BUF",
-      "game_id": "2026020559",
-      "starter": true,
-      "position": "C",
-      "jersey": "14",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8480018.png",
-      "points": 0.96,
-      "goals": 0.25,
-      "assists": 0.71,
-      "minutes": 20.0
-    },
-    {
       "person_id": 8485414,
       "name": "Ben Kindel",
       "team": "PIT",
@@ -466,20 +466,20 @@
       "minutes": 17.9
     },
     {
-      "person_id": 8474600,
-      "name": "Roman Josi",
-      "team": "NSH",
-      "opponent": "NYR",
-      "slug": "NSH_at_NYR",
-      "game_id": "2026020561",
+      "person_id": 8483457,
+      "name": "Lane Hutson",
+      "team": "MTL",
+      "opponent": "BUF",
+      "slug": "MTL_at_BUF",
+      "game_id": "2026020559",
       "starter": true,
       "position": "D",
-      "jersey": "59",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8474600.png",
-      "points": 0.92,
-      "goals": 0.35,
-      "assists": 0.57,
-      "minutes": 24.8
+      "jersey": "48",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483457.png",
+      "points": 0.93,
+      "goals": 0.14,
+      "assists": 0.8,
+      "minutes": 24.7
     },
     {
       "person_id": 8479337,
@@ -512,6 +512,22 @@
       "goals": 0.24,
       "assists": 0.68,
       "minutes": 19.7
+    },
+    {
+      "person_id": 8482097,
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "opponent": "MTL",
+      "slug": "MTL_at_BUF",
+      "game_id": "2026020559",
+      "starter": false,
+      "position": "R",
+      "jersey": "22",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8482097.png",
+      "points": 0.91,
+      "goals": 0.39,
+      "assists": 0.52,
+      "minutes": 19.9
     },
     {
       "person_id": 8477451,
@@ -562,38 +578,6 @@
       "minutes": 18.9
     },
     {
-      "person_id": 8483457,
-      "name": "Lane Hutson",
-      "team": "MTL",
-      "opponent": "BUF",
-      "slug": "MTL_at_BUF",
-      "game_id": "2026020559",
-      "starter": true,
-      "position": "D",
-      "jersey": "48",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483457.png",
-      "points": 0.89,
-      "goals": 0.13,
-      "assists": 0.76,
-      "minutes": 24.9
-    },
-    {
-      "person_id": 8478469,
-      "name": "Thomas Chabot",
-      "team": "OTT",
-      "opponent": "CHI",
-      "slug": "CHI_at_OTT",
-      "game_id": "2026020560",
-      "starter": true,
-      "position": "D",
-      "jersey": "72",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8478469.png",
-      "points": 0.88,
-      "goals": 0.21,
-      "assists": 0.66,
-      "minutes": 22.2
-    },
-    {
       "person_id": 8482109,
       "name": "Alexis Lafreni\u00e8re",
       "team": "NYR",
@@ -607,7 +591,7 @@
       "points": 0.87,
       "goals": 0.29,
       "assists": 0.58,
-      "minutes": 19.2
+      "minutes": 19.1
     },
     {
       "person_id": 8477986,
@@ -674,6 +658,22 @@
       "minutes": 28.8
     },
     {
+      "person_id": 8484390,
+      "name": "Roman Kantserov",
+      "team": "CHI",
+      "opponent": "OTT",
+      "slug": "CHI_at_OTT",
+      "game_id": "2026020560",
+      "starter": true,
+      "position": "R",
+      "jersey": "80",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8484390.png",
+      "points": 0.83,
+      "goals": 0.17,
+      "assists": 0.66,
+      "minutes": 18.4
+    },
+    {
       "person_id": 8480039,
       "name": "Martin Necas",
       "team": "COL",
@@ -688,22 +688,6 @@
       "goals": 0.23,
       "assists": 0.6,
       "minutes": 19.3
-    },
-    {
-      "person_id": 8484390,
-      "name": "Roman Kantserov",
-      "team": "CHI",
-      "opponent": "OTT",
-      "slug": "CHI_at_OTT",
-      "game_id": "2026020560",
-      "starter": true,
-      "position": "R",
-      "jersey": "80",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8484390.png",
-      "points": 0.82,
-      "goals": 0.17,
-      "assists": 0.65,
-      "minutes": 18.3
     },
     {
       "person_id": 8478042,
@@ -738,20 +722,20 @@
       "minutes": 17.9
     },
     {
-      "person_id": 8482092,
-      "name": "Ridly Greig",
-      "team": "OTT",
-      "opponent": "CHI",
-      "slug": "CHI_at_OTT",
-      "game_id": "2026020560",
-      "starter": true,
+      "person_id": 8477946,
+      "name": "Dylan Larkin",
+      "team": "MTL",
+      "opponent": "BUF",
+      "slug": "MTL_at_BUF",
+      "game_id": "2026020559",
+      "starter": false,
       "position": "C",
-      "jersey": "71",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8482092.png",
+      "jersey": "89",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8477946.png",
       "points": 0.81,
-      "goals": 0.25,
-      "assists": 0.56,
-      "minutes": 18.2
+      "goals": 0.35,
+      "assists": 0.47,
+      "minutes": 17.0
     },
     {
       "person_id": 8475798,
@@ -786,22 +770,6 @@
       "minutes": 13.3
     },
     {
-      "person_id": 8477946,
-      "name": "Dylan Larkin",
-      "team": "MTL",
-      "opponent": "BUF",
-      "slug": "MTL_at_BUF",
-      "game_id": "2026020559",
-      "starter": false,
-      "position": "C",
-      "jersey": "89",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8477946.png",
-      "points": 0.79,
-      "goals": 0.33,
-      "assists": 0.46,
-      "minutes": 17.0
-    },
-    {
       "person_id": 8483515,
       "name": "Juraj Slafkovsk\u00fd",
       "team": "MTL",
@@ -812,26 +780,10 @@
       "position": "L",
       "jersey": "20",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483515.png",
-      "points": 0.78,
-      "goals": 0.31,
+      "points": 0.8,
+      "goals": 0.33,
       "assists": 0.47,
-      "minutes": 18.9
-    },
-    {
-      "person_id": 8481528,
-      "name": "Dylan Cozens",
-      "team": "OTT",
-      "opponent": "CHI",
-      "slug": "CHI_at_OTT",
-      "game_id": "2026020560",
-      "starter": false,
-      "position": "C",
-      "jersey": "24",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8481528.png",
-      "points": 0.77,
-      "goals": 0.42,
-      "assists": 0.35,
-      "minutes": 16.7
+      "minutes": 19.0
     },
     {
       "person_id": 8478493,
@@ -848,38 +800,6 @@
       "goals": 0.48,
       "assists": 0.28,
       "minutes": 21.2
-    },
-    {
-      "person_id": 8480208,
-      "name": "Drake Batherson",
-      "team": "OTT",
-      "opponent": "CHI",
-      "slug": "CHI_at_OTT",
-      "game_id": "2026020560",
-      "starter": false,
-      "position": "R",
-      "jersey": "19",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8480208.png",
-      "points": 0.75,
-      "goals": 0.33,
-      "assists": 0.42,
-      "minutes": 16.9
-    },
-    {
-      "person_id": 8482105,
-      "name": "Jake Sanderson",
-      "team": "OTT",
-      "opponent": "CHI",
-      "slug": "CHI_at_OTT",
-      "game_id": "2026020560",
-      "starter": false,
-      "position": "D",
-      "jersey": "85",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8482105.png",
-      "points": 0.75,
-      "goals": 0.39,
-      "assists": 0.36,
-      "minutes": 23.8
     },
     {
       "person_id": 8477500,
@@ -1558,6 +1478,20 @@
       "slug": "SEA_at_PIT"
     },
     {
+      "name": "Jared McCann",
+      "position": "LW",
+      "team": "Seattle Kraken",
+      "teamAbbr": "SEA",
+      "player_id": 8477955,
+      "injury": "Lower Body",
+      "status": "IR",
+      "returnDate": "2026-12-18",
+      "detail": "McCann (lower body) is considered a game-time decision for Friday's matchup against the Penguins, Mike Benton of the Kraken Audio Network reports.",
+      "sits": true,
+      "opponentAbbr": "PIT",
+      "slug": "SEA_at_PIT"
+    },
+    {
       "name": "Mackie Samoskevich",
       "position": "RW",
       "team": "Seattle Kraken",
@@ -1581,20 +1515,6 @@
       "status": "IR",
       "returnDate": "2027-05-01",
       "detail": "Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months.",
-      "sits": true,
-      "opponentAbbr": "PIT",
-      "slug": "SEA_at_PIT"
-    },
-    {
-      "name": "Jared McCann",
-      "position": "LW",
-      "team": "Seattle Kraken",
-      "teamAbbr": "SEA",
-      "player_id": 8477955,
-      "injury": "Lower Body",
-      "status": "IR",
-      "returnDate": "2027-01-03",
-      "detail": "McCann (lower body) will be out for approximately 10 weeks, the team announced Sunday.",
       "sits": true,
       "opponentAbbr": "PIT",
       "slug": "SEA_at_PIT"
