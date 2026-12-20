@@ -102,12 +102,19 @@ def _nameplates(chunk: str, default: str = "") -> list[dict]:
         piece = chunk[mark.start() : end]
         name = re.search(r'player-nameplate-name"[\s\S]*?>\s*([^<]+)', piece)
         if not name:
+            # Grayed-out players have no player link. The name is a plain span.
+            name = re.search(r'player-nameplate-info">\s*<span>\s*([^<]+)', piece)
+        if not name:
             continue
+        position = mark.group(1)
+        if not position:
+            muted = re.search(r'class="small muted">\s*([A-Z])\s*<', piece)
+            position = muted.group(1) if muted else ""
         unit = re.search(r">\s*(PP[12])\s*<", piece)
         found.append(
             {
                 "name": " ".join(html.unescape(name.group(1)).split()),
-                "position": mark.group(1) or default,
+                "position": position or default,
                 "pp": unit.group(1) if unit else "",
             }
         )
