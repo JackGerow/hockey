@@ -83,6 +83,37 @@ def _goalie_row(team: str, goalie, minutes: float, shots, goals_against, line: i
     return row
 
 
+def _tally(values) -> list[int]:
+    counts = np.rint(np.asarray(values)).astype(int)
+    counts = np.clip(counts, 0, None)
+    if counts.size == 0:
+        return [0]
+    return np.bincount(counts).astype(int).tolist()
+
+
+def _player_counts(players: list[dict], batch) -> dict:
+    rows = []
+    for player in players:
+        if player.get("position") == "G" or not player.get("person_id"):
+            continue
+        key = str(player["person_id"])
+        goals = batch.goals.get(key)
+        assists = batch.assists.get(key)
+        if goals is None or assists is None:
+            continue
+        rows.append(
+            {
+                "person_id": player["person_id"],
+                "name": player["name"],
+                "team": player["team"],
+                "goals": _tally(goals),
+                "assists": _tally(assists),
+                "points": _tally(np.asarray(goals) + np.asarray(assists)),
+            }
+        )
+    return {"sims": int(len(batch.home_score)), "players": rows}
+
+
 def _line_slots(model) -> dict[int, tuple[int, int]]:
     slots: dict[int, tuple[int, int]] = {}
     counts = {"F": 0, "D": 0, "G": 0}
@@ -158,6 +189,8 @@ def run_game(home, away, game, n_sims: int, seed: int, out_dir: Path, through: s
         against = batch.home_goalie_ga if model is home else batch.away_goalie_ga
         goalie_line = slots.get(model.goalie.player_id, (1, 0))[0] if model.units else None
         players.append(_goalie_row(model.abbrev, model.goalie, minutes, shots, against, goalie_line))
+
+    (folder / "player_counts.json").write_text(json.dumps(_player_counts(players, batch), indent=2), encoding="utf-8")
 
     away_scores = batch.away_score
     home_scores = batch.home_score
