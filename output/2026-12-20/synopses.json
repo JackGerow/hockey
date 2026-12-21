@@ -1,0 +1,1222 @@
+{
+  "date": "2026-12-20",
+  "model": "qwen2.5:7b",
+  "players": {
+    "8484387": {
+      "prop": "1+ point",
+      "synopsis": "Matvei Michkov has a season rate of 62.9% for 1+ point, with a recent game against DET where he played 14.9 minutes and failed to hit the prop. His closest prop rate is 59.7% over the last five games, and the simulation average is 0.93 points per game. The Boston Bruins (BOS) allow an average of 8.11 points per game against every shooter, and for this specific shot, the allowed rate is 5.4 points."
+    },
+    "8480220": {
+      "prop": null,
+      "synopsis": "Noah Cates' closest prop rate is 1+ points at 35.1% for the season, with a simulation average of 0.6 points per game. His most recent game on 2026-12-18 against DET saw him record 0 points in 13.8 minutes."
+    },
+    "8478047": {
+      "prop": null,
+      "synopsis": "Michael Bunting's closest prop rate is 1+ points at 0.27 per game, slightly above his simulation average of 0.27. His most recent game on 2026-12-18 against DET saw him record 0 points, matching his season average. The closest prop rate for his shot volume is 2+ shots at 0.409, while his simulation average is 1.5 shots per game. Given the opponent's average allowed line of 8.11 points per game, the prop does not seem clear, with the simulation average and closest rates indicating a close match."
+    },
+    "8478569": {
+      "prop": "2+ hits",
+      "synopsis": "Noel Acciari has a season rate of 64.7% for 2+ hits and an 80.0% rate in his last five games. His most recent game on 2026-12-14 saw him record 2 hits in 15 minutes of ice time. Acciari faces the Boston Bruins (BOS) with the Boston Bruins allowing an average of 21.34 hits per game against center positions."
+    },
+    "8481533": {
+      "prop": null,
+      "synopsis": "Trevor Zegras has shown promising offensive potential, with a recent game where he scored a goal in 16 minutes of ice time. Despite the absence of a clear prop, his closest simulation rate for 1+ goal performance is 26.9%, which is slightly higher than his season average of 19.0% goals. His most recent game against Detroit saw him outperform his season average with 2.11 goals allowed per game by the opponent, indicating a favorable matchup."
+    },
+    "8477989": {
+      "prop": null,
+      "synopsis": "Christian Dvorak's closest prop rate is 1+ point at 45.9%, with a simulation average of 0.57 points per game. His most recent game on 2026-12-18 saw him score 1 goal and 1 assist, totaling 2 points in a home game against DET. The opponent's average allowed line against every shooter is 8.11 points per game, and for this specific shot, it is 5.4 points."
+    },
+    "8482159": {
+      "prop": null,
+      "synopsis": "Tyson Foerster's closest prop rate is 1+ point at 36.1%, with a recent game where he scored 1 point. His opponent, Boston Bruins, allow an average of 8.11 points per game. The closest simulation rate for 1+ points is 50.0%. Given the lack of a clear prop, the closest rates are 36.1% for 1+ points and 50.0% for 1+ points in simulations."
+    },
+    "8483787": {
+      "prop": null,
+      "synopsis": "Cole Knuble had a strong recent performance with 3 assists in 14.8 minutes against Detroit on 2026-12-18. His closest simulation rate for assists is 2+ assists at 0.053, while his season average is 0.27 assists per game. Given his recent play and the opponent's average allowed of 4.97 assists per game, there is a slight lean towards his assists prop, though no specific prop is clear."
+    },
+    "8484142": {
+      "prop": "1+ point",
+      "synopsis": "Denver Barkey has a season rate of 54.5% for 1+ point, with a recent game where he scored 3 points (2 goals, 1 assist) in 18.8 minutes. His most recent game against DET saw him perform well, and he faces BOS, who allow 8.11 points per game to centers. The prop 1+ point has a simulation average of 66.0%, making it a strong bet given his recent form and the opponent's defensive metrics."
+    },
+    "8485406": {
+      "prop": "2+ hits",
+      "synopsis": "Porter Martone has a season rate of 52.9% for 2+ hits and a recent five-game rate of 60.0%. His most recent game on 2026-12-18 against DET saw him record 3 hits in 16.6 minutes. Given the opponent's average of 21.34 hits per game, Martone's chances of hitting the prop are strong, with a simulation average of 4.6 hits per game."
+    },
+    "8478439": {
+      "prop": "2+ hits",
+      "synopsis": "Travis Konecny has a season rate of 70.4% for 2+ hits and an 80.0% rate in his last five games. His most recent game on 2026-12-18 against DET saw him record 3 hits in 17.1 minutes. The Bruins (BOS) allow an average of 21.34 hits per game, making this a favorable matchup."
+    },
+    "8476461": {
+      "prop": null,
+      "synopsis": "No prop is clear for Sean Couturier. The simulations average 0.36 points, and the season and last-five rates do not support a single prop."
+    },
+    "8477499": {
+      "prop": null,
+      "synopsis": "Rasmus Ristolainen's closest prop rate for 1+ point is 28.6%, slightly above his simulation average of 25% points per game. His most recent game on 2026-12-18 against DET saw him record 0 points, which aligns with his season average of 0.29 points per game. The Bruins (BOS) typically allow 8.11 points per game to defenseman, but Ristolainen's shot against them had a split of 2.71 points per shot."
+    },
+    "8477948": {
+      "prop": "1+ block",
+      "synopsis": "Travis Sanheim has a season rate of 75.7% for 1+ block, and his most recent game on 2026-12-18 saw him record 3 blocks in 22.3 minutes. Despite the opponent's average of 12.34 blocks allowed per game, Sanheim's recent performance suggests a strong likelihood of hitting the prop."
+    },
+    "8482142": {
+      "prop": "1+ block",
+      "synopsis": "Jamie Drysdale has a strong recent trend with a 100.0% rate over the last five games, including 5 blocks in his most recent game against DET on 2026-12-18. His season rate for blocks is 83.8%, and his simulation average is 3.1 blocks per game. Given his recent performance and the high block rate, he is a strong candidate for the 1+ block prop."
+    },
+    "8481122": {
+      "prop": "2+ hits",
+      "synopsis": "Simon Benoit has a season rate of 81.0% for 2+ hits and a recent game where he recorded 7 hits in 17 minutes against DET. His opponent, BOS, allows an average of 21.34 hits per game, which is slightly higher than Benoit's recent performance."
+    },
+    "8481546": {
+      "prop": "1+ block",
+      "synopsis": "Cam York has a strong recent performance with 100.0% of his last five games hitting the 1+ block prop. His simulation average shows 2.8 blocks per game, and his season rate is 86.2%. York blocked 4 shots in his most recent game against DET on 2026-12-18."
+    },
+    "8476372": {
+      "prop": "1+ block",
+      "synopsis": "Nick Seeler has a strong recent trend with 100.0% of his last five games resulting in 1+ blocks. His season rate for blocks is 85.7%, and the most recent game saw him record 2 blocks in 14.9 minutes. Despite facing an opponent who averages allowing 12.34 blocks per game, Seeler continues to perform well, with a simulation average of 2.4 blocks per game."
+    },
+    "8482783": {
+      "prop": null,
+      "synopsis": "Aleksei Kolosov, a left-shooting goaltender for the PHI, does not have a clear prop bet available given his current absence from games. His closest simulation rate for saves per 60 minutes is 89.5%, while the simulation average for shots against is 26.1. His most recent game, against BOS, is not available due to his current status."
+    },
+    "8477956": {
+      "prop": "1+ point",
+      "synopsis": "David Pastrnak has a season rate of 69.0% for 1+ point, with a recent game against NJD where he recorded 1 point in 19.5 minutes. Despite facing a Philadelphia team that allows 8.68 points per game on average, Pastrnak's prop of 1+ point has a simulation average of 58.9%, making it a close but slightly risky bet."
+    },
+    "8482177": {
+      "prop": null,
+      "synopsis": "Marat Khusnutdinov's closest prop rate is 0.088 for 1+ goals, which he has not achieved in the last five games. His most recent game against NJD on 2026-12-19 resulted in 0 goals, 0 assists, and 0 points. The opponent, NJD, allowed an average of 3.16 goals per game, but Khusnutdinov's shot faced an average of 1.97 goals, indicating a slightly lower than average goal-scoring opportunity."
+    },
+    "8483489": {
+      "prop": null,
+      "synopsis": "Fraser Minten's closest prop rate is 0.153 for 1+ goals, which aligns with his recent game where he played 15.8 minutes and recorded 1 shot on goal. Despite facing an opponent with an average of 3.16 goals allowed per game, Minten's recent performance suggests a lower likelihood of hitting the prop. His most recent game on 2026-12-19 against NJD resulted in no goals, assists, or points."
+    },
+    "8479987": {
+      "prop": null,
+      "synopsis": "Morgan Geekie's closest prop rate is 1+ point at 0.60, with a simulation average of 0.8 points per game. His most recent game against NJD on 2026-12-19 saw him record 1 assist and 1 point in 15.5 minutes."
+    },
+    "8485395": {
+      "prop": null,
+      "synopsis": "James Hagens has no clear prop bet available, with his closest simulation rate for 1+ points being 30.0% for the season and 33.3% for the last five games. His most recent game on 2026-12-19 against NJD saw him record 0 points, which aligns with his season average of 0.67 points per game. The Philadelphia Flyers (PHI), Hagens' upcoming opponent, allow an average of 8.68 points per game to centers, slightly higher than his season average."
+    },
+    "8478401": {
+      "prop": null,
+      "synopsis": "Pavel Zacha's closest prop rate for 1+ points is 55.9%, slightly above his simulation average of 52.5%. His most recent game against NJD on 2026-12-19 resulted in 0 points, which aligns with his season average of 0.74 points per game. The closest simulation rate for 2+ points is 18.2%, while his season rate for 2+ points is 17.6%. Given the recent game and current simulation rates, no clear prop is evident."
+    },
+    "8483930": {
+      "prop": null,
+      "synopsis": "Ivan Ivan's closest prop rate is 1+ points at 8.6%, but his recent performance shows no points in his last game against NJD on 2026-12-19. Given the simulation average of 0.09 points per game and the opponent's average allowed line of 8.68 points per game, it seems unlikely that Ivan will hit the prop."
+    },
+    "8482175": {
+      "prop": null,
+      "synopsis": "JJ Peterka's closest prop rate is 1+ point at 57.1%, with a simulation average of 0.69 points per game. His most recent game saw him score 1 goal and 1 point in 17.6 minutes against NJD, outshooting opponents with 3 shots. Given his recent performance and the simulation rate, it's clear that no prop is particularly clear, but his recent game suggests a slightly higher than average chance of hitting the 1+ point prop."
+    },
+    "8479999": {
+      "prop": null,
+      "synopsis": "Casey Mittelstadt's closest prop rate is 1+ point at 51.4%, but no prop is clear for this game. The simulation average for 1+ points is 33.6%. In his most recent game against NJD on 2026-12-19, Mittelstadt recorded 1 assist in 15.8 minutes."
+    },
+    "8480355": {
+      "prop": "2+ hits",
+      "synopsis": "Mark Kastelic has a season rate of 71.4% for 2+ hits and an 80.0% rate in his last five games. His most recent game against NJD saw him record 2 hits in 10 minutes of ice time. Given his recent performance and the opponent's average of 20.86 hits allowed per game, Kastelic presents a strong prop bet opportunity."
+    },
+    "8479661": {
+      "prop": "2+ hits",
+      "synopsis": "Tanner Jeannot has a season rate of 73.5% for 2+ hits, with an impressive 80.0% success rate in his last five games. Despite a recent game where he only recorded 1 hit (11.8 minutes played against NJD), Jeannot continues to be a solid option for prop bets, with his opponent allowing an average of 20.86 hits per game."
+    },
+    "8483505": {
+      "prop": null,
+      "synopsis": "Matthew Poitras has no clear prop bet, with his closest simulation rate for 1+ points being 23.3%. His most recent game saw him play 9.9 minutes with 2 shots, 1 hit, and 1 block, against the New Jersey Devils on 2026-12-19. The closest relevant rate is 1+ points at 23.3%, while his season average is 0.38 points per game."
+    },
+    "8481219": {
+      "prop": "1+ block",
+      "synopsis": "Jonathan Aspirot has shown consistent block production, hitting 1+ block in both his last five games and the season, with a 100.0% rate. His most recent game against NJD saw him block 2 shots, maintaining his strong performance. Despite facing an opponent with an average of 13.65 blocks allowed per game, Aspirot continues to exceed expectations with his defensive contributions."
+    },
+    "8479325": {
+      "prop": "1+ block",
+      "synopsis": "Charlie McAvoy has a season block rate of 72.4%, and while his recent game against NJD saw him record only 1 block in 24.6 minutes, his last five games have shown a 60.0% block rate. Despite the recent dip, McAvoy's strong simulation average of 2.9 blocks per game makes him a solid pick for the 1+ block prop."
+    },
+    "8477365": {
+      "prop": "1+ block",
+      "synopsis": "Connor Clifton has a season rate of 85.7% for 1+ blocks, with an 80.0% success rate in his last five games. Despite not recording a block in his most recent game against NJD, Clifton continues to be a reliable defensive presence. His opponent's average blocks allowed per game is 13.65, and for this specific shot, the average blocks allowed is 6.24."
+    },
+    "8483017": {
+      "prop": null,
+      "synopsis": "Frederic Brunet's closest prop rate is 1+ points at 35.0%, with a simulation average of 0.37 points per game. His most recent game against NJD on 2026-12-19 saw him record 0 points. The closest simulation rate for 1+ points is 0.309, while the season rate for 1+ points is 0.35."
+    },
+    "8482511": {
+      "prop": "1+ block",
+      "synopsis": "Mason Lohrei has a season block rate of 61.8%, and he has hit the 1+ block prop in all of his last five games. His most recent game against NJD saw him record 1 block in 20.3 minutes. Given his strong recent performance and the simulation average of 2.1 blocks per game, Lohrei presents a solid bet for 1+ block."
+    },
+    "8480035": {
+      "prop": null,
+      "synopsis": "Henri Jokiharju's prop is not clear, with no recent performance data to support a specific prop. The closest simulation rate for 1+ points is 11.6%, while the season average is 0.12 points per game. In his most recent game on 2026-12-19 against NJD, he recorded 0 points."
+    },
+    "8480280": {
+      "prop": "20+ saves",
+      "synopsis": "Jeremy Swayman's prop of 20+ saves is on shaky ground, with a season rate of 68.0% and a recent game where he saved 9 shots against 14 attempts in 32.5 minutes. Despite a recent subpar performance, his closest simulation rate for saves is 22.0 per 60 minutes, suggesting he has the potential to hit the prop, though the recent game indicates a lower likelihood."
+    },
+    "8478519": {
+      "prop": null,
+      "synopsis": "Anthony Cirelli's closest prop rate is 1+ points at 0.481, with a simulation rate of 1+ points at 0.301. His most recent game on 2026-12-19 against TOR saw him record 0 points. The closest prop rate for his shot volume is 2+ shots at 0.407, with an opponent's average allowed line of 25.03 shots per game."
+    },
+    "8477404": {
+      "prop": "2+ shots",
+      "synopsis": "Jake Guentzel has a season rate of 68.6% for 2+ shots, with a recent game against TOR where he took 3 shots. Despite a slight dip in his recent rate to 60.0%, Guentzel's strong simulation average of 2.8 shots per game and favorable opponent shot allowed rate of 15.63 suggest he remains a solid bet for hitting the prop."
+    },
+    "8476453": {
+      "prop": "2+ shots",
+      "synopsis": "Nikita Kucherov has a season rate of 71.4% for 2+ shots, with an impressive 80.0% success rate in his last five games. His most recent game against Toronto saw him take 6 shots, contributing 2 goals and 1 assist. Despite facing a Detroit Red Wings defense that allows 15.63 shots on goal per game, Kucherov's recent performance suggests he is a strong bet to hit the 2+ shots prop."
+    },
+    "8482201": {
+      "prop": null,
+      "synopsis": "Gage Goncalves has no clear prop bet available, with his closest simulation rate for 1+ points being 23.0%. His most recent game saw him play 11.9 minutes without registering any points, hits, or shots. The closest prop rate for Goncalves is 23.0% for 1+ points, which is slightly higher than his season average of 21.9%. Given his recent performance, it's worth noting that his opponent, Detroit Red Wings, typically allows 8.46 points per game, which is slightly above the league average."
+    },
+    "8484770": {
+      "prop": "2+ hits",
+      "synopsis": "Sam O'Reilly has a season rate of 76.9% for 2+ hits and an 80.0% rate in his last five games. His most recent game against Toronto on 2026-12-19 saw him record 3 hits in 18.2 minutes. Given his strong recent performance and the opponent's average of 23.4 hits per game, O'Reilly is a solid bet for exceeding 2 hits."
+    },
+    "8478010": {
+      "prop": null,
+      "synopsis": "Brayden Point's closest prop rate for 1+ points is 59.4%, with a simulation average of 0.67 points per game. His most recent game against Toronto on 2026-12-19 resulted in 1 assist and 1 point, while the opponent allowed an average of 8.46 points per game against every shooter."
+    },
+    "8476878": {
+      "prop": "2+ hits",
+      "synopsis": "Zemgus Girgensons has a season rate of 80.0% for 2+ hits and has maintained this rate in his last five games, hitting the prop in all of them. His most recent game against Toronto saw him record 7 hits in 19 minutes. Girgensons faces Detroit, a team allowing an average of 23.4 hits per game to centers, providing a favorable matchup. The simulation average for hits is 4.9, aligning with his recent performance."
+    },
+    "8481624": {
+      "prop": null,
+      "synopsis": "Ilya Mikheyev's closest prop rate is 1+ assist at 0.2, with a simulation average of 0.258 assists per game. His most recent game against Toronto on 2026-12-19 saw him record 1 assist in 15.9 minutes. The closest simulation rate for 2+ assists is 0.04, while the season average for assists is 0.23."
+    },
+    "8482518": {
+      "prop": "2+ hits",
+      "synopsis": "Lucas Mercuri has a season rate of 77.8% for 2+ hits and an 80.0% rate in his last five games. His most recent game against Toronto saw him record 7 hits in 9.7 minutes. Given the opponent's average of 23.4 hits per game, Mercuri's chances of hitting the prop are strong, with a simulation average of 3.7 hits per game."
+    },
+    "8477149": {
+      "prop": "2+ hits",
+      "synopsis": "Scott Sabourin's prop of 2+ hits has a season rate of 78.9%, but in his last five games, he has hit the prop only 60.0% of the time. His most recent game against TOR on 2026-12-19 saw him record 2 hits in 9.5 minutes. Given the opponent's average of 23.4 hits per game, Sabourin's recent performance suggests a slightly lower likelihood of hitting the prop, though his overall season rate remains strong."
+    },
+    "8479705": {
+      "prop": "2+ hits",
+      "synopsis": "Jeffrey Viel has a season rate of 84.4% for 2+ hits, and he has hit the prop in all of his last five games. In his most recent game on 2026-12-19 against TOR, he recorded 5 hits in 8.2 minutes. Given the opponent's average of 23.4 hits per game, Viel's recent performance and high rate make him a strong candidate for exceeding 2 hits."
+    },
+    "8474590": {
+      "prop": null,
+      "synopsis": "John Carlson's closest prop rate for 2+ points is 0.2, slightly below his simulation average of 0.66 points per game. His most recent game against Toronto on 2026-12-19 saw him record 2 points, matching his simulation average. No prop is clear given the lack of specific prop data, but his recent performance aligns closely with his simulation average."
+    },
+    "8482655": {
+      "prop": "1+ block",
+      "synopsis": "J.J. Moser has a strong recent trend with a 100.0% rate over the last five games, hitting the 1+ block prop. His most recent game against TOR saw him block 1 shot in 21.6 minutes. Moser's season rate for blocks is 68.6%, and his simulation average is 2.0 blocks per game, making him a solid bet to block at least one shot."
+    },
+    "8474151": {
+      "prop": null,
+      "synopsis": "Ryan McDonagh's closest prop rate is 1+ assist at 0.143, with a simulation rate of 0.144. His most recent game on 2026-12-19 against TOR saw him record 1 assist in 19.4 minutes. The Red Wings (DET) allow an average of 5.37 assists per game, which is slightly higher than McDonagh's recent assist rate."
+    },
+    "8478416": {
+      "prop": "1+ block",
+      "synopsis": "Erik Cernak has a season block rate of 73.1%, and his most recent game saw him record 3 blocks in 20 minutes against TOR. With a strong recent performance and a simulation average of 1.5 blocks per game, Cernak is a solid bet for 1+ block."
+    },
+    "8481719": {
+      "prop": "1+ block",
+      "synopsis": "Max Crozier has a season rate of 75.0% for 1+ blocks and an 80.0% rate in his last five games. His most recent game against Toronto saw him record 4 blocks in 20 minutes. Given his recent performance and the simulation average of 2.1 blocks per game, Crozier is a strong candidate to hit the prop."
+    },
+    "8480426": {
+      "prop": null,
+      "synopsis": "Charle-Edouard D'Astous has not been assigned a prop bet for this game. His closest simulation rate for 1+ points is 28.9%, while his season average is 0.53 points per game. In his most recent game on 2026-12-19 against TOR, he played 13.3 minutes and recorded 1 shot, 1 hit, and 1 block."
+    },
+    "8475167": {
+      "prop": null,
+      "synopsis": "Victor Hedman's closest prop rate is 1+ point at 23.3%, with a simulation average of 0.16 points per game. His most recent game against Toronto on 2026-12-19 saw him score 2 points, matching his season average of 0.27 points per game. The closest simulation rate for his recent performance is 1+ points at 14.4%. Given the lack of a selected prop, the closest rates indicate a slightly higher chance of achieving 1+ points compared to 2+ points."
+    },
+    "8476883": {
+      "prop": null,
+      "synopsis": "Andrei Vasilevskiy is out with an upper body injury and will not be playing in the upcoming game against Detroit. His closest simulation rate for saves is 25+ saves at 28%, but given his current status, no prop is clear. The closest season rate for saves is 25+ saves at 28%, with his most recent game showing 4 saves in 20 minutes against Pittsburgh on 2026-12-15."
+    },
+    "8479337": {
+      "prop": "2+ shots",
+      "synopsis": "Alex DeBrincat has an 88.6% season rate for 2+ shots, with a recent game against PHI where he failed to register any shots. Despite the recent dry spell, his opponent's average shots against (9.71) per shot attempt suggests he still has a good chance to hit the prop."
+    },
+    "8484471": {
+      "prop": null,
+      "synopsis": "Emmitt Finnie's closest prop rate for 1+ points is 42.9%, slightly above his simulation average of 47.8%. His most recent game against PHI on 2026-12-18 saw him record 0 points, which aligns with his season average of 0.54 points per game."
+    },
+    "8484794": {
+      "prop": "2+ hits",
+      "synopsis": "Michael Brandsegg-Nyg\u00e5rd has a strong recent trend with a 100.0% rate in his last five games, hitting the 2+ hits prop. His season rate is 91.4%, and the most recent game against PHI saw him record 4 hits in 15.8 minutes. The opponent, Tampa Bay Lightning, allows an average of 21.63 hits per game, providing a favorable matchup."
+    },
+    "8477429": {
+      "prop": null,
+      "synopsis": "Andrew Copp's closest prop rate is 1+ assist at 22.9%, but no prop was selected. His most recent game against PHI on 2026-12-18 saw him record 0 assists, with the closest simulation rate for assists being 22.7%. The simulation average for assists is 0.227, while the closest season rate is 0.229."
+    },
+    "8482078": {
+      "prop": "2+ shots",
+      "synopsis": "Lucas Raymond has a season rate of 80.0% for 2+ shots, with the same rate in his last five games. His most recent game against PHI on 2026-12-18 saw him take 2 shots, aligning with his recent performance. Given the opponent Tampa Bay Lightning's average of 24.63 shots against per game, the simulation average of 2.6 shots per game for Raymond suggests a strong likelihood of hitting the prop."
+    },
+    "8478042": {
+      "prop": "2+ shots",
+      "synopsis": "Viktor Arvidsson has a season rate of 71.4% for 2+ shots, with an 80.0% success rate in his last five games. Despite a recent game against PHI where he took 3 shots but did not hit the prop, his recent performance suggests he is on a strong shooting streak. His opponent, TBL, allows an average of 9.71 shots per game, which supports his chances of hitting the prop."
+    },
+    "8478434": {
+      "prop": "2+ hits",
+      "synopsis": "Keegan Kolesar has a season rate of 77.1% for 2+ hits and a recent game where he recorded 2 hits in 14.6 minutes against PHI. Despite the recent game not fully aligning with the prop, his strong season rate and recent 100.0% success in the last five games make him a player to consider for the 2+ hits prop."
+    },
+    "8481523": {
+      "prop": null,
+      "synopsis": "Kirby Dach's closest prop rate for 1+ assists is 0.206, while his simulation rate for 1+ assists is 0.225. In his most recent game on 2026-12-18 against PHI, Dach recorded 2 assists in 11.5 minutes."
+    },
+    "8477456": {
+      "prop": null,
+      "synopsis": "J.T. Compher's closest prop rate is hitting 1+ point in 39.3% of his games, with a simulation average of 0.295 points per game. His most recent game on 2026-12-18 against PHI saw him record 2 points, matching his season average of 0.46 points per game. The closest prop rate for his shot volume is 2+ shots in 46.4% of his games, with a simulation average of 0.147 shots per game."
+    },
+    "8483464": {
+      "prop": null,
+      "synopsis": "Marco Kasper, a center for the DET, has no clear prop bet available given his season and recent performance. His closest simulation rate for 1+ points is 34.2%, while his season average is 0.39 points per game. In his most recent game against PHI on 2026-12-18, he recorded 1 shot on goal and 3 hits in 11.6 minutes."
+    },
+    "8479992": {
+      "prop": null,
+      "synopsis": "Michael Rasmussen, playing for DET against TBL, has no clear prop bet as his selected prop is none. The closest rates indicate a 10.7% chance of 1+ assist and a 10.0% chance of 1+ point based on his simulation averages. His most recent game on 2026-12-18 against PHI saw him record 3 shots, 1 hit, and 1 block in 10.5 minutes, with the opponent allowing an average of 4.49 assists per game."
+    },
+    "8482802": {
+      "prop": "2+ hits",
+      "synopsis": "Carter Mazur has a season rate of 60.9% for 2+ hits, with an impressive 80.0% success rate in his last five games. Despite playing fewer than 10 minutes in his most recent game against PHI, Mazur still managed 2 hits. His opponent, TBL, allows an average of 21.63 hits per game, making this prop a strong bet."
+    },
+    "8481542": {
+      "prop": "1+ block",
+      "synopsis": "Moritz Seider has a strong recent track record with a 100.0% rate in the last five games and a season rate of 91.4% for 1+ blocks. His most recent game against PHI on 2026-12-18 saw him record 2 blocks in 23.5 minutes. Given his recent performance and the simulation average of 4.1 blocks per game, Seider is a solid bet to hit the prop."
+    },
+    "8481607": {
+      "prop": null,
+      "synopsis": "Albert Johansson, a defenseman for the DET Red Wings, has not been assigned a prop bet for this game. The closest prop rate for him is hitting 1+ assists at a rate of 16.7% over the season. His most recent game against PHI on 2026-12-18 saw him record zero points, with the opponent allowing an average of 4.49 assists per game. The simulation average for 1+ assists is 0.223."
+    },
+    "8482762": {
+      "prop": "1+ block",
+      "synopsis": "Simon Edvinsson has shown consistent block production with a 100.0% rate over the last five games, averaging 2.2 blocks per game in his season. His most recent game against PHI on 2026-12-18 saw him record 1 block in 23.9 minutes. Given the tough opponent Tampa Bay Lightning, who allow 15.6 blocks per game, Edvinsson's recent form and the simulation average of 2.2 blocks suggest a strong chance of hitting the 1+ block prop."
+    },
+    "8475753": {
+      "prop": "1+ block",
+      "synopsis": "Justin Faulk has a season block rate of 77.1%, and he hit the prop in all of his last five games. In his most recent game against PHI on 2026-12-18, he recorded 1 block in 21.3 minutes. Given his strong recent performance and the simulation average of 2.6 blocks per game, Faulk is a solid bet for 1+ blocks."
+    },
+    "8483679": {
+      "prop": null,
+      "synopsis": "Anton Johansson's closest prop rate is 1+ point at 18.2%, with a simulation average of 0.12 points per game. His most recent game on 2026-12-18 against PHI saw him record 15.2 minutes, 2 shots, and 0 points, in a game where the opponent allowed an average of 7.66 points per game to defenseman shooters."
+    },
+    "8475279": {
+      "prop": "1+ block",
+      "synopsis": "Ben Chiarot has a season block rate of 80.0%, but his most recent game against PHI saw him record 0 blocks in 15 minutes. Despite the recent slump, his simulation average of 1.5 blocks per game suggests he is still a reliable option for 1+ block props."
+    },
+    "8485545": {
+      "prop": "20+ saves",
+      "synopsis": "Michal Postava has a season rate of 60.0% for 20+ saves, with the same rate in his last five games. In his most recent game on 2026-12-17 against WSH, he recorded 23 saves in 60 minutes. Given his strong recent performance and the simulation average of 24.7 saves per 60 minutes, Postava is a solid bet to hit the 20+ saves prop."
+    },
+    "8484938": {
+      "prop": "2+ hits",
+      "synopsis": "Arttu Hyry has a season rate of 61.8% for 2+ hits and a recent game where he recorded 2 hits in 15.9 minutes against WPG. Despite the recent game falling short of the prop, his strong season rate and recent 100% success in the last five games make him a player to consider. The opponent's average hits allowed per game is 19.95, which is higher than Hyry's recent performance, suggesting a favorable matchup."
+    },
+    "8478449": {
+      "prop": null,
+      "synopsis": "Roope Hintz's closest prop rate for 1+ points is 55.9%, but no prop is clear for this game. The simulation average for 1+ points is 55.3%. In his most recent game against WPG on 2026-12-19, Hintz recorded 1 assist and 1 point in 19.7 minutes."
+    },
+    "8480027": {
+      "prop": "2+ shots",
+      "synopsis": "Jason Robertson has a season rate of 88.2% for 2+ shots, and he has hit this prop in all of his last five games. In his most recent game on 2026-12-19 against WPG, he took 5 shots. With Winnipeg allowing an average of 29.14 shots against per game, the simulation average of 3.8 shots per game suggests Robertson is well-positioned to exceed the 2+ shots prop."
+    },
+    "8484829": {
+      "prop": null,
+      "synopsis": "Justin Hryckowian's closest prop rate is 1+ points at 26.5%, but no prop is clear for this game. His most recent game saw him play 14.9 minutes with no points, while the opponent's average allowed per game is 8.57 points. The simulation average for 1+ points is 38.3%, slightly higher than his closest prop rate."
+    },
+    "8482740": {
+      "prop": "2+ shots",
+      "synopsis": "Wyatt Johnston has a season rate of 87.5% for 2+ shots, and he hit the prop in all of his last five games. In his most recent game on 2026-12-19 against WPG, he took 3 shots. With Winnipeg allowing 10.51 shots on goal per game, the simulation average of 2.9 shots suggests a strong chance of hitting the 2+ shots prop."
+    },
+    "8473994": {
+      "prop": null,
+      "synopsis": "Jamie Benn played 17.1 minutes in the most recent game against WPG, recording 1 assist and 2 shots. Given the closest simulation rate for 1+ assists at 0.215, his assist rate in the last five games is not clear. The simulation average for 1+ assists is 0.215, while the closest season rate is 0.206."
+    },
+    "8474102": {
+      "prop": "2+ hits",
+      "synopsis": "David Perron has a season rate of 55.6% for 2+ hits and a recent game rate of 60.0% in his last five games. Despite a single hit in his most recent game against WPG on 2026-12-19, Perron's recent performance suggests he is on track to meet the prop. His opponent, WPG, allows an average of 19.95 hits per game, providing a favorable matchup."
+    },
+    "8481641": {
+      "prop": "2+ hits",
+      "synopsis": "Joel Kiviranta has a season rate of 69.2% for 2+ hits and an 80.0% rate in his last five games. In his most recent game on 2026-12-19 against WPG, he recorded 3 hits in 10.9 minutes. Given the opponent's average of 19.95 hits per game, Kiviranta's recent performance and the simulation average of 3.3 hits suggest he is likely to meet the prop of 2+ hits."
+    },
+    "8479351": {
+      "prop": null,
+      "synopsis": "Sam Steel's latest game saw him play 13.1 minutes without scoring, which is in line with his season average of 15.54 minutes per game and 0.03 goals per game. Given the closest simulation rate for 1+ goal being 0.099, and considering his recent performance, no prop is clear. The closest simulation rate for 1+ goal is 0.099, while his season rate for 1+ goal is 0.032. His most recent game against WPG on 2026-12-19 had an opponent allowing 1.92 goals per game on average, which is slightly lower than the season average of 3.08 goals allowed per game."
+    },
+    "8483514": {
+      "prop": null,
+      "synopsis": "Matthew Seminoff's closest prop rate is 0.667 for 2+ shots in a season, but no prop is clear for this game. His most recent game saw him record 0 shots in 4.6 minutes against MTL. The opponent's average allowed per game for shots is 10.51, which is higher than his recent performance."
+    },
+    "8480840": {
+      "prop": null,
+      "synopsis": "Oskar B\u00e4ck's closest prop rate is 1+ point at 22.2%, but no prop is clear for this game. The simulation average for points is 0.222, slightly above his recent performance. In his most recent game against WPG on 2026-12-19, he recorded 0 points."
+    },
+    "8476278": {
+      "prop": null,
+      "synopsis": "Colin Blackwell's closest prop rate is 1+ point at 5.3%, matching his season average of 0.05 points per game. His most recent game against WPG on 2026-12-19 saw him record 0 points in 8.9 minutes. Given the opponent's average allowed line of 8.57 points per game, the simulation average of 0.101 points per game suggests a slightly lower likelihood of hitting the prop."
+    },
+    "8476902": {
+      "prop": "1+ block",
+      "synopsis": "Esa Lindell has a strong season rate of 86.2% for 1+ block, with his most recent game against WPG yielding 1 block in 25.5 minutes. Despite the recent game not hitting the prop, his simulation average of 2.2 blocks per game and season rate suggest he remains a solid bet for blocking at least one shot."
+    },
+    "8480036": {
+      "prop": "1+ block",
+      "synopsis": "Miro Heiskanen has a strong recent rate of 80.0% for 1+ block props, outperforming his season average of 72.4%. In his most recent game against WPG on 2026-12-19, Heiskanen recorded 1 block in 29.5 minutes, matching his simulation average of 2 blocks per game. His opponent, WPG, allows an average of 12.3 blocks per game, providing a favorable matchup."
+    },
+    "8481581": {
+      "prop": "1+ block",
+      "synopsis": "Thomas Harley has a strong recent performance with a 100.0% rate in blocks over the last five games. His most recent game against WPG saw him record 2 blocks in 29.2 minutes. With a simulation average of 3.3 blocks per game and a season rate of 85.3%, he is a solid bet for 1+ block."
+    },
+    "8477335": {
+      "prop": null,
+      "synopsis": "Kyle Burroughs had a minimal impact in his most recent game, logging 15.2 minutes with 1 block against Winnipeg (WPG) on 2026-12-19. Given his current metrics, the closest simulation rate for 1+ block is 0.688, while the season average is 0.94 blocks per game. With no clear prop bet available, the closest relevant rate is 0.688 for 1+ block."
+    },
+    "8485468": {
+      "prop": null,
+      "synopsis": "Trey Taylor's closest prop rate is 1+ points at 6.1%, but his recent game against Pittsburgh on 2026-11-22 saw him record zero points. The closest simulation rate for 1+ points is 6.1%, while the season average is 0.06 points per game. His opponent, Winnipeg, allows an average of 8.57 points per game, but for this specific shot, the allowed rate is 5.62 points. No prop is clear for Taylor."
+    },
+    "8478476": {
+      "prop": null,
+      "synopsis": "Kyle Capobianco's closest prop rate is 1+ point at 8.2%, but his recent game against WPG on 2026-12-19 showed no production with 1 block in 16.3 minutes. The closest simulation rate for 1+ points is 8.2%, while the opponent's average allowed per game is 8.57 points."
+    },
+    "8479193": {
+      "prop": null,
+      "synopsis": "Casey DeSmith's closest prop rate is 0.667 for 20+ saves per game, based on his season average of 18.78 saves per game. His most recent game against EDM saw him play 58.4 minutes, facing 26 shots and allowing 4 goals, which did not meet the prop. No prop is clear for DeSmith, as none was selected."
+    },
+    "8486025": {
+      "prop": null,
+      "synopsis": "Viggo Bj\u00f6rck's closest prop rate is 1+ assists at 21.6%, but no prop is clear for this game. His most recent game saw him play 14.5 minutes, recording 1 assist and 2 shots against an opponent allowing 1.53 assists per game."
+    },
+    "8476460": {
+      "prop": null,
+      "synopsis": "Mark Scheifele's closest prop rate is 1+ points at 55.8%, but no prop is clear for this game. His most recent game saw him play 20.1 minutes with 4 blocks against DAL, in a home game. The closest simulation average for points is 0.83, while the season average is 1.11 points per game. The opponent, DAL, allows an average of 2.47 points per game to centers."
+    },
+    "8478398": {
+      "prop": "2+ shots",
+      "synopsis": "Kyle Connor has a season rate of 100.0% for 2+ shots and has maintained this form in his last five games, hitting the prop in all of them. His most recent game against DAL on 2026-12-19 saw him take 5 shots, contributing to his strong performance. The opponent, Dallas Stars, allows an average of 14.18 shots per game, providing a favorable environment for Connor to continue his shooting prowess."
+    },
+    "8482149": {
+      "prop": null,
+      "synopsis": "Cole Perfetti's closest prop rate is 1+ points at 52.7%, but no prop is clear for this game. His most recent game on 2026-12-19 against DAL saw him record 0 points. The closest simulation average is 1+ points at 52.7%, matching the prop rate."
+    },
+    "8480289": {
+      "prop": null,
+      "synopsis": "Morgan Barron's most recent game saw him score 1 goal in 14 minutes against DAL, outperforming his season average of 0.27 goals per game. Given the opponent's average allowed of 2.65 goals per game, Barron's performance was strong, but no prop bet is clear based on the available rates."
+    },
+    "8480014": {
+      "prop": null,
+      "synopsis": "Gabriel Vilardi's closest prop rate is 1+ point at 48.6%, with a simulation average of 0.77 points per game. His most recent game on 2026-12-19 saw him score 1 goal and 1 point in 14.3 minutes. The closest simulation rate for 1+ point aligns with his actual performance, as he achieved 1+ point in his last five games."
+    },
+    "8476392": {
+      "prop": "2+ hits",
+      "synopsis": "Adam Lowry has a season rate of 64.9% for 2+ hits and an impressive 80.0% rate in his last five games. In his most recent game on 2026-12-19 against DAL, he recorded 5 hits. Lowry faces an opponent allowing 22.68 hits per game, making this prop a strong bet."
+    },
+    "8482110": {
+      "prop": null,
+      "synopsis": "No prop is clear for Dawson Mercer. The simulations average 0.56 points, and the season and last-five rates do not support a single prop."
+    },
+    "8480113": {
+      "prop": null,
+      "synopsis": "Alex Iafallo's closest prop rate is 1+ point at 29.4%, but no prop is clear for this game. His most recent game on 2026-12-19 saw him score 1 goal, 1 assist, and 2 points in 15.2 minutes. The closest simulation average for points is 0.384, while the opponent's average allowed per game for points is 7.32."
+    },
+    "8476480": {
+      "prop": null,
+      "synopsis": "Vladislav Namestnikov's closest prop rate is 0+ points at 25.7%, but no prop is clear for this game. The simulation average for points is 0.257, while the closest season rate is 0.182 points per game. In his most recent game on 2026-12-19 against DAL, he played 11 minutes and recorded 0 points."
+    },
+    "8484242": {
+      "prop": null,
+      "synopsis": "Brayden Yager's most recent game saw him play 11.4 minutes against DAL, recording no points. Given the closest simulation rate for 1+ points is 14.3%, and considering his opponent's average allowed per game of 2.47 points, no clear prop is evident. His latest game aligns with his season average of 0.16 points per game."
+    },
+    "8481043": {
+      "prop": "2+ hits",
+      "synopsis": "Cole Koepke has a season rate of 77.4% for 2+ hits, with a recent game showing 5 hits in 9.5 minutes against DAL on 2026-12-19. Despite a slight dip in his recent performance (60.0% over the last five games), his simulation average of 3.8 hits per game suggests he remains a solid bet for this prop."
+    },
+    "8483510": {
+      "prop": null,
+      "synopsis": "Elias Salomonsson's closest prop rate is hitting 1+ assists at 30.4%, but no prop is clear for this game. His most recent game against DAL on 2026-12-19 saw him record 4 hits and 1 block in 18.4 minutes. The closest simulation rate for 1+ assists is 30.4%, while the opponent's average allowed per game for assists is 4.68."
+    },
+    "8477504": {
+      "prop": "1+ block",
+      "synopsis": "Josh Morrissey has a season block rate of 72.7%, and a recent game rate of 60.0% in his last five games. In the most recent game on 2026-12-19 against DAL, he recorded 2 blocks in 20.7 minutes. The opponent's average blocks allowed per game is 13.0, and for this specific shot, it is 7.82 blocks allowed."
+    },
+    "8480049": {
+      "prop": "1+ block",
+      "synopsis": "Dylan Samberg has a strong recent performance with 100.0% of his last five games resulting in 1+ blocks. His most recent game against DAL saw him record 3 blocks in 21.4 minutes. Given his season rate of 73.0% for 1+ blocks, Samberg presents a solid prop bet."
+    },
+    "8480145": {
+      "prop": "2+ hits",
+      "synopsis": "Neal Pionk has a season rate of 73.0% for 2+ hits, and he showed a strong recent performance with an 80.0% rate in his last five games. Despite recording zero hits in the most recent game against DAL, his recent form and the opponent's average of 8.91 hits per game against him suggest a high likelihood of reaching the prop. His closest simulation rate for hits is 4.4 per game, which is significantly higher than his season average of 2.46."
+    },
+    "8479983": {
+      "prop": "1+ block",
+      "synopsis": "Mario Ferraro has a season rate of 75.7% for 1+ block, and his most recent game on 2026-12-19 saw him record 1 block in 20.1 minutes. Despite the opponent's average of 13 blocks allowed per game, Ferraro's recent performance and simulation average of 1.7 blocks per game suggest he is a strong candidate to hit the prop."
+    },
+    "8477938": {
+      "prop": null,
+      "synopsis": "Haydn Fleury's closest prop rate is 1+ assist at 17.6%, but no prop is clear for this game. The simulation average for assists is 0.02, while the closest season rate is 17.6%. In his most recent game on 2026-12-19 against DAL, Fleury recorded 0 assists."
+    },
+    "8482076": {
+      "prop": "20+ saves",
+      "synopsis": "Nico Daws has a season rate of 56.2% for 20+ saves and an 80.0% rate in his last five games, making him a strong candidate for the prop. However, his recent game on 2026-12-19 saw him play only 20 minutes against DAL, stopping 11 shots. Due to his current Day-To-Day injury status from illness, his availability is uncertain."
+    },
+    "8482155": {
+      "prop": "2+ shots",
+      "synopsis": "Alex Laferriere has a season rate of 90.9% for 2+ shots, with a strong recent performance hitting the prop in his last 5 games. Despite facing a Buffalo team that allows 27.54 shots per game, Laferriere's recent game against Columbus (3 SOG in 19.2 minutes) suggests he is on a hot streak. His most recent game aligns with his simulation average of 3.3 shots, making a 2+ shots prop a strong bet."
+    },
+    "8477960": {
+      "prop": "2+ shots",
+      "synopsis": "Adrian Kempe has a season rate of 78.1% for 2+ shots and has maintained a 100.0% rate in his last five games. His most recent game against CBJ saw him take 6 shots, contributing 2 assists. With Buffalo's average of 27.54 shots against per game, Kempe's chances of hitting the prop are strong."
+    },
+    "8478550": {
+      "prop": "2+ shots",
+      "synopsis": "Artemi Panarin has a season rate of 82.8% for 2+ shots, with a recent game against CBJ where he took 3 shots. Despite the opponent's average of 11.37 shots against per game, Panarin's closest prop rate in the last five games is 80.0%, making him a strong candidate for hitting the 2+ shots prop."
+    },
+    "8482124": {
+      "prop": "2+ shots",
+      "synopsis": "Quinton Byfield has a season rate of 65.5% for 2+ shots, with a recent game where he took 0 shots against CBJ on 2026-12-19. His closest simulation rate for shots is 2.5 per game, slightly above his actual average of 2.34. Given the Buffalo Sabres' average of 27.54 shots against per game, Byfield's chances of hitting the prop are strong."
+    },
+    "8475692": {
+      "prop": null,
+      "synopsis": "Mats Zuccarello's closest prop rate for 1+ points is 29.2%, slightly above his simulation average of 26.4%. His most recent game against CBJ on 2026-12-19 saw him record 0 points, which aligns with his season average of 0.33 points per game."
+    },
+    "8477942": {
+      "prop": null,
+      "synopsis": "Kevin Fiala's closest prop rate is 1+ point at 41.2%, but no prop is clear for this game. The simulation average for 1+ points is 33.6%, while the most recent game saw Fiala record 0 points in 17.6 minutes against CBJ on 2026-12-19."
+    },
+    "8479675": {
+      "prop": null,
+      "synopsis": "Trevor Moore's closest prop rate is 1+ point at 35.5%, but no specific prop was selected. His most recent game against CBJ on 2026-12-19 resulted in 0 points, with an opponent's average allowed line of 8.91 points per game. The simulation average for 1+ points is 22.5%, while the closest prop rate is 35.5%."
+    },
+    "8476469": {
+      "prop": null,
+      "synopsis": "Joel Armia's closest prop rate is 1+ point at 0.333, slightly below his simulation average of 0.22 points per game. His most recent game against CBJ on 2026-12-19 resulted in no points, aligning with his season average. The closest simulation rate for 1+ point is 0.2, while his season rate for 1+ point is 0.333."
+    },
+    "8475287": {
+      "prop": "2+ hits",
+      "synopsis": "Erik Haula has a season rate of 57.6% for 2+ hits and a recent game rate of 60.0% in his last five games. His most recent game against CBJ on 2026-12-19 resulted in 2 hits in 15.7 minutes. Given the opponent's average of 25.14 hits per game, Haula's chances of hitting the prop are strong, with a simulation average of 2.7 hits per game."
+    },
+    "8481532": {
+      "prop": null,
+      "synopsis": "Alex Turcotte's most recent game saw him score 1 goal in 9.8 minutes, outshooting opponents with 3 shots. His closest simulation rate for 1+ goals is 10.8%, while his season average is 0.19 goals per game. Given the tough opponent (BUF) and his recent performance, it's unclear if any prop bet is clear, but his recent 1+ goal rate of 18.8% is the closest match."
+    },
+    "8476872": {
+      "prop": "2+ hits",
+      "synopsis": "Scott Laughton has a season rate of 63.3% for 2+ hits, and a recent rate of 60.0% over his last five games. His most recent game against CBJ on 2026-12-19 saw him record 0 hits. Given his opponent's average of 25.14 hits per game, Laughton's chances of hitting the prop are in line with his recent form."
+    },
+    "8481732": {
+      "prop": null,
+      "synopsis": "Andre Lee's closest prop rate is 0.231 for 1+ points, which aligns with his simulation average of 0.27 points per game. His most recent game on 2026-12-19 against CBJ resulted in 11.5 minutes of ice time with 2 shots on goal, but no points scored."
+    },
+    "8476979": {
+      "prop": null,
+      "synopsis": "Erik Gustafsson's closest prop rate is 1+ assist at 40.1%, but no prop is clear for this game. His most recent game saw him record 1 assist in 18.6 minutes against CBJ on 2026-12-19. The closest simulation rate for assists is 1+ assist at 33.1%. Given his recent performance and the simulation average, Gustafsson is a safe bet for assist production."
+    },
+    "8482730": {
+      "prop": "1+ block",
+      "synopsis": "Brandt Clarke has a strong recent trend with a 100.0% rate over the last five games, hitting the 1+ block prop. His season rate for blocks is 93.9%, and his most recent game against CBJ saw him block 2 shots. Clarke's opponent, Buffalo, allows an average of 13.57 blocks per game, providing a favorable matchup."
+    },
+    "8474563": {
+      "prop": "1+ block",
+      "synopsis": "Drew Doughty has a season rate of 90.6% for 1+ block, with a strong recent performance hitting 100.0% in his last five games. His most recent game against CBJ on 2026-12-19 saw him record 1 block in 22.4 minutes. Given his recent form and the opponent's average of 13.57 blocks allowed per game, Doughty is a solid bet to block at least one shot."
+    },
+    "8476441": {
+      "prop": null,
+      "synopsis": "Joel Edmundson's closest prop rate is 1+ point at 12.1%, but no prop is clear for this game. The simulation average for 1+ points is 16.7%. In his most recent game against CBJ on 2026-12-19, Edmundson recorded 1 shot, 3 hits, and 2 blocks in 19.6 minutes."
+    },
+    "8475208": {
+      "prop": null,
+      "synopsis": "Brian Dumoulin's closest prop rate is 0.212 for 2+ shots, based on his simulation averages. His most recent game against CBJ on 2026-12-19 saw him record 0 shots, falling short of the prop. The closest simulation rate for 1+ assists is 0.288, while the season average for assists is 0.24."
+    },
+    "8479998": {
+      "prop": "1+ block",
+      "synopsis": "Mikey Anderson has a season rate of 87.9% for 1+ block, with a strong recent performance in his last game where he recorded 1 block in 21.1 minutes. Despite the opponent Buffalo's average of 13.57 blocks allowed per game, Anderson's recent rate of 80.0% suggests he remains a solid bet for this prop."
+    },
+    "8484857": {
+      "prop": null,
+      "synopsis": "No prop is clear for Carter George, with no recent game data available. The closest simulation rate for saves is 27.3 saves per 60 minutes, while the simulation rate for goals against is 3.32 goals per 60 minutes."
+    },
+    "8484145": {
+      "prop": "2+ shots",
+      "synopsis": "Zach Benson has a season rate of 72.7% for 2+ shots, with a recent game where he took 4 shots against MTL on 2026-12-18. Despite a strong recent performance, his season average of 2.52 shots per game suggests he may not quite meet the 2+ shot prop, as the simulation average of 2.7 shots per game is close but not quite hitting the mark."
+    },
+    "8482659": {
+      "prop": "2+ shots",
+      "synopsis": "Josh Doan has a season rate of 57.1% for 2+ shots, and he has hit this prop in all of his last five games. His most recent game on 2026-12-18 against MTL saw him take 6 shots, contributing to his strong recent performance. The opponent, LA Kings, allows an average of 11.48 shots per game, providing a favorable environment for Doan."
+    },
+    "8479420": {
+      "prop": "2+ shots",
+      "synopsis": "Tage Thompson has a season rate of 77.1% for 2+ shots, with an 80.0% success rate in his last five games. His most recent game on 2026-12-18 saw him take 2 shots in 23.1 minutes against MTL. Given the opponent's average of 27.91 shots against per game, Thompson's shot rate is well-supported."
+    },
+    "8482097": {
+      "prop": "2+ shots",
+      "synopsis": "Jack Quinn has a season rate of 82.9% for 2+ shots, with a strong recent performance in his most recent game where he took 4 shots against MTL. Despite facing an opponent who allows 11.48 shots per game, Quinn's recent rate of 80.0% suggests he is a solid bet to hit the prop."
+    },
+    "8483468": {
+      "prop": null,
+      "synopsis": "Jiri Kulich, playing for the BUF against LAK, has no clear prop bet available. His closest simulation rate for 1+ points is 38.9%, while his season average is 0.48 points per game. In his most recent game on 2026-12-18, Kulich played 17.6 minutes and recorded 0 points."
+    },
+    "8481522": {
+      "prop": null,
+      "synopsis": "Peyton Krebs' closest prop rate is hitting 1+ points in 31.4% of his games, but no prop is clear for this game. The simulation average suggests a 11.3% chance of 1+ goals and a 19.8% chance of 1+ points. In his most recent game on 2026-12-18 against MTL, Krebs did not record any points."
+    },
+    "8484797": {
+      "prop": null,
+      "synopsis": "Konsta Helenius had a solid recent performance in his most recent game, logging 15 minutes and taking 2 shots, but no clear prop is available. The closest simulation rate for 1+ goals is 14.1%, while the closest season rate for 1+ goals is 20%. The opponent's average allowed line against every shooter is 3.24 goals per game, and for this specific shot, the allowed rate is 1.12 goals."
+    },
+    "8480064": {
+      "prop": null,
+      "synopsis": "Josh Norris's closest prop rate is 1+ points at 38.2%, but no prop is clear for this game. The simulation average for 1+ points is 35.3%. In his most recent game on 2026-12-18 against MTL, Norris played 10.5 minutes and recorded 0 points."
+    },
+    "8482896": {
+      "prop": null,
+      "synopsis": "Tyson Kozak's closest prop rate is 1+ point at 20% for the season, with a simulation average of 0.059 points per game. His most recent game on 2026-12-18 against MTL saw him record 0 points, aligning with his season average."
+    },
+    "8475842": {
+      "prop": null,
+      "synopsis": "Sam Carrick's closest prop rate is 1+ point at 8.3%, matching his season average of 0.08 points per game. His most recent game on 2026-12-18 against MTL saw him record 0 points in 6.4 minutes."
+    },
+    "8479359": {
+      "prop": "2+ hits",
+      "synopsis": "Beck Malenstyn has a season rate of 82.9% for 2+ hits, with a recent game showing 3 hits in 7.8 minutes. Despite a slight drop in his hit rate to 80.0% in the last five games, his simulation average of 5.4 hits per game remains strong. His opponent, LA Kings, allows an average of 20.76 hits per game, providing a favorable matchup."
+    },
+    "8479941": {
+      "prop": null,
+      "synopsis": "Justin Danforth's closest prop rate is 1+ shots at 12.5%, but his recent game against EDM saw him take 2 shots. The simulation average for 1+ shots is 9.2%, while his season average is 0.38 shots per game. His opponent, LA, allows 27.91 shots per game, and for this specific shot, they allow 11.48 shots on goal."
+    },
+    "8482803": {
+      "prop": "1+ block",
+      "synopsis": "Olen Zellweger has a season rate of 67.6% for 1+ block, with a recent game showing 1 block in 21.1 minutes against MTL. Despite a slight dip in his block rate to 60.0% over the last five games, his simulation average of 1.7 blocks per game suggests he remains a solid bet for this prop."
+    },
+    "8480839": {
+      "prop": "2+ shots",
+      "synopsis": "Rasmus Dahlin has a season rate of 78.1% for 2+ shots, with an 80.0% success rate in his last five games. His most recent game on 2026-12-18 against MTL saw him take 4 shots, contributing 3 points with 3 shots on goal. Despite facing an opponent who allows 27.91 shots per game, Dahlin's recent performance suggests a high likelihood of hitting the prop."
+    },
+    "8482073": {
+      "prop": "2+ hits",
+      "synopsis": "Braden Schneider has a season rate of 77.1% for 2+ hits and a recent game where he recorded 2 hits in 23.4 minutes. His most recent game against MTL saw him play well defensively, but he did not reach the 2+ hits mark. The opponent's average hits allowed per game is 20.76, and Schneider's shot-specific rate is 9.06 hits. Given his strong recent performance and the high simulation and season rates, Schneider is a solid bet for 2+ hits."
+    },
+    "8482671": {
+      "prop": null,
+      "synopsis": "Owen Power's closest prop rate for 1+ points is 37.1%, slightly above his simulation average of 41.8%. His most recent game on 2026-12-18 against MTL saw him record 0 points in 27.4 minutes. Given the opponent's average allowed line of 8.82 points per game, Power's prop bet is not clearly defined, but his recent performance and simulation rates suggest a slightly higher likelihood of hitting the prop compared to the closest simulation average."
+    },
+    "8479982": {
+      "prop": "1+ block",
+      "synopsis": "Conor Timmins has a season rate of 90.0% for 1+ block, with an 80.0% success rate in his last five games. Despite a recent game where he recorded no blocks (0 in 11.4 minutes), his strong simulation average of 3.5 blocks per game and high season rate make him a solid pick for the prop 1+ block."
+    },
+    "8484305": {
+      "prop": null,
+      "synopsis": "Zach Metsa's closest prop rate is 1+ point at 27.2%, but no prop is clear for this game. The simulation average for 1+ points is 27.2%. In his most recent game on 2026-12-18 against MTL, Metsa scored 1 point in 9.7 minutes."
+    },
+    "8480045": {
+      "prop": "20+ saves",
+      "synopsis": "Ukko-Pekka Luukkonen has a season rate of 65.0% for 20+ saves, with a recent game where he recorded 28 saves against 31 shots in a 63.1-minute performance against the Calgary Flames on 2026-12-15. His simulation average suggests he is on track, with a 60.0% rate over the last five games. Given his strong recent form and the simulation average, he is a solid bet to hit the 20+ saves prop."
+    },
+    "8474564": {
+      "prop": null,
+      "synopsis": "Steven Stamkos played 13.5 minutes in his most recent game against NYR on 2026-12-18, scoring 1 goal and 1 point. Given his opponent's average allowed of 0.97 goals per shot, the closest simulation rate for 1+ goals is 0.259, while the season rate for 1+ goals is 0.457. No prop is clear for this player."
+    },
+    "8482145": {
+      "prop": null,
+      "synopsis": "Mavrik Bourque's closest prop rate is 1+ point at 43.3%, with a simulation average of 0.48 points per game. His most recent game on 2026-12-18 against NYR saw him score 1 assist and 1 goal, contributing 2 points. Despite facing an opponent who allows 3.28 points per game, Bourque's performance in the last five games has not clearly supported any specific prop bet."
+    },
+    "8475158": {
+      "prop": "1+ point",
+      "synopsis": "Ryan O'Reilly has a season rate of 65.7% for 1+ point, with a simulation rate of 60.0% and a recent game where he scored 1 point against NYR on 2026-12-18. Despite facing an opponent who allows 4.56 points per game, O'Reilly's recent performance and season averages suggest he is a solid bet to hit the prop."
+    },
+    "8483524": {
+      "prop": null,
+      "synopsis": "Shane Wright's closest prop rate is 1+ point at 22.9%, slightly higher than his simulation average of 25.0% points per game. His most recent game against NYR on 2026-12-18 saw him record no points, but he still faces an opponent allowing 3.28 points per game, which is slightly above his season average."
+    },
+    "8481535": {
+      "prop": null,
+      "synopsis": "Nils Hoglander's closest prop rate is 1+ point at 25.7%, but no prop is clear for this game. His most recent game saw him play 9.7 minutes against NYR with no points, while the opponent's average allowed line is 7.83 points per game. The simulation average for 1+ point is 13.3%, slightly higher than the closest prop rate."
+    },
+    "8476887": {
+      "prop": "2+ shots",
+      "synopsis": "Filip Forsberg has a season rate of 80.0% for 2+ shots, with a recent game against NYR where he took 3 shots. His opponent, NJD, allows an average of 10.42 shots against per game, and Forsberg's shot is valued at 10.42 shots per game. Given his strong recent performance and favorable shot rate, Forsberg is a solid pick for the 2+ shots prop."
+    },
+    "8477021": {
+      "prop": null,
+      "synopsis": "Alexander Kerfoot's closest prop rate is 1+ assist at 22.9%, with a recent game where he assisted twice against NYR. His opponent's average allowed for assists is 5.06 per game, and the simulation rate for 1+ assists is 27.8%. Given his recent performance and the simulation rates, no clear prop is evident."
+    },
+    "8475799": {
+      "prop": null,
+      "synopsis": "Nino Niederreiter's closest prop rate is 0.286 for 3+ shots, with a simulation average of 1.2 shots per game. No prop is clear for Niederreiter, with his most recent game showing 0 shots in 10.3 minutes against NYR. The closest rates indicate a 28.6% chance of hitting 3+ shots, while his opponent's average allowed line is 15.5 shots per game."
+    },
+    "8476539": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jonathan Marchessault. The simulations average 0.34 points, and the season and last-five rates do not support a single prop."
+    },
+    "8480835": {
+      "prop": "1+ block",
+      "synopsis": "Jack Drury has a season block rate of 80.0%, and while his most recent game against NYR saw him record 0 blocks, his last five games have shown a 60.0% rate. Despite the recent dip, his simulation average of 1.4 blocks per game suggests he is still a strong candidate for hitting the 1+ block prop."
+    },
+    "8479525": {
+      "prop": "2+ hits",
+      "synopsis": "Ross Colton has a season rate of 71.4% for 2+ hits and an 80.0% rate in his last five games. His most recent game against NYR saw him record 3 hits in 11.6 minutes. Colton faces an opponent allowing 22.36 hits per game, with his shot specifically allowing 13.11 hits."
+    },
+    "8481726": {
+      "prop": "2+ hits",
+      "synopsis": "Adam Edstrom has a season rate of 80.0% for 2+ hits, with the same rate in his last five games. His most recent game against NYR on 2026-12-18 saw him record 3 hits in 14.9 minutes. Given the opponent's average of 22.36 hits per game, Edstrom's chances of hitting the prop are strong."
+    },
+    "8482482": {
+      "prop": null,
+      "synopsis": "Adam Wilsby's closest prop rate is 1+ point at 36.8%, but no prop is clear for this game. His most recent game saw him score 1 goal and 1 point in 24.2 minutes against NYR. The closest simulation rate for 1+ points is 36.8%, while the season average is 43.0% points per game. The opponent's average allowed line against every shooter is 7.83 points per game."
+    },
+    "8474600": {
+      "prop": "2+ shots",
+      "synopsis": "Roman Josi has a season rate of 82.9% for 2+ shots, with an 80.0% rate in his last five games. Despite playing 22.1 minutes in his most recent game against NYR, Josi managed 3 shots. His opponent, NJD, allows an average of 15.5 shots per game, which is slightly higher than Josi's recent rate."
+    },
+    "8482094": {
+      "prop": null,
+      "synopsis": "Daemon Hunt's closest prop rate is 1+ points at 7.3%, with a simulation average of 0.073 points per game. His most recent game on 2026-12-18 against NYR resulted in 0 points, which aligns with his season average of 0.04 points per game."
+    },
+    "8476869": {
+      "prop": "1+ block",
+      "synopsis": "Brady Skjei has a season block rate of 71.4%, but his recent game against NYR on 2026-12-18 saw him record 0 blocks in 18.9 minutes. The closest prop rate for blocks is 71.4%, and his most recent game did not meet this prop."
+    },
+    "8479980": {
+      "prop": "1+ block",
+      "synopsis": "Nicolas Hague has a strong recent trend with a 100.0% rate in blocks over the last five games, following a 4-block performance in his most recent game against NYR. His season rate for blocks is 70.4%, and his simulation average is 2.3 blocks per game, making him a solid pick for the 1+ block prop."
+    },
+    "8481593": {
+      "prop": "2+ hits",
+      "synopsis": "Jayden Struble has a season rate of 70.6% for 2+ hits, and he has maintained a 100.0% rate in his last five games. His most recent game against NYR saw him record 3 hits in 22.2 minutes. Given the opponent's average of 22.36 hits per game, Struble's recent performance and rate suggest a strong chance of hitting the prop."
+    },
+    "8477424": {
+      "prop": "20+ saves",
+      "synopsis": "Juuse Saros is priced with a 20+ saves prop, which aligns with his season rate of 88.9%. His recent game against NYR saw him make 18 saves in 59.6 minutes, falling short of the prop. Given his strong recent form with an 80.0% rate over the last five games, Saros remains a solid option, though the prop may be a bit tight based on his most recent performance."
+    },
+    "8477015": {
+      "prop": null,
+      "synopsis": "Connor Brown's closest prop rate is 1+ point at 60.7%, but no prop is clear for this game. The simulation average for 1+ points is 55.8%. In his most recent game on 2026-12-19 against BOS, Brown recorded 1 assist in 16.4 minutes."
+    },
+    "8478414": {
+      "prop": "2+ shots",
+      "synopsis": "Timo Meier has a season rate of 83.3% for 2+ shots, with a strong recent performance in his last game where he took 2 shots against Boston. Despite a slight drop in his shot rate in the last five games to 80.0%, Meier continues to be a reliable source of shots, with the opponent allowing an average of 1.89 shots per game to right-shooting forwards. His most recent game saw him take 2 shots, aligning with his simulation average of 2.7 shots per game."
+    },
+    "8481559": {
+      "prop": "2+ shots",
+      "synopsis": "Jack Hughes has a season rate of 94.4% for 2+ shots, with an 80.0% success rate in his last five games. Despite a recent goal in his most recent game against Boston on 2026-12-19, his shot rate remains strong. The opponent's average allowed shots per game is 28.74, and for this specific shot, it is 16.63, indicating a favorable matchup."
+    },
+    "8482146": {
+      "prop": "1+ point",
+      "synopsis": "Luke Evangelista has a season rate of 48.5% for 1+ point, with a recent game against Boston where he played 16.2 minutes and failed to hit the prop. His closest simulation rate for the prop is 59.8%, and his last five games have shown a 60.0% hit rate, suggesting a slightly higher likelihood of success compared to his season average."
+    },
+    "8480002": {
+      "prop": "1+ point",
+      "synopsis": "Nico Hischier is the clearest prop at 1+ point. The simulations average 1.21 points. The season rate for that prop is 0.639, and the last-five rate is 0.8."
+    },
+    "8481721": {
+      "prop": "1+ point",
+      "synopsis": "Arseny Gritsyuk has a strong recent performance with 100.0% hitting the 1+ point prop in his last five games, including a 3-point outing in his most recent game against Boston on 2026-12-19. His season rate for 1+ points is 66.7%, and the simulation average suggests a 61.0% chance of hitting the prop. Given the high recent success and favorable opponent metrics, this prop is clear."
+    },
+    "8477511": {
+      "prop": null,
+      "synopsis": "Anthony Mantha's closest prop rate is 1+ goal at 0.238, slightly higher than his simulation average of 0.135 goals per game. His most recent game on 2026-12-19 saw him score 1 goal in 14.6 minutes, playing against Boston. The closest prop rate for his shot volume is 2+ shots at 0.286, while his simulation average is 1.5 shots per game. Given his recent performance and the opponent's average allowed line, no clear prop is evident."
+    },
+    "8478542": {
+      "prop": null,
+      "synopsis": "Evan Rodrigues' closest prop rate is 1+ point at 29.4%, slightly above his simulation average of 38%. His most recent game on 2026-12-19 against BOS saw him record no points in 11.9 minutes. Given the closest rates, no clear prop is evident."
+    },
+    "8479407": {
+      "prop": null,
+      "synopsis": "Jesper Bratt's closest prop rate is 1+ points at 44.8%, but no prop is clear for this game. His most recent game against Boston on 2026-12-19 saw him record 0 points, with the closest simulation rate of 1+ points at 44.8%. The simulation average for points is 0.59, while the closest season rate for points is 0.77."
+    },
+    "8483695": {
+      "prop": null,
+      "synopsis": "Amadeus Lombardi, a left-shooting center for the NJ Devils, has no clear prop bet available given his current statistics. The closest simulation rate for a prop bet is a 1+ point rate of 12.1%, based on his season average of 0.25 points per game. His most recent game on 2026-12-19 against Boston saw him record 12.4 minutes of ice time with no points, shots, hits, or blocks."
+    },
+    "8480003": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jesper Boqvist. The simulations average 0.35 points, and the season and last-five rates do not support a single prop."
+    },
+    "8476474": {
+      "prop": null,
+      "synopsis": "Stefan Noesen's closest prop rate is 0.119 for 1+ goals, which is slightly lower than his season average of 0.13 goals per game. His most recent game against Boston on 2026-12-19 saw him record no points, with an opponent's average allowed line of 2.91 goals per game. Noesen's opponent allowed 1.03 goals per shot on this occasion."
+    },
+    "8482684": {
+      "prop": "2+ shots",
+      "synopsis": "Luke Hughes has a season rate of 72.2% for 2+ shots, and he has hit this prop in all of his last five games. His most recent game against Boston on 2026-12-19 saw him take 7 shots, contributing to his strong recent performance. Given the opponent's average of 16.63 shots against per game, Hughes' chances of hitting the prop remain favorable."
+    },
+    "8478399": {
+      "prop": "1+ block",
+      "synopsis": "Jonas Siegenthaler has a strong recent track record with a 100.0% rate in blocks over the last five games, following a 3-block performance in his most recent game against BOS on 2026-12-19. His season rate for blocks is 91.7%, and the simulation average suggests he is likely to exceed the 1+ block prop."
+    },
+    "8484987": {
+      "prop": "1+ block",
+      "synopsis": "Anton Silaev has a strong recent trend with a 100.0% rate over the last five games, hitting the 1+ block prop. His most recent game saw him block 1 shot in 16.2 minutes against Boston. With a season rate of 91.7% for blocks, Silaev is a solid bet to continue his strong performance."
+    },
+    "8476462": {
+      "prop": "1+ block",
+      "synopsis": "Dougie Hamilton has a season block rate of 72.2% and a recent five-game rate of 80.0% for 1+ block. His most recent game on 2026-12-19 saw him record 0 blocks in 20.2 minutes. Hamilton's opponent, Boston, allows an average of 5.63 blocks per game, making him a strong candidate for this prop."
+    },
+    "8480990": {
+      "prop": null,
+      "synopsis": "Declan Chisholm's closest prop rate is 1+ point at 21.2%, but no prop is clear for this game. The simulation average for 1+ points is 11.6%, while the most recent game saw him record 0 points in 12.8 minutes against Boston on 2026-12-19. The closest season rate for points is 21.2%, with the opponent allowing an average of 8.0 points per game."
+    },
+    "8475455": {
+      "prop": "2+ hits",
+      "synopsis": "Brenden Dillon has a season rate of 78.3% for 2+ hits and an 80.0% rate in his last five games. His most recent game on 2026-12-19 against Boston saw him record 5 hits in 16.8 minutes. Despite facing an opponent who averages 19.63 hits per game, Dillon's recent performance suggests he is a strong candidate to hit the prop."
+    },
+    "8476945": {
+      "prop": "20+ saves",
+      "synopsis": "Connor Hellebuyck has a strong recent performance with an 80.0% rate of hitting 20+ saves in his last five games. His most recent game against Toronto saw him record 20 saves in 59.4 minutes. Hellebuyck's season rate for 20+ saves is 68.4%, and his simulation average suggests he is on track to meet this prop, with a simulation average of 25.0 saves per 60 minutes."
+    },
+    "8482109": {
+      "prop": null,
+      "synopsis": "Alexis Lafreni\u00e8re's closest prop rate for 1+ points is 0.528, with a simulation rate of 0.52. His most recent game on 2026-12-18 against Nashville Predators (NSH) saw him record 1 assist in 19.8 minutes. The closest prop rate for 1+ assists is 0.389, with a simulation rate of 0.41."
+    },
+    "8484210": {
+      "prop": null,
+      "synopsis": "Gabe Perreault's closest prop rate for 1+ point is 37.5%, slightly higher than his simulation average of 18.7%. His most recent game against BUF on 2026-11-25 saw him record 0 points, which aligns with his season average of 0.46 points per game. The closest simulation rate for 1+ point is 26.6%, while the season rate for 1+ point is 37.5%. The opponent's average allowed line against every shooter is 7.6 points per game, and for this specific shot, it is 4.86 points."
+    },
+    "8476459": {
+      "prop": "2+ shots",
+      "synopsis": "Mika Zibanejad has a season rate of 60.0% for 2+ shots, with an 80.0% success rate in his last five games. His most recent game against Nashville on 2026-12-18 saw him take 2 shots in 22 minutes, outperforming his season average of 2.03 shots per game. Zibanejad's opponent, the Nashville Predators, allow an average of 11.37 shots per game, which is slightly higher than his recent rate."
+    },
+    "8481789": {
+      "prop": null,
+      "synopsis": "Tye Kartye's closest prop rate for 1+ points is 38.9%, slightly above his simulation average of 24% points per game. His most recent game on 2026-12-18 against Nashville Predators (NSH) saw him record no points in 19 minutes of play."
+    },
+    "8481604": {
+      "prop": null,
+      "synopsis": "Pavel Dorofeyev's closest prop rate is 1+ point at 50.0%, with a simulation average of 0.36 points per game. His most recent game on 2026-11-30 against CAR saw him record 0 points. Given the opponent's average allowed line of 7.6 points per game, this prop seems unlikely to hit."
+    },
+    "8476468": {
+      "prop": null,
+      "synopsis": "J.T. Miller's closest prop rate is 0.55 for 1+ points, but no prop is clear for this game. His most recent game on 2026-12-18 against NSH resulted in 0 points, with an opponent's average allowed line of 7.6 points per game. The simulation average for 1+ points is 0.55, matching the closest prop rate."
+    },
+    "8482157": {
+      "prop": "2+ hits",
+      "synopsis": "Will Cuylle has a strong recent trend with a 100.0% rate in the last five games, outperforming his season average of 88.9% with 2+ hits. His most recent game against Nashville on 2026-12-18 saw him record 2 hits in 19.8 minutes. Given his recent form and the opponent's average of 22.57 hits per game, Cuylle is a solid pick for the 2+ hits prop."
+    },
+    "8475765": {
+      "prop": null,
+      "synopsis": "Vladimir Tarasenko's closest prop rate is 1+ points at 36.6%, but no prop is clear for this game. His most recent game on 2026-12-18 against Nashville (NSH) saw him record 0 points, with an opponent's average allowed line of 7.6 points per game. The closest simulation rate for 1+ points is 36.6%, while the season average is 0.57 points per game."
+    },
+    "8480802": {
+      "prop": null,
+      "synopsis": "Ryan McLeod's closest prop rate is 1+ point at 25.0%, but no specific prop was selected. His most recent game on 2026-12-18 against NSH resulted in 0 points, with the closest simulation average being 0.086 points per game. The opponent's average allowed line against every shooter is 7.6 points per game, and for this specific shot, it is 4.86 points per shot."
+    },
+    "8484136": {
+      "prop": null,
+      "synopsis": "Max Sasson, a left-shooting center for the NYR, has not been assigned a prop bet for this game. The closest prop rate for him is hitting 1+ points in a game at a rate of 21.1%, though his recent game against Nashville did not yield any points. The closest simulation rate for points is 13.7%, with an opponent's average allowed line of 7.6 points per game. Given his recent performance and the simulation rates, it appears no clear prop is evident for Sasson."
+    },
+    "8483690": {
+      "prop": null,
+      "synopsis": "Noah Laba's closest prop rate is 1+ assist at 19.4%, but no prop is clear for this game. The closest simulation rate is 1+ assist at 10.7%. In his most recent game on 2026-12-18 against NSH, Laba had 1 assist in 10.6 minutes. The opponent, Nashville Predators, allowed an average of 4.8 assists per game, which is slightly higher than Laba's recent performance."
+    },
+    "8482877": {
+      "prop": "2+ hits",
+      "synopsis": "Jaroslav Chmelar has a season rate of 71.4% for 2+ hits and an 80.0% rate in his last five games. His most recent game on 2026-12-18 against Nashville Predators (NSH) saw him record only 1 hit in 12.7 minutes. Despite facing an opponent who averages 22.57 hits per game, Chmelar's recent performance suggests he is trending positively in this category."
+    },
+    "8479323": {
+      "prop": "1+ block",
+      "synopsis": "Adam Fox has a season rate of 71.4% for 1+ blocks and an 80.0% rate in his last five games. His most recent game on 2026-12-18 against Nashville Predators (NSH) saw him record 1 block in 24.8 minutes. Given the opponent's average of 15.11 blocks allowed per game, Fox's recent performance and rate suggest he is a strong candidate to hit the prop."
+    },
+    "8478882": {
+      "prop": null,
+      "synopsis": "Vladislav Gavrikov's closest prop rate is 1+ assist at 27.8%, but no prop is clear for this game. His most recent game on 2026-12-18 against NSH saw him record 1 assist in 18.1 minutes. The closest simulation rate for assists is 1+ assist at 26.5%. Given his recent performance and the simulation average, Gavrikov's assist prop seems slightly favorable, though no specific prop is clearly defined."
+    },
+    "8477969": {
+      "prop": "1+ block",
+      "synopsis": "Marcus Pettersson has a season rate of 72.2% for 1+ block, with a recent game showing 2 blocks in 19.8 minutes against Nashville. Despite a slight dip in his block rate to 60.0% over the last five games, Pettersson continues to be a reliable defensive presence. His opponent's average blocks allowed is 15.11 per game, which is slightly higher than his recent performance."
+    },
+    "8480434": {
+      "prop": "1+ block",
+      "synopsis": "Sean Durzi has a strong recent trend with 100.0% of his last five games resulting in 1+ blocks, matching his season rate of 82.1%. Despite playing fewer minutes in his most recent game (16.1 minutes), Durzi still managed 2 blocks. His opponent, NYI, allows an average of 15.11 blocks per game, providing a favorable environment for Durzi to block shots. However, his injury status remains Day-To-Day due to an undisclosed issue."
+    },
+    "8481525": {
+      "prop": null,
+      "synopsis": "Matthew Robertson's closest prop rate is 1+ shots at 16.7%, but his recent game against Nashville (NSH) on 2026-12-18 saw him record only 0 shots. The closest simulation rate for 1+ shots is 6.9%. Given his recent performance and the simulation average, it's unlikely that Robertson will hit the prop."
+    },
+    "8482666": {
+      "prop": null,
+      "synopsis": "Scott Morrow's closest prop rate for 1+ points is 0.143, slightly above his simulation average of 0.21 points per game. His most recent game on 2026-12-18 against Nashville Predators (NSH) saw him record 0 minutes, 0 goals, 0 assists, and 0 points, with 2 shots on goal. The closest prop rate for 2+ shots is 0.238, while his opponent Nashville allowed an average of 29.69 shots on goal per game."
+    },
+    "8482193": {
+      "prop": "20+ saves",
+      "synopsis": "Dylan Garand has a strong recent trend with an 80.0% rate of hitting 20+ saves in his last five games, outperforming his season average of 63.6%. His most recent game against PHI saw him record 26 saves in 57.8 minutes, maintaining his high performance. While his season average of 21.91 saves per game is close, his recent form suggests he is on track to meet or exceed the 20+ saves prop."
+    },
+    "8477500": {
+      "prop": "2+ shots",
+      "synopsis": "Bo Horvat's prop of 2+ shots is not clear, but his season rate of 85.7% suggests he has a strong history in this area. Despite his recent game against VGK where he had no shots, Horvat's Day-To-Day injury status with an undisclosed injury could impact his performance. The closest simulation rate is 85.7%, aligning with his season rate."
+    },
+    "8478445": {
+      "prop": null,
+      "synopsis": "Mathew Barzal's closest prop rate is 1+ assist at 35.3%, but no prop is clear for this game. His most recent game saw him score 1 goal in 20.4 minutes against VGK, outshooting the opponent's average allowed of 10.81 shots per game. The simulation average for 1+ assists is 35.4%, closely matching his closest prop rate."
+    },
+    "8481601": {
+      "prop": null,
+      "synopsis": "No prop is clear for Simon Holmstrom. The simulations average 0.45 points, and the season and last-five rates do not support a single prop."
+    },
+    "8482476": {
+      "prop": "2+ hits",
+      "synopsis": "Emil Heineman has a season rate of 77.1% for 2+ hits and an 80.0% rate in his last five games. His most recent game on 2026-12-18 against VGK saw him record 4 hits in 20 minutes of ice time. Given his strong recent performance and the opponent's average of 22.36 hits per game, Heineman is a solid bet for exceeding 2 hits."
+    },
+    "8475170": {
+      "prop": "2+ hits",
+      "synopsis": "Brayden Schenn has a season rate of 65.7% for 2+ hits and an 80.0% rate in his last five games. His most recent game against VGK saw him record 2 hits in 18.2 minutes. Given his recent form and the opponent's average of 22.36 hits per game, Schenn is a strong candidate for exceeding 2 hits."
+    },
+    "8485388": {
+      "prop": "2+ hits",
+      "synopsis": "Victor Eklund has a season rate of 80.0% for 2+ hits and a recent game where he recorded 4 hits in 15.2 minutes against VGK. Despite facing an opponent who averages allowing 22.36 hits per game, Eklund's recent performance and season rate suggest he is a strong candidate for exceeding 2 hits."
+    },
+    "8483441": {
+      "prop": null,
+      "synopsis": "Quinn Finley's closest prop rate is 1+ point at 25.0%, with a simulation average of 0.34 points per game. His most recent game on 2026-12-18 against VGK saw him score 2 points, matching his season average. The closest simulation rate for 2+ points is 4.6%, indicating a low likelihood of hitting this prop."
+    },
+    "8476292": {
+      "prop": null,
+      "synopsis": "Ondrej Palat's closest prop rate is 1+ point at 22.9%, but no prop is clear for this game. His most recent game on 2026-12-18 against VGK saw him record 0 points, with an opponent's average allowed line of 8.31 points per game. The simulation average for 1+ point is 27.8%, while the closest prop rate is 22.9%."
+    },
+    "8476419": {
+      "prop": "2+ hits",
+      "synopsis": "Jean-Gabriel Pageau has a season rate of 71.9% for 2+ hits, with a recent game showing 3 hits in 15.9 minutes against VGK on 2026-12-18. His closest prop rate in the last five games is 60.0%, slightly below his season average."
+    },
+    "8475231": {
+      "prop": null,
+      "synopsis": "Casey Cizikas has a closest simulation rate of 12.5% for 1+ goals and 8.0% for 2+ points over his last five games, but no prop is clear. His most recent game against VGK on 2026-12-18 saw him record 3 hits in 11.1 minutes, with the opponent allowing an average of 1.97 goals per game against him."
+    },
+    "8482070": {
+      "prop": "2+ hits",
+      "synopsis": "Mitchell Chaffee has a season rate of 55.0% for 2+ hits and an 80.0% rate in his last five games. Despite playing just 4.5 minutes in his most recent game against VGK, he managed 1 hit. His opponent, NYR, allows an average of 22.36 hits per game, which is slightly higher than his recent rate. However, Chaffee is currently Day-To-Day with a lower body injury, which could impact his availability."
+    },
+    "8481711": {
+      "prop": null,
+      "synopsis": "Matias Maccelli's closest prop rate for 1+ points is 0.58 per game, slightly above his simulation average of 0.47. His most recent game against VGK on 2026-12-18 saw him record 0 points, aligning with his season average. No prop is clear, with the closest being 1+ points at 0.58."
+    },
+    "8479378": {
+      "prop": "1+ block",
+      "synopsis": "Logan Stanley has a season rate of 75.0% for 1+ block, with an 80.0% success rate in his last five games. His most recent game against VGK saw him record 1 block in 23.9 minutes. Given his recent form and the simulation average of 1.8 blocks per game, Stanley is a strong candidate to hit the prop."
+    },
+    "8485366": {
+      "prop": "2+ shots",
+      "synopsis": "Matthew Schaefer has a season rate of 82.9% for 2+ shots, and he has hit this prop in all of his last five games. His most recent game against VGK saw him take 5 shots, contributing 2 assists. Schaefer's opponent, NYR, allows an average of 16.94 shots per game to defenseman, which is slightly above his season average."
+    },
+    "8476917": {
+      "prop": "1+ block",
+      "synopsis": "Adam Pelech has shown strong block production recently, hitting 1+ block in all of his last five games. His season rate of 80.0% in blocks is also robust, and he recorded 3 blocks in his most recent game against VGK. With an opponent allowing an average of 13.72 blocks per game, Pelech is well-positioned to continue his block production."
+    },
+    "8482516": {
+      "prop": null,
+      "synopsis": "Matthew Kessel's closest prop rate for 1+ points is 28.7%, slightly higher than his season average of 29.0% points per game. His most recent game against VGK on 2026-12-18 saw him record 0 points, which aligns with the simulation average of 0.287 points per game."
+    },
+    "8477018": {
+      "prop": "1+ block",
+      "synopsis": "Ben Hutton has a season block rate of 55.0%, and a recent five-game rate of 60.0%. His most recent game against VGK saw him record 0 blocks in 16.2 minutes. Given his strong recent form, Hutton offers value for the 1+ block prop."
+    },
+    "8476429": {
+      "prop": null,
+      "synopsis": "Scott Mayfield's closest prop rate is 1+ points at 0.08 per game, matching his simulation average. However, no prop is clear for this game against NYR, with the closest rates being 1+ points at 0.08 and 1+ assists at 0.02. His most recent game on 2026-12-18 against VGK saw him record 1 shot and 0 blocks in 12.2 minutes."
+    },
+    "8478009": {
+      "prop": "20+ saves",
+      "synopsis": "Ilya Sorokin has a season rate of 84.0% for 20+ saves, with a recent game where he recorded 36 saves against 38 shots in a 62.2-minute performance against VGK on 2026-12-18. His closest simulation rate is 84.0%, aligning well with his recent form."
+    },
+    "8483445": {
+      "prop": "2+ shots",
+      "synopsis": "Cutter Gauthier has a season rate of 91.7% for 2+ shots, and he has hit this prop in all of his last five games. His most recent game against MIN on 2026-12-18 saw him take 2 shots, falling just short of the 2+ shots prop. Given the opponent's average of 15.03 shots against per game, Gauthier's recent performance and the simulation average of 4.0 shots per game suggest he has a strong chance of reaching the prop again."
+    },
+    "8484238": {
+      "prop": "1+ block",
+      "synopsis": "Anton Wahlberg has a season block rate of 60.0%, and his most recent game against MIN on 2026-12-18 saw him record 1 block in 13.1 minutes. The closest simulation average for blocks is 1.4 per game, matching his season average."
+    },
+    "8484153": {
+      "prop": null,
+      "synopsis": "Leo Carlsson's closest prop rate is 1+ point at 65.6%, but no prop is clear for this game. His most recent game saw him score 1 goal in 20.4 minutes against MIN on 2026-12-18. The Oilers (EDM) allow an average of 6.92 points per game, and Carlsson's shot is valued at 4.16 points per shot."
+    },
+    "8473986": {
+      "prop": null,
+      "synopsis": "Alex Killorn's closest prop rate is 1+ points at 23.8%, but no prop is clear for this game. His latest game against MIN on 2026-12-18 saw him record 0 points, with the Oilers (EDM) allowing an average of 6.92 points per game against every shooter. The simulation average for 1+ points is 23.8%, while the closest prop rate is also 23.8%."
+    },
+    "8475798": {
+      "prop": null,
+      "synopsis": "Mikael Granlund's closest prop rate is 1+ assist at 0.528, with a simulation average of 0.383 assists per game. His most recent game against MIN on 2026-12-18 saw him record 0 assists in 19.6 minutes. The closest rates indicate a slightly lower likelihood of hitting the prop compared to his historical performance."
+    },
+    "8484762": {
+      "prop": "2+ shots",
+      "synopsis": "Beckett Sennecke has a season rate of 75.8% for 2+ shots and has maintained a 100.0% rate in his last five games. His most recent game against MIN on 2026-12-18 saw him take 7 shots, contributing to his strong recent performance. Despite facing an Edmonton Oilers team that allows 11.29 shots per game, Sennecke's recent form suggests he is likely to hit the prop of 2+ shots."
+    },
+    "8484201": {
+      "prop": null,
+      "synopsis": "Nico Myatovic's closest prop rate is 1+ point at 22.2%, with a simulation average of 0.3 points per game. His most recent game saw him score 1 goal and 1 point in 14 minutes against MIN, outperforming his season average of 0.22 points per game."
+    },
+    "8480068": {
+      "prop": null,
+      "synopsis": "Ryan Poehling's closest prop rate for 1+ points is 31.3%, slightly below his season average of 53.0% points per game. His most recent game against MIN on 2026-12-18 saw him record 0 points, which aligns with the simulation average of 0.313 for 1+ points."
+    },
+    "8481538": {
+      "prop": "2+ hits",
+      "synopsis": "Judd Caulfield has a season rate of 97.1% for 2+ hits, and he has maintained a 100.0% rate in his last five games. His most recent game against MIN on 2026-12-18 saw him record 2 hits in 15.3 minutes. Given the opponent's average of 23.76 hits per game, Caulfield's recent performance and high rate make him a strong candidate for exceeding 2 hits."
+    },
+    "8482118": {
+      "prop": null,
+      "synopsis": "Sam Colangelo's closest prop rate is 0.077 for 1+ goals, which aligns with his simulation average of 0.08 goals per game. In his most recent game against MIN on 2026-12-18, Colangelo did not score any goals or assists, playing 10.7 minutes."
+    },
+    "8481754": {
+      "prop": "2+ hits",
+      "synopsis": "Nikita Nesterenko has a season rate of 68.6% for 2+ hits, with an even higher rate of 80.0% in his last five games. His most recent game against MIN on 2026-12-18 saw him record 3 hits in 11 minutes. Given the opponent's average of 23.76 hits per game, Nesterenko's recent form suggests he is likely to meet the prop bet."
+    },
+    "8478421": {
+      "prop": "2+ hits",
+      "synopsis": "A.J. Greer has a season rate of 90.0% for 2+ hits, with a strong recent performance in his last game where he recorded 3 hits in 9.8 minutes. Despite facing an Edmonton Oilers team that allows 23.76 hits per game, Greer's recent form suggests he is a solid bet to hit the prop."
+    },
+    "8482178": {
+      "prop": "1+ block",
+      "synopsis": "Ian Moore has a season block rate of 76.5% and a recent five-game rate of 80.0%, making him a strong candidate for 1+ block. His most recent game against MIN on 2026-12-18 saw him record 1 block in 17.4 minutes. Considering the opponent's average of 12.42 blocks per game, Moore's simulation average of 2.2 blocks per game supports his prop bet."
+    },
+    "8481605": {
+      "prop": "1+ block",
+      "synopsis": "Jackson LaCombe has a season block rate of 83.8%, and in his most recent game against MIN, he recorded 5 blocks in 26.8 minutes. Despite facing an Edmonton Oilers team that averages 12.42 blocks against, LaCombe's recent performance suggests a strong likelihood of hitting the 1+ block prop."
+    },
+    "8483482": {
+      "prop": null,
+      "synopsis": "Tristan Luneau's closest prop rate is 1+ points at 35.9%, but no prop is clear for this game. His most recent game against MIN on 2026-12-18 saw him record 1 hit and 1 block in 22.1 minutes. The Edmonton Oilers (EDM), Luneau's opponent, allow an average of 2.63 goals per game, which is slightly higher than the simulation average of 2.46 goals per game for Luneau."
+    },
+    "8484859": {
+      "prop": "1+ block",
+      "synopsis": "Stian Solberg has a season block rate of 66.7%, and a recent game against MIN saw him record 2 blocks in 17.9 minutes. Despite facing an Edmonton Oilers team that allows 12.42 blocks per game, Solberg's recent performance suggests a strong likelihood of hitting the 1+ block prop."
+    },
+    "8483490": {
+      "prop": "1+ block",
+      "synopsis": "Pavel Mintyukov has a season block rate of 75.8%, and while his most recent game against MIN saw him record 2 blocks in 15.3 minutes, his recent form has dipped slightly with a 60.0% rate over the last five games. Despite facing an Edmonton Oilers team that allows an average of 12.42 blocks per game, his closest simulation rate for blocks is 1.4 per game, suggesting a 1+ block prop is within reach but with some recent inconsistency."
+    },
+    "8481563": {
+      "prop": null,
+      "synopsis": "Drew Helleson's closest prop rate is 1+ point at 22.7%, but no prop is clear for this game. His most recent game against MIN on 2026-12-18 resulted in 0 points, with an opponent's average allowed line of 6.92 points per game. The simulation average for 1+ points is 22.7%, while the closest season rate is also 22.7%."
+    },
+    "8478024": {
+      "prop": "20+ saves",
+      "synopsis": "Ville Husso has a season rate of 60.0% for 20+ saves, with an impressive 80.0% success rate in his last five games. In his most recent game on 2026-12-18 against MIN, Husso recorded 22 saves in 57.5 minutes. Given his recent form and the simulation average of 26.2 saves over 60.6 minutes, Husso is a strong candidate to hit the 20+ saves prop."
+    },
+    "8478402": {
+      "prop": "2+ shots",
+      "synopsis": "Connor McDavid has a season rate of 86.8% for 2+ shots, with a recent game where he took 1 shot. Despite the low shot volume in his most recent game against UTA, his strong season rate and favorable opponent shooting average of 2.22 goals per game make him a prop bet worth considering. His closest prop rate is 80.0% over the last five games."
+    },
+    "8481617": {
+      "prop": "2+ hits",
+      "synopsis": "Vasily Podkolzin has a season rate of 84.2% for 2+ hits, with a recent game where he recorded 0 hits in 18.7 minutes against UTA. Despite a slight dip in his recent performance, his strong season average suggests he is a player to consider for this prop bet."
+    },
+    "8477934": {
+      "prop": "2+ shots",
+      "synopsis": "Leon Draisaitl has a season rate of 92.1% for 2+ shots, with an 80.0% rate in his last five games. Despite a recent game against UTA where he took 5 shots, he did not reach 2+ shots. The opponent's average allowed for shots is 15.41, which is slightly higher than Draisaitl's recent shot rate."
+    },
+    "8482703": {
+      "prop": "2+ hits",
+      "synopsis": "Colton Dach has a season rate of 74.2% for 2+ hits, and he has hit the prop in all of his last five games. His most recent game on 2026-12-19 against UTA saw him record 2 hits in 14.1 minutes. Dach faces an opponent allowing 20.92 hits per game, with a simulation average of 6.0 hits per game."
+    },
+    "8476454": {
+      "prop": null,
+      "synopsis": "Ryan Nugent-Hopkins has not been assigned a prop bet for this game. The closest prop rate for 1+ points is 45.8%, while his simulation average suggests a 49.6% chance of scoring 1+ points. His most recent game on 2026-12-19 against UTA saw him record zero points in 16.9 minutes."
+    },
+    "8477953": {
+      "prop": "2+ hits",
+      "synopsis": "Kasperi Kapanen has a season rate of 55.3% for 2+ hits and a recent five-game rate of 60.0%. His most recent game on 2026-12-19 saw him record 1 hit in 17.2 minutes. Despite facing an opponent who averages allowing 20.92 hits per game, Kapanen's recent performance suggests he is trending positively in this category."
+    },
+    "8477450": {
+      "prop": "2+ hits",
+      "synopsis": "Jason Dickinson has a season rate of 60.7% for 2+ hits and an impressive 80.0% rate over his last five games. His most recent game on 2026-12-19 against UTA saw him record 3 hits in 14.2 minutes. Despite facing an opponent who averages allowing 20.92 hits per game, Dickinson's recent form suggests he is a strong candidate to hit the prop."
+    },
+    "8480029": {
+      "prop": "2+ hits",
+      "synopsis": "Alex Formenton has a season rate of 71.1% for 2+ hits and a recent game where he recorded 3 hits in 14.4 minutes. Despite facing an opponent who averages allowing 20.92 hits per game, Formenton's recent performance suggests a strong likelihood of reaching the prop, with his last five games hitting the prop 100.0%. His most recent game against UTA saw him contribute 3 hits."
+    },
+    "8478472": {
+      "prop": "2+ hits",
+      "synopsis": "Mathieu Joseph has a season rate of 68.4% for 2+ hits, with a recent game showing 2 hits in 13.9 minutes. Despite a slight dip in his recent rate to 60.0%, Joseph's simulation average of 3.5 hits per game suggests he remains a solid play for this prop. His opponent, Anaheim, allows an average of 20.92 hits per game, providing a favorable matchup."
+    },
+    "8479638": {
+      "prop": null,
+      "synopsis": "Justin Brazeau's closest prop rate is 1+ point at 9.1%, with a simulation average of 0.24 points per game. His most recent game on 2026-12-19 against UTA saw him record 0 points. The closest simulation rate for 1+ point aligns with his actual performance, as his season average is 0.09 points per game."
+    },
+    "8483512": {
+      "prop": null,
+      "synopsis": "Matt Savoie, a right-shooting center for EDM, has not been assigned a prop bet for this game. The closest simulation rate for 1+ points is 13.9%, while the season rate for any prop bet is 0%. His most recent game on 2026-12-19 against UTA saw him record no points, with an opponent's average allowed line of 10.08 points per game."
+    },
+    "8486161": {
+      "prop": null,
+      "synopsis": "Owen Michaels' closest prop rate is 1+ point at 15.8%, but no prop is clear for this game. The simulation average for points is 0.12, slightly below his season average of 0.16 points per game. His most recent game on 2026-12-19 against UTA saw him record 0 points in 6.4 minutes."
+    },
+    "8475218": {
+      "prop": null,
+      "synopsis": "Mattias Ekholm's closest prop rate is 1+ points at 44.4%, but no prop is clear for this game. The simulation average for 1+ points is 37.8%. In his most recent game on 2026-12-19 against UTA, he recorded 3 shots and 0 blocks in 20.8 minutes."
+    },
+    "8480803": {
+      "prop": "1+ point",
+      "synopsis": "Evan Bouchard has a strong recent performance with 100.0% hitting the 1+ point prop in his last five games. His most recent game against UTA saw him play 27.2 minutes, record 1 assist, and contribute 1 point. With Edmonton Oilers facing Anaheim Ducks, Bouchard's prop rate of 73.1% and simulation average of 1.06 points per game make him a solid pick. The Oilers' opponent, Anaheim, allows an average of 10.08 points per game to defensemen, supporting his chances of success."
+    },
+    "8478854": {
+      "prop": null,
+      "synopsis": "Ryan Shea's closest prop rate for 1+ points is 0.302, slightly higher than his simulation average of 0.36 points per game. His most recent game on 2026-12-19 against UTA saw him record 1 shot on goal and 1 block in 23.1 minutes, aligning with his simulation average of 0.9 shots on goal and 1.1 blocks per game."
+    },
+    "8476473": {
+      "prop": "1+ block",
+      "synopsis": "Connor Murphy has a strong season rate of 89.5% for 1+ block, with a recent game showing 0 blocks in 22.6 minutes against UTA. Despite the recent dip, his simulation average of 3.6 blocks per game suggests he is a solid bet to hit the prop."
+    },
+    "8480834": {
+      "prop": null,
+      "synopsis": "Ty Emberson's closest prop rate is 1+ points at 6.5%, but no prop is clear for this game. The simulation average for points is 10.4%, while the closest season rate is 6.5%. In his most recent game on 2026-12-19 against UTA, Emberson recorded 0 points."
+    },
+    "8478013": {
+      "prop": "1+ block",
+      "synopsis": "Jake Walman has a season block rate of 76.5% and a recent five-game rate of 80.0%, making him a strong candidate for 1+ block. His most recent game on 2026-12-19 saw him record 2 blocks in 12.7 minutes. Given his opponent's average of 15.35 blocks allowed per game, Walman's chances of blocking a shot are favorable."
+    },
+    "8482221": {
+      "prop": "20+ saves",
+      "synopsis": "Devon Levi's season rate for 20+ saves is 72.7%, with a recent game where he recorded 21 saves against 22 shots in a home game against DAL on 2026-12-17. His closest simulation rate for the selected prop is 60.0% over the last five games. Levi is currently averaging 23.36 saves per game this season."
+    },
+    "8474586": {
+      "prop": null,
+      "synopsis": "Jordan Eberle's closest simulation rate for 1+ points is 0.565, slightly higher than his season average of 0.82 points per game. His most recent game against PIT on 2026-12-18 saw him score 3 points, outperforming his season average. The closest season rate for 2+ points is 0.088, while his simulation rate for 2+ points is 0.209."
+    },
+    "8481554": {
+      "prop": null,
+      "synopsis": "Kaapo Kakko's closest prop rate is 1+ assist at 38.2%, with a simulation average of 0.37 assists per game. His most recent game against PIT on 2026-12-18 saw him record 2 assists, matching the prop. The closest simulation rate for 2+ assists is 5.0%, which he did not hit in this game."
+    },
+    "8482665": {
+      "prop": "1+ point",
+      "synopsis": "Matty Beniers has a 62.5% simulation rate for 1+ point, with a recent game where he scored 3 points against PIT. His season rate is 55.9%, and the closest prop rate is 60.0% over his last five games."
+    },
+    "8476905": {
+      "prop": null,
+      "synopsis": "Chandler Stephenson's closest prop rate is 1+ points at 41.2%, but no prop is clear for this game. His most recent game against PIT on 2026-12-18 resulted in 0 points, with an opponent's average allowed line of 7.26 points per game. The simulation average for 1+ points is 41.4%, matching the closest season rate."
+    },
+    "8477955": {
+      "prop": "2+ shots",
+      "synopsis": "Jared McCann has a season rate of 75.0% for 2+ shots, with a recent game against PIT where he took 2 shots. His opponent, the Penguins, allow an average of 16.6 shots against per game, which is slightly higher than McCann's recent shot attempts."
+    },
+    "8477919": {
+      "prop": "1+ block",
+      "synopsis": "Frederick Gaudreau has a season block rate of 55.9% and a recent game rate of 60.0% for 1+ block. Despite a recent game where he recorded only 1 block in 17.2 minutes against PIT, his simulation average of 1.7 blocks per game suggests he is a solid bet for the prop. His opponent's average blocks allowed per game is 15.97, which supports his chances of blocking at least one shot."
+    },
+    "8484241": {
+      "prop": null,
+      "synopsis": "Matthew Wood's closest prop rate for 1+ points is 38.2%, slightly above his simulation average of 33% points per game. His most recent game against PIT on 2026-12-18 saw him record 15.4 minutes with no points, aligning with his season average. The closest simulation rate for 1+ points is 27.7%, while the season rate for 1+ points is 38.2%. Given the recent performance and the simulation average, no prop is clear."
+    },
+    "8483442": {
+      "prop": null,
+      "synopsis": "Jagger Firkus"
+    },
+    "8482751": {
+      "prop": null,
+      "synopsis": "Ryan Winterton's closest prop rate for 1+ points is 32.4%, slightly above his simulation average of 34.5%. His most recent game against PIT on 2026-12-18 saw him play 16 minutes with no points, but he still had 2 shots and 2 hits. Given the opponent's average allowed line of 7.26 points per game, Winterton's chances of hitting the prop are close to the simulation average."
+    },
+    "8482259": {
+      "prop": "2+ hits",
+      "synopsis": "Bobby McMann has a season rate of 73.3% for 2+ hits and an 80.0% rate in his last five games. His most recent game against PIT on 2026-12-18 saw him record 2 hits in 13.9 minutes. Given his strong recent performance and the opponent's average of 23.2 hits per game, McMann offers a solid bet for 2+ hits."
+    },
+    "8482874": {
+      "prop": "3+ hits",
+      "synopsis": "Jacob Melanson has been hitting the 3+ hits prop in all of his last five games, with a season rate of 100.0%. His most recent game against Pittsburgh on 2026-12-18 saw him record 6 hits in 9.5 minutes of ice time. Given his recent performance and the opponent's average of 23.2 hits per game, Melanson's 8.57 hits per shot against this opponent suggest he is well-positioned to continue this trend."
+    },
+    "8483570": {
+      "prop": null,
+      "synopsis": "Ben Meyers, a left-shooting center for the SEA team, has seen a slight decrease in ice time and shot attempts in his most recent game against PIT on 2026-12-18. With the Penguins allowing an average of 1.63 goals per game against shots similar to Meyers', the closest simulation rate for 1+ goals is 7.7%. Given the lack of a clear prop, the closest relevant rate is the simulation rate for 1+ goals at 7.7%. No recent prop performance is available to compare."
+    },
+    "8482858": {
+      "prop": "1+ block",
+      "synopsis": "Ryker Evans has a season block rate of 85.3%, and while his recent game against PIT saw him record 3 blocks in 22.8 minutes, his last five games have only produced a 60.0% block rate. Despite the recent dip, his simulation average of 2.8 blocks per game remains strong, making him a worthwhile prop bet for 1+ block."
+    },
+    "8478407": {
+      "prop": "1+ block",
+      "synopsis": "Vince Dunn has a strong recent trend with a 100.0% rate over the last five games, hitting the 1+ block prop. His most recent game against PIT on 2026-12-18 saw him block 1 shot, aligning with his simulation average of 3.2 blocks per game. Dunn's season rate for blocks is 82.4%, making him a solid bet to exceed the prop."
+    },
+    "8477986": {
+      "prop": "1+ block",
+      "synopsis": "Brandon Montour has a season rate of 84.8% for 1+ blocks, and he hit this prop in all of his last five games. In his most recent game on 2026-12-18 against PIT, Montour recorded 1 block in 23.2 minutes. Given the simulation average of 3.2 blocks per game, Montour's recent performance and prop rate make him a strong candidate to exceed 1+ blocks."
+    },
+    "8479372": {
+      "prop": "1+ block",
+      "synopsis": "Josh Mahura has a season block rate of 56.7% and a strong recent performance with 100.0% of his last five games hitting the 1+ block prop. His most recent game against PIT on 2026-12-18 saw him block 1 shot, aligning with his simulation average of 2.1 blocks per game. While his recent rate is impressive, his season average of 1.03 blocks per game is slightly lower."
+    },
+    "8479324": {
+      "prop": null,
+      "synopsis": "Ryan Lindgren's closest prop rate is 1+ point at 9.5%, but his recent game against PIT on 2026-12-18 did not meet this mark, recording 0 points. The simulation average for 1+ points is 12.2%. Given the simulation and season averages, Lindgren's performance is slightly below the prop threshold."
+    },
+    "8476457": {
+      "prop": "1+ block",
+      "synopsis": "Adam Larsson has a strong recent performance with 100.0% of his last five games resulting in 1+ blocks. His simulation average shows 3.9 blocks per game, while his season rate is 85.3%. Most recently, in the game against PIT on 2026-12-18, he recorded 4 blocks."
+    },
+    "8475831": {
+      "prop": "20+ saves",
+      "synopsis": "Philipp Grubauer has a strong recent performance with an 80.0% rate of achieving 20+ saves in his last five games, following a 72.2% season rate. In his most recent game against CBJ on 2026-12-17, he played 63.2 minutes, faced 37 shots, and recorded 33 saves. Given his recent form and the simulation average of 30.6 saves over 60.6 minutes, Grubauer is a solid bet to hit the 20+ saves prop."
+    },
+    "8477492": {
+      "prop": "2+ shots",
+      "synopsis": "Nathan MacKinnon's 2+ shots prop is not clear, with no recent simulation rate available. His season rate of 80.0% is the closest indicator, but he is currently injured with a lower body injury and is on IR. The opponent's average shots against per game is 30.85, and for this specific shot, it is 11.44 shots allowed."
+    },
+    "8480039": {
+      "prop": "2+ shots",
+      "synopsis": "Martin Necas has a season rate of 80.6% for 2+ shots, and he has hit this prop in all of his last five games. His most recent game on 2026-12-18 against CAR saw him take 2 shots, aligning with his recent strong performance. The opponent, SEA, allows an average of 11.44 shots against per game, providing a favorable environment for Necas to continue his shooting success."
+    },
+    "8477476": {
+      "prop": "2+ shots",
+      "synopsis": "Artturi Lehkonen has a season rate of 77.1% for 2+ shots and an 80.0% rate in his last five games. He faced the Carolina Hurricanes in his most recent game, recording 4 shots on goal in 22.7 minutes. Given his strong recent performance and the high shooting rate, he is likely to hit the 2+ shots prop."
+    },
+    "8486171": {
+      "prop": null,
+      "synopsis": "T.J. Hughes had a strong recent performance with 1 goal and 1 assist in 18.1 minutes against CAR on 2026-12-18. His closest simulation rate for 1+ goals is 22%, while his closest season rate for 1+ goals is 17.1%. The opponent's average allowed line against every shooter is 3.62 goals per game, and for this specific shot, it's 1.21 goals. No prop is clear, with the closest rates being 22% for 1+ goals and 45.7% for 1+ points."
+    },
+    "8476455": {
+      "prop": null,
+      "synopsis": "Gabriel Landeskog's closest prop rate is 1+ assist at 31.4%, but no prop is clear for this game. The simulation average for 1+ assists is 38.8%, while the closest season rate is 2+ assists at 8.7%. In his most recent game on 2026-12-18 against CAR, he recorded 1 assist."
+    },
+    "8475754": {
+      "prop": "2+ shots",
+      "synopsis": "Brock Nelson has a season rate of 60.0% for 2+ shots, and he has hit this prop in all of his last five games. His most recent game on 2026-12-18 against CAR saw him take 2 shots, aligning with his recent strong performance. The Seattle Seahawks allow an average of 30.85 shots per game, providing a favorable environment for Nelson to continue his shooting prowess."
+    },
+    "8475768": {
+      "prop": null,
+      "synopsis": "Jaden Schwartz's closest prop rate is 1+ assist at 22.9%, with a simulation average of 0.247 assists per game. His most recent game on 2026-12-18 against CAR saw him record 1 assist in 14.6 minutes. The closest rates for goals and points are 1+ assist at 22.9% and 1+ point at 37.1%, respectively, while the simulation rates for assists and points are 0.247 and 0.337, respectively. No prop is clear for Jaden Schwartz."
+    },
+    "8482768": {
+      "prop": null,
+      "synopsis": "Fedor Svechkov's closest prop rate for 1+ point is 25.8%, slightly above his simulation average of 18.0% points per game. His most recent game on 2026-12-18 against CAR saw him record 0 points, aligning with his season average of 0.29 points per game."
+    },
+    "8475172": {
+      "prop": "2+ shots",
+      "synopsis": "Nazem Kadri has a season rate of 77.1% for 2+ shots, with a recent game where he took 3 shots in 17.1 minutes against CAR. Despite a slight dip in his last 5 games rate to 60.0%, Kadri's opponent's average shots against (19.41) suggests a favorable environment for his prop bet."
+    },
+    "8480448": {
+      "prop": "1+ block",
+      "synopsis": "Parker Kelly has a season block rate of 62.9%, and in his last five games, he has hit the 1+ block prop at an 80.0% rate. His most recent game saw him record 4 blocks in 15.3 minutes against CAR. Given his strong recent performance and the high block rate, he is a solid bet to block at least one shot in this game."
+    },
+    "8482742": {
+      "prop": "2+ hits",
+      "synopsis": "Zachary L'Heureux has a season rate of 100.0% for 2+ hits and has maintained this rate in his last five games, with 4 hits in his most recent game against CAR on 2026-12-18. His opponent, CAR, allows an average of 24.82 hits per game, which supports his prop bet."
+    },
+    "8478462": {
+      "prop": null,
+      "synopsis": "Nicolas Roy's closest prop rate is 1+ points at 34.5%, but no prop is clear for this game. The simulation average for 1+ points is 31.8%. In his most recent game on 2026-12-18 against CAR, Roy played 15.8 minutes and recorded 0 points."
+    },
+    "8476967": {
+      "prop": "1+ block",
+      "synopsis": "Brett Kulak has a season block rate of 71.4%, and his most recent game saw him record 5 blocks in 19.3 minutes. With the Avalanche facing a team that allows 11.24 blocks per game, Kulak's chances of hitting the 1+ block prop are strong, especially considering his recent performance and the simulation average of 2.8 blocks per game."
+    },
+    "8480069": {
+      "prop": "2+ shots",
+      "synopsis": "Cale Makar has a season rate of 87.1% for 2+ shots, and he hit this prop in all of his last five games. His most recent game on 2026-12-18 against CAR saw him take 5 shots, contributing to his strong recent performance. Makar's opponent, SEA, allows an average of 30.85 shots per game, providing a favorable environment for his shot-taking."
+    },
+    "8484258": {
+      "prop": "1+ block",
+      "synopsis": "Sam Malinski has a season block rate of 76.5% and a recent game block rate of 60.0%, making him a strong candidate for 1+ block. His most recent game saw him record 1 block in 19.7 minutes. The simulation average of 1.4 blocks per game aligns closely with his recent performance."
+    },
+    "8478038": {
+      "prop": "1+ block",
+      "synopsis": "Devon Toews has a strong recent performance with a 100.0% rate in blocks over the last five games, following a 1+ block prop. His most recent game against CAR saw him record 1 block in 28.8 minutes. Given his season rate of 74.3% in blocks, Toews presents a solid bet for the prop, especially considering the high block rate in his last five games."
+    },
+    "8470613": {
+      "prop": null,
+      "synopsis": "Brent Burns, a defenseman for the Colorado Avalanche (COL), does not have a clear prop bet available. The closest simulation rate for 1+ points is 28.1%, while his season average is 0.29 points per game. In his most recent game on 2026-12-18 against Carolina (CAR) at home, he recorded 0 points."
+    },
+    "8478454": {
+      "prop": "1+ block",
+      "synopsis": "Noah Juulsen has a season rate of 79.2% for 1+ block, with a recent game where he recorded 2 blocks in 9.8 minutes. Despite the opponent's strong average of 11.24 blocks per game, Juulsen's recent performance suggests a continued likelihood of hitting the prop."
+    },
+    "8484996": {
+      "prop": "20+ saves",
+      "synopsis": "Ilya Nabokov has a season rate of 75.0% for 20+ saves, with the same rate in his last five games. In his most recent game on 2026-12-16 against NYI, Nabokov recorded 29 saves. Given his strong recent performance and the simulation average of 24.0 saves per game, he is a solid bet to hit the 20+ saves prop."
+    }
+  }
+}
