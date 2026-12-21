@@ -18,6 +18,7 @@ import numpy as np
 from simhockey.engine import simulate_many, simulate_one
 from simhockey.lineups import apply_lineup, fetch_rotogrinders, load_lineups, match_slate
 from simhockey.model import EASTERN, Store, assign_projected_minutes, build_world, roster_players
+from simhockey.synopsis import write_synopses
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
@@ -91,15 +92,31 @@ def _tally(values) -> list[int]:
     return np.bincount(counts).astype(int).tolist()
 
 
-def _player_counts(players: list[dict], batch) -> dict:
+def _player_counts(players: list[dict], batch, home_abbrev: str) -> dict:
     rows = []
     for player in players:
-        if player.get("position") == "G" or not player.get("person_id"):
+        if not player.get("person_id"):
+            continue
+        if player.get("position") == "G":
+            shots = batch.home_goalie_sa if player.get("team") == home_abbrev else batch.away_goalie_sa
+            against = batch.home_goalie_ga if player.get("team") == home_abbrev else batch.away_goalie_ga
+            saves = np.maximum(0, np.rint(shots) - np.rint(against))
+            rows.append(
+                {
+                    "person_id": player["person_id"],
+                    "name": player["name"],
+                    "team": player["team"],
+                    "saves": _tally(saves),
+                }
+            )
             continue
         key = str(player["person_id"])
         goals = batch.goals.get(key)
         assists = batch.assists.get(key)
-        if goals is None or assists is None:
+        sog = batch.sog.get(key)
+        hits = batch.hits.get(key)
+        blocks = batch.blocks.get(key)
+        if goals is None or assists is None or sog is None or hits is None or blocks is None:
             continue
         rows.append(
             {
@@ -109,6 +126,9 @@ def _player_counts(players: list[dict], batch) -> dict:
                 "goals": _tally(goals),
                 "assists": _tally(assists),
                 "points": _tally(np.asarray(goals) + np.asarray(assists)),
+                "sog": _tally(sog),
+                "hits": _tally(hits),
+                "blocks": _tally(blocks),
             }
         )
     return {"sims": int(len(batch.home_score)), "players": rows}
@@ -190,7 +210,7 @@ def run_game(home, away, game, n_sims: int, seed: int, out_dir: Path, through: s
         goalie_line = slots.get(model.goalie.player_id, (1, 0))[0] if model.units else None
         players.append(_goalie_row(model.abbrev, model.goalie, minutes, shots, against, goalie_line))
 
-    (folder / "player_counts.json").write_text(json.dumps(_player_counts(players, batch), indent=2), encoding="utf-8")
+    (folder / "player_counts.json").write_text(json.dumps(_player_counts(players, batch, home.abbrev), indent=2), encoding="utf-8")
 
     away_scores = batch.away_score
     home_scores = batch.home_score
@@ -258,6 +278,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--seed", type=int, default=20261209)
     parser.add_argument("--no-lineups", action="store_true", help="Keep shift-chart groups and the most recent starting goalie.")
     parser.add_argument("--no-compare", action="store_true", help="Skip the shift-chart run when projected lines are used.")
+    parser.add_argument("--no-synopses", action="store_true", help="Skip the local-model prop synopses.")
     args = parser.parse_args(argv)
     day = args.date or _today()
     slate, models, injuries = build_world(RAW, day)
@@ -316,6 +337,11 @@ def main(argv: list[str] | None = None) -> None:
                 f"{away} @ {home}   charts {mean_a:.1f}-{mean_h:.1f}  {home} {win:.1%}"
                 f"    projected {proj_a:.1f}-{proj_h:.1f}  {home} {summary['home_win_prob']:.1%}"
             )
+    if not args.no_synopses:
+        try:
+            write_synopses(out_dir, day, RAW)
+        except Exception as exc:
+            print(f"Synopses skipped ({exc}).", flush=True)
     _publish_results(out_dir)
 
 
