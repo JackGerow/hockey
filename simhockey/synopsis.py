@@ -25,10 +25,6 @@ PROPS = (
     "2+ shots",
     "3+ shots",
     "4+ shots",
-    "2+ hits",
-    "3+ hits",
-    "1+ block",
-    "2+ blocks",
     "20+ saves",
     "25+ saves",
     "30+ saves",
@@ -53,10 +49,6 @@ CANDIDATES = (
     ("3+ points", "3+ points", "points", 3, "points"),
     ("2+ points", "2+ points", "points", 2, "points"),
     ("1+ point", "1+ points", "points", 1, "points"),
-    ("3+ hits", "3+ hits", "hits", 3, "hits"),
-    ("2+ hits", "2+ hits", "hits", 2, "hits"),
-    ("2+ blocks", "2+ blocks", "blocks", 2, "blocks"),
-    ("1+ block", "1+ blocks", "blocks", 1, "blocks"),
     ("30+ saves", "30+ saves", "saves", 30, "saves"),
     ("25+ saves", "25+ saves", "saves", 25, "saves"),
     ("20+ saves", "20+ saves", "saves", 20, "saves"),
@@ -253,6 +245,7 @@ def _ask(model: str, player: dict) -> dict | None:
     prompt = (
         "Write a two to four sentence NHL prop note for this one player. "
         f"The selected prop is {prop or 'none'}. "
+        "The only props are goals, assists, points, shots, and saves. "
         "If the selected prop is none, say that no prop is clear and cite the closest rates. "
         "Use only the numbers below. Do not invent a stat, a game, or a player status. "
         "Copy the supplied numbers exactly. A rate already includes a percent sign. An average is a per-game number. "
@@ -388,8 +381,6 @@ def _rates(count: dict, sims: int) -> dict:
         ("assists", (1, 2)),
         ("points", (1, 2, 3)),
         ("sog", (2, 3, 4)),
-        ("hits", (2, 3)),
-        ("blocks", (1, 2)),
         ("saves", (20, 25, 30)),
     ):
         row = count.get(key)
@@ -572,10 +563,6 @@ def _hist_rates(rows: list[dict], goalie: bool) -> dict:
             ("2+ shots", "sog", 2),
             ("3+ shots", "sog", 3),
             ("4+ shots", "sog", 4),
-            ("2+ hits", "hits", 2),
-            ("3+ hits", "hits", 3),
-            ("1+ block", "blocks", 1),
-            ("2+ blocks", "blocks", 2),
         )
     )
     return {label: round(sum(1 for row in rows if row[key] >= mark) / len(rows), 3) for label, key, mark in checks}
