@@ -138,12 +138,20 @@ def _ask_game(model: str, dossier: dict) -> dict[str, dict]:
     return written
 
 
+# Simulation-rate floors differ because goals and assists land less often than shots or points.
+SIM_FLOOR = {"shots": 0.58, "points": 0.58, "assists": 0.55, "goals": 0.42, "saves": 0.58}
+SEASON_FLOOR = {"shots": 0.48, "points": 0.48, "assists": 0.45, "goals": 0.40, "saves": 0.48}
+
+
 def choose_prop(player: dict) -> str | None:
     goalie = player.get("position") == "G"
     sim_rates = player.get("sim_rates") or {}
     history = player.get("history") or {}
     season_rates = history.get("season_rates") or {}
     last5_rates = history.get("last5_rates") or {}
+    venue_key = "home" if player.get("home") else "away"
+    venue_rates = history.get(f"{venue_key}_rates") or {}
+    venue_games = int(history.get(f"{venue_key}_games") or 0)
     sim = player.get("sim") or {}
     best: dict[str, tuple[str, float]] = {}
     for label, rate_key, stat, line, family in CANDIDATES:
@@ -153,16 +161,24 @@ def choose_prop(player: dict) -> str | None:
         if season is None:
             continue
         last5 = last5_rates.get(label)
+        venue = venue_rates.get(label) if venue_games >= 5 else None
+        sim_floor = SIM_FLOOR[family]
+        season_floor = SEASON_FLOOR[family]
         sim_rate = sim_rates.get(rate_key)
         if sim_rate is not None:
-            if sim_rate < 0.58 or season < 0.48:
+            if sim_rate < sim_floor or season < season_floor:
+                continue
+            if venue is not None and venue < season_floor:
                 continue
             if last5 is not None and history.get("season_games", 0) >= 5 and last5 < 0.50:
                 continue
             score = sim_rate * 0.6 + season * 0.4
         else:
             mean = sim.get(stat)
-            if mean is None or mean < line + 0.35 or season < 0.52:
+            mean_floor = line + (0.15 if family == "goals" else 0.25 if family == "assists" else 0.35)
+            if mean is None or mean < mean_floor or season < max(season_floor, 0.40):
+                continue
+            if venue is not None and venue < season_floor:
                 continue
             if last5 is not None and history.get("season_games", 0) >= 5 and last5 < 0.50:
                 continue
@@ -172,6 +188,12 @@ def choose_prop(player: dict) -> str | None:
             best[family] = (label, score)
     if not best:
         return None
+    goals = float(sim.get("goals") or 0)
+    assists = float(sim.get("assists") or 0)
+    if "assists" in best and assists >= goals:
+        return best["assists"][0]
+    if "goals" in best and goals > assists:
+        return best["goals"][0]
     return max(best.values(), key=lambda item: item[1])[0]
 
 
@@ -197,9 +219,18 @@ def _note_facts(player: dict, prop: str | None) -> dict:
         "name": player.get("name"),
         "team": player.get("team"),
         "opponent": player.get("opponent"),
+        "home": player.get("home"),
         "position": player.get("position"),
         "shoots": hand,
         "selected_prop": prop,
+        "tonight_split": "home" if player.get("home") else "away",
+        "home_averages": history.get("home"),
+        "away_averages": history.get("away"),
+        "home_games": history.get("home_games"),
+        "away_games": history.get("away_games"),
+        "tonight_rate_for_selected_prop": _pct(
+            ((history.get("home_rates") if player.get("home") else history.get("away_rates")) or {}).get(prop) if prop else None
+        ),
         "simulation_averages": player.get("sim"),
         "simulation_rate_for_selected_prop": _pct((player.get("sim_rates") or {}).get(rate_key) if rate_key else None),
         "season_averages": history.get("season"),
@@ -246,6 +277,9 @@ def _ask(model: str, player: dict) -> dict | None:
         "Write a two to four sentence NHL prop note for this one player. "
         f"The selected prop is {prop or 'none'}. "
         "The only props are goals, assists, points, shots, and saves. "
+        "tonight_split is whether this player is home or away. "
+        "home_averages and away_averages are per-game averages. "
+        "tonight_rate_for_selected_prop is the home or away rate for tonight's split. "
         "If the selected prop is none, say that no prop is clear and cite the closest rates. "
         "Use only the numbers below. Do not invent a stat, a game, or a player status. "
         "Copy the supplied numbers exactly. A rate already includes a percent sign. An average is a per-game number. "
@@ -334,6 +368,7 @@ def _game_dossier(game: dict, counts: dict, board: dict, history: "_History", da
                 "name": player.get("name"),
                 "team": player.get("team"),
                 "opponent": opponent,
+                "home": player.get("team") == game["home"]["abbrev"],
                 "position": player.get("position"),
                 "line": player.get("line"),
                 "minutes": player.get("minutes"),
@@ -424,7 +459,11 @@ class _History:
             "versus_games": len(versus),
             "versus": _average(versus, goalie),
             "home": _average(home, goalie),
+            "home_games": len(home),
+            "home_rates": _hist_rates(home, goalie),
             "away": _average(away, goalie),
+            "away_games": len(away),
+            "away_rates": _hist_rates(away, goalie),
             "team": team,
         }
 
