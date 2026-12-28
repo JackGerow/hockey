@@ -1,0 +1,1062 @@
+{
+  "date": "2026-12-28",
+  "model": "qwen2.5:7b",
+  "players": {
+    "8475913": {
+      "prop": null,
+      "synopsis": "Mark Stone is set to play away tonight, with a closest simulation rate of 0.306 for 1+ goals. His most recent game against SJS on 2026-12-26 resulted in no points. The opponent's average allowed for goals is 2.7, and Stone's closest season rate for 1+ goal is 0.343."
+    },
+    "8477964": {
+      "prop": null,
+      "synopsis": "Ivan Barbashev's closest prop rate is 1+ point, with a rate of 0.513. His most recent game saw him record 1 assist in 14.2 minutes away from home against SJS. The opponent's average allowed per game is 7.22 points, and Barbashev's closest simulation rate for points is 0.465."
+    },
+    "8478403": {
+      "prop": "2+ shots",
+      "synopsis": "Jack Eichel is projected to have 2+ shots in tonight's away game against MIN, with an 89.5% rate based on his away averages. His most recent game saw him record 4 shots, and he has hit the prop in all of his last five games. The opponent's average allowed shots per game is 25.1, and Eichel's shot rate against this opponent is 9.4 shots per game."
+    },
+    "8476448": {
+      "prop": "2+ shots",
+      "synopsis": "William Karlsson is set to play away tonight, with a 57.9% chance of hitting the 2+ shots prop. His most recent game saw him record 3 shots in 20:50 of ice time against San Jose on 2026-12-26. Karlsson's season rate for shots is 53.8%, and the simulation average suggests a slightly higher 60.4% chance of success."
+    },
+    "8484803": {
+      "prop": null,
+      "synopsis": "Trevor Connelly's closest prop rate is 1+ points, with a season rate of 53.8% and a simulation rate of 56.9%. His most recent game saw him record 1 assist away from MIN on 12/26, with a shot rate of 3 SOG. Opponents allow an average of 4.45 assists per game, and Connelly's shot rate against this opponent is 15.7 SOG."
+    },
+    "8478483": {
+      "prop": "1+ assist",
+      "synopsis": "Mitch Marner has a 64.7% chance of recording 1+ assist away tonight, based on his recent performance. His most recent game saw him add 1 assist away from home, and his season average of 0.97 assists per game supports this prop. The opponent's average of 4.53 assists per game against away shooters also favors Marner."
+    },
+    "8483890": {
+      "prop": null,
+      "synopsis": "Braeden Bowman's closest prop rate is his 1+ point rate of 31.6%, which he achieved in his most recent game against SJS, where he recorded 1 assist. His away game rate of 0.22 points per game is slightly lower than his overall season average of 0.34 points per game. The opponent's average allowed line against every shooter is 7.22 points per game, but for this specific shot, the allowed rate is 2.77 points per game."
+    },
+    "8481534": {
+      "prop": null,
+      "synopsis": "Raphael Lavoie, playing away, has an away average of 0.2 assists per game, which is the closest rate to his performance. His most recent game against SJS saw him record 0 assists. The opponent's average allowed per game for assists is 4.53, and for shots is 25.1. Lavoie's closest simulation rate for assists is 0.19."
+    },
+    "8476881": {
+      "prop": null,
+      "synopsis": "Tomas Hertl is set to play away tonight, where he averages 0.53 goals and 1.11 points per game. His closest simulation rate for points is 0.73, slightly higher than his season average of 0.74. His most recent game saw him record 1 assist in 16.1 minutes. Given the opponent's average allowed of 7.22 points per game, Hertl's chances of reaching his points average are favorable."
+    },
+    "8480007": {
+      "prop": null,
+      "synopsis": "Jonas Rondbjerg is set to play away tonight, with a rate of 0.15 assists per game in away games. His closest simulation rate for assists is 0.142, and his most recent game saw him record 0 assists. The opponent's average allowed per game for assists is 4.53, which is higher than Rondbjerg's rate."
+    },
+    "8483553": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Marc Gatcomb, but his closest rate for points is 0.14 per game, which aligns with the simulation average of 0.22 points per game. His most recent game on 2026-12-26 against SJS resulted in 0 points. Opponents allow an average of 2.7 goals per game against Gatcomb, and he takes 1.1 shots per game, which is slightly above his season average of 1.31 shots per game."
+    },
+    "8475343": {
+      "prop": null,
+      "synopsis": "Nic Dowd is set to play away tonight, with a closest simulation rate of 0.119 for 2+ shots. His most recent game on 2026-12-26 saw him record 0 shots. The opponent's average allowed per game for shots is 9.4, and Dowd's closest season rate for shots is 0.105."
+    },
+    "8477447": {
+      "prop": null,
+      "synopsis": "Shea Theodore's closest prop rate is 2+ shots (51.3%), based on his simulation averages. Tonight, playing away, his rate for shots is 1.68, slightly below the simulation average of 1.9. His most recent game saw him record 3 shots, which aligns with his recent 51.3% share of games hitting 2+ shots. Opponents allow an average of 15.7 shots per game to defenseman shots, providing a favorable environment for Theodore."
+    },
+    "8475188": {
+      "prop": null,
+      "synopsis": "Brayden McNabb is set to play away tonight, with a rate of 2+ shots (32.3%) based on his closest simulation rate. His most recent game against San Jose on 2026-12-26 saw him take 2 shots. The simulation average for 2+ shots is 32.3%, matching his away rate of 1.32 shots per game. Opponents allow an average of 15.7 shots per game to defenseman shots, slightly higher than McNabb's recent performance."
+    },
+    "8478468": {
+      "prop": null,
+      "synopsis": "Jeremy Lauzon's closest prop rate is 1+ point, with a rate of 0.154. His most recent game against SJS on 2026-12-26 resulted in 0 points. The opponent's average allowed per game for points is 7.22, and the closest simulation rate for 1+ points is 0.209."
+    },
+    "8478396": {
+      "prop": null,
+      "synopsis": "Noah Hanifin's closest prop rate is his 1+ point rate of 25.9%, which he achieved in his last five games with 2+ points in 22.2% of his games. Tonight, as an away player, his rate for points is 0.27, slightly higher than his season average of 0.26 points per game. His most recent game against San Jose on 2026-12-26 resulted in 0 points. The opponent's average allowed per game for points is 7.22, and for shots is 25.1, which may not significantly impact his performance tonight."
+    },
+    "8479639": {
+      "prop": null,
+      "synopsis": "Dylan Coghlan's closest prop rate is 1+ points at 0.16, matching his season average. His most recent game on 2026-12-26 saw him play 17.5 minutes with no points. The opponent's average allowed per game is 7.22 points, and Coghlan's closest simulation rate for points is 1+ points at 0.291."
+    },
+    "8478450": {
+      "prop": null,
+      "synopsis": "Parker Wotherspoon is set to play away tonight, with a rate of 0.07 assists per game in simulations, slightly higher than his season average of 0.08 assists. His most recent game on 2026-12-26 against SJS saw him record 0 assists. Given the opponent's average allowed of 2.55 assists per game, the simulation rate suggests a low likelihood of hitting the assist prop."
+    },
+    "8479394": {
+      "prop": "20+ saves",
+      "synopsis": "Carter Hart is expected to make 20+ saves in tonight's away game against MIN, with an 81.8% chance based on his away averages. His simulation average suggests he could save 27.4 shots, compared to his season average of 22.35 saves per game. His most recent away game against ANA saw him save 27 shots, which aligns with his strong away performance."
+    },
+    "8481557": {
+      "prop": "2+ shots",
+      "synopsis": "Matt Boldy has an 88.9% chance of hitting 2+ shots at home tonight, based on his recent 100.0% success rate in his last five games. His latest game saw him record 5 shots on goal, outperforming the opponent's average of 1.9 shots against per game. The simulation average also supports this with an 88.1% rate."
+    },
+    "8478864": {
+      "prop": "1+ point",
+      "synopsis": "Kirill Kaprizov has a 73.3% chance of hitting 1+ point tonight at home, based on his home averages of 1.33 points per game. His most recent game saw him record 1 point, and he has a season rate of 81.1% for this prop. The simulation average suggests a slightly lower 61.8% chance, but his recent performance and home advantage make him a strong pick."
+    },
+    "8478493": {
+      "prop": "2+ shots",
+      "synopsis": "Joel Eriksson Ek has a strong 94.4% chance of hitting 2+ shots tonight at home, based on his recent 100.0% success rate in his last five games. His latest game against WPG saw him take 4 shots, though he did not score any points. The simulation average suggests a slightly lower 78.1% chance, but his home rate is robust. Opponents allow an average of 16.26 shots per game, which is favorable for him."
+    },
+    "8485702": {
+      "prop": null,
+      "synopsis": "No prop is clear for Maxim Shabanov. The simulations average 0.69 points, and the season and last-five rates do not support a single prop."
+    },
+    "8477451": {
+      "prop": null,
+      "synopsis": "Ryan Hartman is set to play at home against Vegas Golden Knights. His closest simulation rate for points is 0.54 per game, slightly higher than his season average of 0.45. His most recent game on 2026-12-26 saw him record 0 points in 16.4 minutes. The Vegas Golden Knights allow an average of 7.56 points per game against, which is slightly above his closest simulation rate."
+    },
+    "8481553": {
+      "prop": null,
+      "synopsis": "Bobby Brink is set to play at home against Vegas Golden Knights. While no specific prop is clear, his closest rate for points is 0.45 per game, which aligns with his simulation average of 0.4 points per game. His most recent game on December 26 against Winnipeg saw him record 0 points. The opponent's average allowed per game for points is 7.56, which is slightly higher than Brink's closest season rate of 0.45 points per game."
+    },
+    "8483525": {
+      "prop": null,
+      "synopsis": "No prop is clear for Danila Yurov tonight, but his closest simulation rate for shots is 2+ shots at 37.6%. Yurov has shown a recent trend of taking more shots, as evidenced by his 52.9% share of 2+ shots in his last five games. In his most recent game on 2026-12-26 against WPG, he took 2 shots. The opponent's average allowed per game for shots is 16.26, which is slightly higher than Yurov's recent performance."
+    },
+    "8476399": {
+      "prop": null,
+      "synopsis": "Blake Coleman's closest prop rate is 1+ point, with a rate of 0.5. His most recent game on 2026-12-26 against WPG resulted in 0 points. The simulation average for points is 0.47, which is close to his season average of 0.62. Coleman is set to play at home, where he has a season rate of 0.62 points per game."
+    },
+    "8477446": {
+      "prop": null,
+      "synopsis": "Michael McCarron is set to play at home tonight, and while no specific prop is clear, his closest simulation rate for points is 0.151. His most recent game on 2026-12-26 against WPG saw him record no points. The simulation suggests he has a 15.1% chance of scoring a point in this game, which is slightly higher than his season average of 33.3%. Opponents allow an average of 2.87 goals per game against Minnesota, and McCarron's shot rate against this opposition is 0.97 goals against per shot."
+    },
+    "8475220": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Marcus Foligno tonight, with his closest simulation rate for points being 0.236 (2+ points). His most recent game on 2026-12-26 against WPG resulted in 0 points, which aligns with his season average of 0.19 points per game. Foligno is currently Day-To-Day with an undisclosed injury, which may impact his performance. The opponent's average allowed line against Foligno is 4.72 points per game, slightly higher than his season average of 0.19 points."
+    },
+    "8481477": {
+      "prop": null,
+      "synopsis": "Nico Sturm's closest prop rate is 1+ assist at 11.5%, with a simulation average of 0.08 assists per game. Tonight, as a home player, his assist rate is 0.17. His most recent game on 2026-12-26 against WPG resulted in 0 assists. The opponent's average allowed assists against Sturm is 2.82."
+    },
+    "8473422": {
+      "prop": null,
+      "synopsis": "Nick Foligno's closest prop rate is his season average of 0.208 points per game. His most recent game on 2026-12-26 resulted in 0 points, matching his season average. The simulation average for points is 0.15, slightly below his season rate. Given his home split of 0.08 points per game, no clear prop is evident, but his season average remains the closest rate."
+    },
+    "8480800": {
+      "prop": "1+ point",
+      "synopsis": "Quinn Hughes has an 87.5% chance of hitting 1+ point tonight at home, based on his recent 100.0% success rate in his last five games. His most recent game saw him score 1 point in 30.3 minutes against WPG. With the Vegas Golden Knights allowing 7.56 points per game, Hughes has a strong opportunity to exceed his prop bet."
+    },
+    "8474716": {
+      "prop": null,
+      "synopsis": "Jared Spurgeon's closest prop rate is his season average of 0.323 for 1+ points. His most recent game on 2026-12-26 against WPG resulted in 0 points. The simulation average for 1+ points is 0.256, which is slightly higher than his season rate. Given his home split rate of 0.23 for points, there is no clear prop, but his recent performance suggests a slightly lower likelihood of hitting the prop."
+    },
+    "8482122": {
+      "prop": "2+ shots",
+      "synopsis": "Brock Faber has an 81.8% chance of recording 2+ shots at home tonight, based on his home game simulation average of 59.4%. His most recent game on 2026-12-26 saw him record 1 shot in 27.7 minutes. Given the opponent's average allowed rate of 9.67 shots per game, Faber's chances are favorable."
+    },
+    "8476463": {
+      "prop": null,
+      "synopsis": "Jonas Brodin is set to play at home against Vegas Golden Knights. While no specific prop is clear, his closest prop rate is 2+ shots (7.9%) based on his season and simulation averages. His most recent game on 2026-12-26 saw him take 3 shots, slightly above his season average of 2.89 shots per game. Opponents allow 16.26 shots per game against him, which is close to his simulation average of 11.26 shots."
+    },
+    "8476874": {
+      "prop": null,
+      "synopsis": "No prop is clear for Olli Maatta tonight, but his closest rate is 1+ point with a season rate of 25%. His most recent game on 2026-12-26 against WPG resulted in 0 points. The simulation average for 1+ points is 7.6%, and his closest season rate is 25%. Given his home split, his rate for tonight is 0.18 points per game."
+    },
+    "8482641": {
+      "prop": null,
+      "synopsis": "No prop is clear for Matt Kiersted, but his closest prop rate is 1+ shots (38.5%) based on his simulation averages. In his most recent game, Kiersted played 12 minutes and recorded 2 shots against Winnipeg (WPG) on 2026-12-12. The simulation suggests he has a 30.9% chance of taking 2+ shots in this game, which is slightly higher than his home average of 1.45 shots per game. His opponent, Vegas Golden Knights (VGK), allows 16.26 shots per game on average, which is slightly lower than their season average of 25.92 shots per game."
+    },
+    "8479406": {
+      "prop": null,
+      "synopsis": "Filip Gustavsson is expected to play at home against Vegas Golden Knights. While no specific prop is clear, his closest prop rate is 20+ saves, with a rate of 33.3% based on his season averages. His most recent game saw him allow 5 goals against Los Angeles Kings in 27 minutes of play."
+    },
+    "8477429": {
+      "prop": null,
+      "synopsis": "Andrew Copp is set to play away tonight, with a closest simulation rate of 0.173 for 1+ goals. His most recent game on 2026-12-26 saw him record no points, and he faces an opponent allowing 1.92 goals per game on average. The closest season rate for 1+ goal is 0.184."
+    },
+    "8482078": {
+      "prop": "2+ shots",
+      "synopsis": "Lucas Raymond is the clearest prop at 2+ shots. The simulations average 2.5 shots. The season rate for that prop is 0.789, and the last-five rate is 0.8."
+    },
+    "8483464": {
+      "prop": null,
+      "synopsis": "Marco Kasper, playing away, has an away average of 0.33 points per game. His closest simulation rate for points is 0.27, and his most recent game saw him record 0 points. The opponent's average allowed per game for points is 8.63, which is slightly higher than Kasper's simulation rate."
+    },
+    "8479337": {
+      "prop": "2+ shots",
+      "synopsis": "Alex DeBrincat is expected to have 2+ shots tonight as the away player, with an 82.4% rate based on his away averages. His most recent game against NSH saw him take 6 shots, and he has a strong season rate of 89.5% for this prop. The opponent allows 11.13 shots per game, providing a favorable environment for DeBrincat."
+    },
+    "8484471": {
+      "prop": null,
+      "synopsis": "Emmitt Finnie's closest prop rate is 1+ shots, with a rate of 60.5% based on his simulation averages. His most recent game against NSH saw him take just one shot. Opponents allow an average of 16.53 shots per game to left-shooting forwards like Finnie, which is slightly higher than his personal rate."
+    },
+    "8484794": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Michael Brandsegg-Nyg\u00e5rd tonight, with his closest rates being 0.4 points per game based on his season averages. His most recent game on 2026-12-26 against NSH resulted in 0 points, aligning with his season average of 0.42 points per game. The opponent's average allowed per game is 8.63 points, which is slightly higher than his season average, suggesting a potential positive outlook for his performance."
+    },
+    "8478434": {
+      "prop": null,
+      "synopsis": "No prop is clear for Keegan Kolesar tonight, but his closest prop rate is 1+ points, with a rate of 0.105. His most recent game on 2026-12-26 against NSH saw him record 0 points. The simulation average for 1+ points is 0.185, which is higher than his closest prop rate."
+    },
+    "8481523": {
+      "prop": null,
+      "synopsis": "Kirby Dach is set to play away tonight, with a rate of 0.39 points per game away, which is slightly higher than his season average of 0.41 points. His most recent game saw him record 1 assist in 10.7 minutes, and he faces an opponent allowing 3.16 goals per game. The closest simulation rate for points is 0.42."
+    },
+    "8477456": {
+      "prop": null,
+      "synopsis": "J.T. Compher is set to play away tonight, with an away average of 0.27 goals per game. His closest simulation rate for goals is 0.13, and his most recent game against Nashville on 2026-12-26 resulted in 0 goals. The opponent's average allowed for goals is 3.16, and the rate for this specific shot is 1.24 goals per shot."
+    },
+    "8484160": {
+      "prop": null,
+      "synopsis": "Nate Danielson is set to play away tonight, with a closest simulation rate of 1+ points at 12.6%. His most recent game on 2026-12-26 saw him record 0 points in 12.1 minutes. The opponent, NSH, allows an average of 3.34 points per game, which is slightly higher than Danielson's closest simulation rate."
+    },
+    "8479992": {
+      "prop": null,
+      "synopsis": "Michael Rasmussen, playing away tonight, has a closest simulation rate of 1+ points at 12.6%. His most recent game saw him record 0 points in 9.2 minutes. The closest season rate for points is 14.0%, and the opponent's average allowed per game for points is 8.63. Given his away performance, which averages 0.08 points per game, and considering the simulation and season rates, no clear prop is evident."
+    },
+    "8482802": {
+      "prop": null,
+      "synopsis": "Carter Mazur's closest prop rate is his season average of 0.231 points per game. His most recent away game against NSH on 2026-12-26 resulted in 0 points. The simulation average for points is 0.13, slightly below his season average. Opponents allow an average of 3.16 goals per game against Detroit Red Wings players, which is slightly higher than Mazur's away average of 0.08 goals. }<tool_call>RAYNOTE: The synopsis provided does not specify a clear prop to focus on since the selected prop is"
+    },
+    "8481542": {
+      "prop": "2+ shots",
+      "synopsis": "Moritz Seider is the clearest prop at 2+ shots. The simulations average 2.1 shots. The season rate for that prop is 0.632, and the last-five rate is 0.6."
+    },
+    "8481607": {
+      "prop": null,
+      "synopsis": "Albert Johansson, playing away tonight, has a closest simulation rate of 1+ points at 24.2%, slightly higher than his season average of 26.0% points. His most recent game saw him score 1 point, though the opponent allowed an average of 8.63 points per game, which is higher than his closest simulation rate of 5.29 points per shot. His away game rate of 0.3 points per game is also close to his season average."
+    },
+    "8482762": {
+      "prop": null,
+      "synopsis": "Simon Edvinsson is set to play away tonight, with a closest simulation rate of 0.106 for 1+ goals. His most recent game on 2026-12-26 against NSH resulted in 0 goals, 0 assists, and 0 points. The opponent's average allowed per game for goals is 3.16, and for shots on goal (SOG) is 27.66."
+    },
+    "8475753": {
+      "prop": null,
+      "synopsis": "Justin Faulk is set to play away tonight, with an away rate of 0.24 points per game. His closest simulation rate is 0.254 for 1+ assists. His most recent game against Nashville on 2026-12-26 resulted in 0 points, reflecting his recent struggles. The opponent's average allowed per game is 8.63 points, which is slightly higher than his season average of 0.39 points."
+    },
+    "8483679": {
+      "prop": null,
+      "synopsis": "Anton Johansson's closest prop rate is 1+ shots at 38.9%, but no prop is clear for tonight. His away game simulation average is 1+ shots at 24.8%. His most recent game on 2026-12-26 against NSH resulted in 0 shots. The opponent's average allowed per game for shots is 11.13."
+    },
+    "8482171": {
+      "prop": null,
+      "synopsis": "William Wallinder, playing away tonight, has a closest season rate of 0.292 for 2+ shots. His most recent game saw him record 1 shot, falling short of this prop. The opponent's average allowed per shot is 1.92 goals, 3.37 assists, and 5.29 points, indicating a challenging defensive zone. His closest simulation rate for 2+ shots is 0.229."
+    },
+    "8485545": {
+      "prop": "20+ saves",
+      "synopsis": "Michal Postava has a strong away performance rate with 75.0% of his games hitting the 20+ saves prop, and his latest away game against NSH saw him save 36 shots. His simulation average suggests he is likely to exceed this prop, with a 93.9% rate. Tonight, as an away player, he has a 75.0% chance to save at least 20 shots."
+    },
+    "8484145": {
+      "prop": "1+ point",
+      "synopsis": "Zach Benson has a home game tonight with a 52.9% chance of hitting 1+ point, based on his home averages of 0.76 points per game. His recent performance in the most recent game (2026-12-26) showed 1 point, and his season rate is 69.4%. The simulation average suggests a higher 68.8% chance of hitting the prop."
+    },
+    "8482659": {
+      "prop": "2+ shots",
+      "synopsis": "Josh Doan is the clearest prop at 2+ shots. The simulations average 2.8 shots. The season rate for that prop is 0.605, and the last-five rate is 1.0."
+    },
+    "8479420": {
+      "prop": "2+ shots",
+      "synopsis": "Tage Thompson is projected to have 2+ shots tonight at home, with an 88.9% chance based on his home rate. His most recent game saw him recording 6 shots, and he has a strong 100.0% rate in his last five games. The simulation average suggests 3.7 shots, aligning closely with his home rate of 3.44 shots per game."
+    },
+    "8482097": {
+      "prop": "2+ shots",
+      "synopsis": "Jack Quinn is expected to have 2+ shots tonight at a 77.8% rate, based on his home performance. His most recent game saw him with 1 shot in 17.8 minutes against the New Jersey Devils. The simulation average aligns closely at 76.9%, and his season rate is 78.9%. With the Detroit Red Wings allowing 9.58 shots per game to right-shooting players, Quinn has a good chance to hit this prop."
+    },
+    "8484797": {
+      "prop": null,
+      "synopsis": "Konsta Helenius is set to play at home tonight, and while no specific prop is clear, his closest simulation rate for points is 0.34 per game. His most recent game on 2026-12-26 against NJD resulted in 0 points. The simulation average for points is slightly lower than his season average of 0.43, suggesting a potential slight underperformance tonight."
+    },
+    "8481522": {
+      "prop": null,
+      "synopsis": "Peyton Krebs is set to play at home against Detroit. While no specific prop is clear, his closest prop rate is for 1+ points, with a rate of 0.316. His most recent game on December 26 against NJD saw him record 0 points. The simulation average for points is 0.23, slightly below his season average of 0.39. Opponents allow an average of 8.24 points per game, which is higher than Krebs' recent performance."
+    },
+    "8475722": {
+      "prop": null,
+      "synopsis": "Jason Zucker is set to play at home tonight, but no specific prop is clear. His closest prop rate is 1+ point, which has hit in 30.8% of his games this season. However, his most recent game on 2026-12-18 saw him record 0 points, and he is currently injured with an upper body issue. The simulation average for points is 0.37, slightly higher than his season average of 0.35."
+    },
+    "8483468": {
+      "prop": null,
+      "synopsis": "Jiri Kulich's closest prop rate is his season average of 0.393 for 1+ points. His most recent game on 2026-12-20 against LAK resulted in 0 points. The simulation average for 1+ points is 0.289, which is lower than his season rate. Given his home split tonight, his rate of 0.36 points per game is slightly higher than his season average."
+    },
+    "8479941": {
+      "prop": null,
+      "synopsis": "Justin Danforth's closest prop rate is 1+ assists at 0.182, with a simulation average of 1+ assists at 0.221. His most recent game on 2026-12-26 saw him play 13.3 minutes with no points, but he has a home game tonight where his rate for assists is 0.25."
+    },
+    "8475842": {
+      "prop": null,
+      "synopsis": "Sam Carrick is set to play at home against Detroit. His closest rate for the selected prop is his season average of 0.148 assists per game. His most recent game saw him record 1 assist in 10.2 minutes. The opponent's average allowed per game for assists is 5.21, which is higher than Carrick's rate."
+    },
+    "8479359": {
+      "prop": null,
+      "synopsis": "Beck Malenstyn's closest prop rate is 1+ point at 13.2%, with a simulation average of 1+ point at 15.4%. His most recent game on 2026-12-26 saw him score 1 point, but the simulation suggests a slightly higher likelihood of achieving this prop. Given his home split, his rate of 0.11 points per game is close to the simulation average of 0.17 points."
+    },
+    "8482896": {
+      "prop": null,
+      "synopsis": "Tyson Kozak is set to play at home against Detroit. While no specific prop is clear, his closest simulation rate for points is 0.05 per game, slightly below his season average of 0.174 points per game. His most recent game on 2026-12-26 saw him record 0 points in 15.2 minutes. The opponent, New Jersey Devils, allows an average of 8.24 points per game against centers, which is slightly higher than Kozak's closest simulation rate."
+    },
+    "8482803": {
+      "prop": null,
+      "synopsis": "Olen Zellweger's closest prop rate is 1+ points at 29.7%, with a simulation average of 0.44 points per game. His most recent game on 2026-12-26 saw him contribute 2 assists in 17 minutes, performing above his season average of 0.24 assists per game. Given his home split, which shows a 0.17 points per game average, and the simulation rate of 0.44 points, it appears that Zellweger is trending positively. However, no specific prop is clear for tonight's game."
+    },
+    "8480839": {
+      "prop": "1+ assist",
+      "synopsis": "Rasmus Dahlin has a 50.0% chance of recording 1+ assist at home tonight, according to the simulation average of 57.4%. His most recent game saw him assist once, and he faces an opponent allowing 5.21 assists per game."
+    },
+    "8482073": {
+      "prop": null,
+      "synopsis": "Braden Schneider is set to play at home against Detroit. While no specific prop is clear, his closest simulation rate for points is 0.33 per game, which is higher than his season average of 0.13. His most recent game on 2026-12-26 saw him play 21.9 minutes without scoring any points. The opponent, New Jersey Devils, allows an average of 8.24 points per game, which is slightly above Schneider's closest simulation rate."
+    },
+    "8482671": {
+      "prop": null,
+      "synopsis": "Owen Power is set to play at home against Detroit. While no specific prop is clear, his closest simulation rate for points is 0.325, which aligns with his season average of 0.63 points per game. His most recent game on 2026-12-26 saw him record 0 points in 23.3 minutes. The opponent, New Jersey Devils, allows an average of 8.24 points per game, providing a favorable environment for Power."
+    },
+    "8479982": {
+      "prop": null,
+      "synopsis": "No prop is clear for Conor Timmins, but his closest simulation rate for points is 29%, slightly higher than his season average of 17.4%. His most recent game on 2026-12-26 saw him play 19.1 minutes with no points, which aligns with his season average of 0.17 points per game. The opponent's average allowed line against every shooter is 8.24 points per game, and for this specific shot, it is 2.89 points, indicating a moderate defensive challenge."
+    },
+    "8484305": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Zach Metsa, but his closest simulation rate for points is 0.147, slightly above his season average of 0.192. His most recent game on 2026-12-26 against NJD resulted in 0 points. Given the opponent's average allowed per game of 8.24 points, Metsa's chances of hitting the prop are uncertain."
+    },
+    "8481551": {
+      "prop": "20+ saves",
+      "synopsis": "Colten Ellis is expected to make 20+ saves at a 66.7% rate tonight at home, based on his recent performance and simulation averages. His most recent game saw him save 25 shots against the NJ Devils, stopping 80.6% of shots. With a strong season rate of 80.0% and a 100.0% success rate in his last five games, Ellis is well-positioned to exceed the prop."
+    },
+    "8474564": {
+      "prop": "2+ shots",
+      "synopsis": "Steven Stamkos is projected to have 2+ shots in tonight's away game against Florida Panthers, with a rate of 73.7%. His simulation average suggests 2.4 shots per game, and his season rate is 71.1%. His most recent game on 2026-12-26 showed 5 shots in 21.6 minutes at home against Detroit Red Wings."
+    },
+    "8475158": {
+      "prop": "1+ point",
+      "synopsis": "Ryan O'Reilly is projected to have a 52.6% chance of scoring 1+ points away tonight, based on his away averages of 0.84 points per game. His most recent game against Detroit on 2026-12-26 saw him record 0 points. The simulation average suggests a higher 64.5% chance, but his season rate of 63.2% and the closest recent rate of 60.0% indicate a slightly lower probability. O'Reilly faces an opponent allowing 4.5 points per game away, which is favorable."
+    },
+    "8476539": {
+      "prop": "2+ shots",
+      "synopsis": "Jonathan Marchessault is projected to have 2+ shots tonight, with a rate of 71.4% away from home. His most recent game saw him record 4 shots in 18.2 minutes against Detroit. The Florida Panthers allow 11.0 shots per game to their opponents, making this a favorable matchup."
+    },
+    "8483524": {
+      "prop": null,
+      "synopsis": "Shane Wright's closest prop rate is his 1+ point rate of 26.3%, which is slightly above his season average of 26.3%. His most recent game saw him record 1 assist in 10.9 minutes away from home against Detroit. Opponents allow an average of 3.03 points per game to centers, which is slightly higher than Wright's recent performance."
+    },
+    "8481535": {
+      "prop": null,
+      "synopsis": "Nils Hoglander, playing away tonight, has shown a strong away performance with a rate of 0.32 goals per game. His closest simulation rate for goals is 0.11, and his most recent game against Detroit saw him record 3 shots on goal. Given the opponent's average allowed line of 1.61 goals per game, there is a moderate chance he could score, but no specific prop is clear."
+    },
+    "8476887": {
+      "prop": "2+ shots",
+      "synopsis": "Filip Forsberg is projected to have 2+ shots in tonight's away game against Florida, with an 84.5% simulation rate. His recent game on 2026-12-26 showed 3 shots in 20 minutes at home against Detroit, and he has a season rate of 81.6% for this prop."
+    },
+    "8483513": {
+      "prop": null,
+      "synopsis": "Reid Schaefer's closest prop rate is his season average of 0.24 points per game. His most recent game on 2026-12-12 saw him record 0 points in 8.7 minutes away against SEA. The opponent's average allowed per game is 7.53 points, and for shots, it's 25.92. Schaefer's closest simulation rate for points is 0.247."
+    },
+    "8477021": {
+      "prop": null,
+      "synopsis": "No prop is clear for Alexander Kerfoot. The simulations average 0.4 points, and the season and last-five rates do not support a single prop."
+    },
+    "8475799": {
+      "prop": null,
+      "synopsis": "Nino Niederreiter is set to play away tonight, with a rate of 0.0 goals per game. His closest simulation rate for goals is 0.136, and his most recent game on 2026-12-26 resulted in 0 goals. The opponent's average allowed per game is 2.87 goals, and they allowed 1.61 goals per shot on this specific shot. Given his away performance, the closest simulation rate for goals is 0.136, which is lower than his season average of 0.06 goals per game."
+    },
+    "8480835": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Jack Drury tonight, with his closest rates being 0.278 for 1+ points and 0.299 for 2+ shots. His most recent game saw him record 1 assist in 13.8 minutes against Detroit, where he faced an opponent allowing 14.92 shots per game. His away game rate of 0.32 points per game is the closest to his simulation average of 0.33 points per game."
+    },
+    "8479525": {
+      "prop": "2+ shots",
+      "synopsis": "Ross Colton is expected to have 2+ shots tonight, with a 63.2% rate away from home. His most recent game saw him record 3 shots in 12.1 minutes against Detroit. The simulation average suggests a slightly lower 58.4% chance, but his recent performance indicates a strong 80.0% rate over the last five games. Opponents allow an average of 14.92 shots per game to Colton, which is favorable."
+    },
+    "8481726": {
+      "prop": null,
+      "synopsis": "Adam Edstrom, playing away tonight, has an away average of 0.11 points per game, which is close to his season average of 0.24 points. His most recent game against Detroit on 2026-12-26 resulted in 0 points. The closest simulation rate for points is 0.226, and his season rate for 1+ point is 0.211. Opponents allow an average of 4.5 points to centers, and Edstrom's shot rate against is 14.92 shots per game."
+    },
+    "8482482": {
+      "prop": null,
+      "synopsis": "Adam Wilsby, playing away, has an away average of 0.58 points per game, which is close to his season average of 0.42 points. His most recent game against Detroit saw him record 0 points. The closest simulation rate for points is 0.41, slightly higher than his season average. Given his recent performance and the simulation rate, no clear prop is evident, but his away performance suggests a slightly higher chance of hitting the points prop."
+    },
+    "8474600": {
+      "prop": "2+ shots",
+      "synopsis": "Roman Josi is expected to have 2+ shots in tonight's away game against Florida, with an 84.2% simulation rate. His recent game against Detroit showed a 100.0% rate for this prop, and his season average aligns closely with this projection."
+    },
+    "8482094": {
+      "prop": null,
+      "synopsis": "Daemon Hunt, playing away tonight, has a closest simulation rate of 1+ shots at 23.1% based on his away averages of 0.57 shots per game. His most recent game saw him record 0 shots in 10.1 minutes against Detroit. The opponent's average allowed per game for shots is 14.92, which is slightly lower than his recent performance."
+    },
+    "8476869": {
+      "prop": null,
+      "synopsis": "Brady Skjei's closest prop rate is 1+ shots, with a 44.7% chance based on his simulation averages. Tonight, as an away player, his rate for shots is 1.32, slightly below his simulation average of 1.2. His most recent game against Detroit saw him take 4 shots, which aligns with his recent performance. Opponents allow an average of 14.92 shots per game to defenseman shots, providing a moderate chance for Skjei to meet or exceed his prop."
+    },
+    "8479980": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Nicolas Hague tonight, but his closest simulation rate for points is 0.39 per game. His most recent away game against Detroit on 2026-12-26 saw him record 0 points. The simulation average suggests he has a higher chance of scoring points away, with an average of 0.29 points per game compared to 0.23 at home. His opponent, Florida, allows an average of 4.5 points per game to defensemen, which is slightly above his closest simulation rate."
+    },
+    "8481593": {
+      "prop": null,
+      "synopsis": "Jayden Struble's closest prop rate is his season average of 0.24 points per game. Tonight, as an away player, his rate is 0.26 points per game, slightly higher than his season average. His most recent game against Detroit on 2026-12-26 resulted in 0 points. The opponent's average allowed line against Struble is 4.5 points per game, which is higher than his closest prop rate."
+    },
+    "8477424": {
+      "prop": "20+ saves",
+      "synopsis": "Juuse Saros is expected to record 20+ saves tonight in the away game against Florida, with an 83.3% chance based on his away averages. His recent performance in the most recent home game against Detroit saw him save 17 shots, falling short of the prop. The simulation average suggests a higher success rate of 96.9%, but his season rate of 86.2% and the last 5 games rate of 60.0% indicate a slightly lower likelihood."
+    },
+    "8477493": {
+      "prop": "1+ assist",
+      "synopsis": "Aleksander Barkov has a home rate of 57.1% for 1+ assist, with a strong recent performance in his most recent game where he assisted once. His season average of 56.2% for assists suggests a solid chance of hitting the prop. The simulation average of 62.2% further supports this outlook."
+    },
+    "8480801": {
+      "prop": "2+ shots",
+      "synopsis": "Brady Tkachuk has a strong home rate of 75.0% for 2+ shots, supported by a 100.0% success rate in his last five games. His latest game saw him take 7 shots, contributing to his recent form. The simulation average suggests a higher success rate of 89.6%, and his season average of 81.6% also points to a solid performance. Given the high opponent allowed rate of 1.87 shots against, Tkachuk is a strong bet for hitting the prop."
+    },
+    "8477933": {
+      "prop": "2+ shots",
+      "synopsis": "Sam Reinhart is projected to have 2+ shots tonight at home, with an 81.2% chance based on his home game rate. His most recent game saw him with 4 shots, and he has a season shooting rate of 78.9%. The simulation average suggests a 79.8% chance, and his opponent allows 11.97 shots per game on average."
+    },
+    "8477409": {
+      "prop": "2+ shots",
+      "synopsis": "Carter Verhaeghe has a strong home rate of 68.8% for 2+ shots, supported by his recent game where he took 6 shots. His season average of 2.39 shots per game and the opponent's average of 16.55 shots against per game suggest a high likelihood of hitting the prop. The simulation average of 71.3% further supports this outlook."
+    },
+    "8477935": {
+      "prop": "2+ shots",
+      "synopsis": "Sam Bennett has a home rate of 68.8% for 2+ shots, slightly higher than his season average of 65.8%. His most recent game saw him record 2 shots in 15.8 minutes against a Tampa Bay team allowing 1.87 goals per game on home ice. With a strong recent performance rate of 80.0% over his last five games, Bennett is a solid pick for this prop."
+    },
+    "8479314": {
+      "prop": "1+ assist",
+      "synopsis": "Matthew Tkachuk has a home game tonight with a 62.5% chance of recording 1+ assist, based on his recent simulation average of 0.86 assists per game. His most recent game saw him contribute 3 assists in 22.5 minutes against TBL. With the opponent allowing 4.92 assists per game, the conditions are favorable for Tkachuk to hit this prop."
+    },
+    "8482113": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Anton Lundell, but his closest simulation rate for 2+ shots is 0.552. In his most recent game against TBL, he took 3 shots. The opponent's average allowed per game for shots is 16.55, which is slightly higher than his recent performance."
+    },
+    "8480185": {
+      "prop": null,
+      "synopsis": "Eetu Luostarinen's closest prop rate is 1+ point, with a simulation rate of 0.211 and a season rate of 0.29. His most recent game on 2026-12-26 against TBL resulted in 0 points. The opponent's average allowed per game is 7.74 points, and the opponent's average allowed to this shot is 4.47 points."
+    },
+    "8473419": {
+      "prop": null,
+      "synopsis": "Brad Marchand is set to play at home against Nashville. His closest simulation rate for points is 0.42, slightly above his season average of 0.69. His most recent game saw him score 1 goal and 1 shot on goal, outperforming his season average of 2.12 shots. The simulation suggests a higher likelihood of Marchand contributing points, with a rate of 0.42 compared to his season average of 0.69."
+    },
+    "8474189": {
+      "prop": null,
+      "synopsis": "Lars Eller's closest prop rate is his season average of 0.361 points per game. His most recent game on 2026-12-26 resulted in 0 points. The simulation average for points is 0.24, which is slightly lower than his season average. Eller is playing at home tonight, and his home rate for points is 0.27."
+    },
+    "8483771": {
+      "prop": null,
+      "synopsis": "No prop is clear for Sandis Vilmanis, but his closest simulation rate for points is 0.22, slightly above his season average of 0.35. His most recent game saw him score 1 assist in 7.7 minutes against STL, a game where he faced an opponent allowing 4.47 points per game. Given his home rate of 0.53 points per game, he is slightly overperforming his season average."
+    },
+    "8477903": {
+      "prop": null,
+      "synopsis": "Garnet Hathaway's closest prop rate is 1+ assist at 6.2%, with a simulation average of 11.7% for assists. His most recent game on 2026-12-26 against TBL resulted in 0 assists. Given his home rate of 0.08 assists per game, the simulation suggests a slightly higher assist rate tonight."
+    },
+    "8477932": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Aaron Ekblad, but his closest rate is 1+ assist at 27.8%. His most recent game saw him record 1 assist in 19 minutes against Tampa Bay. The simulation average suggests a higher assist rate of 32.9%, while his season average is 27.8% for assists. Opponents allow 2.32 assists per game against him, and he has the closest simulation rate of 32.9% for 1+ assists."
+    },
+    "8478055": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Gustav Forsling, but his closest simulation rate for 2+ shots is 0.516. In his most recent home game against TBL on 2026-12-26, Forsling recorded 3 shots. The opponent's average allowed line for shots to Forsling is 16.55, which is higher than his recent performance. His home simulation average for shots is 1.7, slightly above his recent game's 3 shots."
+    },
+    "8477495": {
+      "prop": "2+ shots",
+      "synopsis": "Seth Jones has a 62.5% chance of recording 2+ shots at home tonight, based on his recent performance and the simulation average of 70.8%. His most recent game saw him record 5 shots in 24 minutes against Tampa Bay. With the opponent allowing 0.95 goals per shot, Jones has a favorable matchup."
+    },
+    "8478859": {
+      "prop": null,
+      "synopsis": "Niko Mikkola is set to play at home tonight, and while no specific prop is clear, his closest prop rate is for 2+ shots (10.5%). His most recent game on 2026-12-26 against TBL resulted in 0 shots, which is below his simulation average of 1.4 shots per game. Opponents allow an average of 16.55 shots against Mikkola, and his home simulation average of 1.4 shots per game suggests he may have a higher chance of hitting this prop compared to his recent performance."
+    },
+    "8484304": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Uvis Balinskis tonight, with his closest rates being 1+ assist (9.5%) and 1+ point (9.5%) based on his season averages. His most recent game on 2026-12-26 against TBL resulted in no points, aligning with his season average of 0.14 points per game. The simulation average suggests a slightly higher rate of 0.238 for 2+ shots, but his actual performance in the last five games does not support this. Opponents allow an average of 4.47 assists and 7.74 points against defenseman shots, which is higher than Balinskis' recent performance."
+    },
+    "8475179": {
+      "prop": null,
+      "synopsis": "Dmitry Kulikov is set to play at home tonight, and while no specific prop is clear, his closest prop rate is for 1+ points at 18.9%. His most recent game on 2026-12-26 against TBL saw him record 1 assist, contributing to his points total. The simulation average for 1+ points is 27.5%, which is slightly higher than his closest prop rate. Given the opponent's average allowed per game of 7.74 points, Kulikov's performance could be influenced by the quality of the opposition."
+    },
+    "8481033": {
+      "prop": "20+ saves",
+      "synopsis": "Akira Schmid is expected to have a strong home performance, with a 50.0% chance of recording 20+ saves according to tonight's rate. His simulation average suggests he could save 24.2 shots, and his season rate of 64.3% also points to a solid performance. In his most recent game against PHI, he saved 16 shots in 65 minutes."
+    },
+    "8478402": {
+      "prop": "1+ assist",
+      "synopsis": "Connor McDavid is expected to deliver with 1+ assist, given his away rate of 85.7% for this prop. His most recent game saw him contribute 2 assists against CBJ, and he faces an opponent allowing 3.63 assists per game away. The simulation average suggests a lower 55.9% chance, but his recent performance and tonight's rate make him a strong pick."
+    },
+    "8481617": {
+      "prop": "2+ shots",
+      "synopsis": "Vasily Podkolzin has a 61.9% chance of taking 2+ shots tonight according to the away split rate, which closely matches his simulation average of 62.7%. His most recent game on 2026-12-27 saw him take 3 shots in 20:30 of ice time against CBJ, outperforming his season average of 2.05 shots per game."
+    },
+    "8477934": {
+      "prop": "1+ assist",
+      "synopsis": "Leon Draisaitl has a 76.2% chance of recording 1+ assist away tonight, based on his recent performance. His most recent game saw him record 3 assists against the Columbus Blue Jackets. Draisaitl's simulation average suggests he is slightly below his season average for assists, but his recent form is strong with a 100.0% rate over his last five games. Opponents allow an average of 3.63 assists per game, which is favorable for Draisaitl."
+    },
+    "8482703": {
+      "prop": null,
+      "synopsis": "Colton Dach is set to play away tonight, with an away rate of 0.29 goals per game. While his closest simulation rate for goals is 0.116, his most recent game on 2026-12-27 saw him record no goals. Opponents allow an average of 2.09 goals per game against Dach, which is slightly higher than his recent performance."
+    },
+    "8476454": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Ryan Nugent-Hopkins tonight, with his closest simulation rate being 1+ assists at 25.6%. His most recent game against Columbus Blue Jackets on 2026-12-27 resulted in 0 points, aligning with his away game average of 0.55 points per game. Opponents allow an average of 3.63 assists per game against him, suggesting a moderate chance of a productive assist night."
+    },
+    "8477953": {
+      "prop": null,
+      "synopsis": "Kasperi Kapanen's closest prop rate is 1+ points, with a season rate of 35%. Tonight, as an away player, his rate for points is 0.62 per game. His most recent game against CBJ on 2026-12-27 resulted in 0 points. The opponent's average allowed per game for points is 8.97, and for shots is 25.63."
+    },
+    "8477450": {
+      "prop": null,
+      "synopsis": "Jason Dickinson is set to play away tonight, with a rate of 0.21 assists per game, which is slightly higher than his season average of 0.2 assists. His most recent game against Columbus Blue Jackets on 2026-12-27 saw him record 0 assists. The opponent's average allowed assists per game is 5.66, and for this specific shot, it is 3.63 assists. Given his closest simulation rate of 0.166 for 1+ assists, it's unclear if he will hit the prop, but his recent performance suggests a cautious outlook."
+    },
+    "8480029": {
+      "prop": null,
+      "synopsis": "Alex Formenton's closest prop rate is 1+ point, with a rate of 0.2. His most recent game against CBJ on 2026-12-27 resulted in 0 points. The simulation average for 1+ points is 0.203, which aligns closely with his season average. Formenton is away tonight, with an away rate of 0.14 points per game, slightly lower than his season average of 0.2 points."
+    },
+    "8478472": {
+      "prop": null,
+      "synopsis": "Mathieu Joseph's closest prop rate is his season average of 0.375 points per game. His most recent game on 2026-12-27 saw him record 0 points in 14.6 minutes. The simulation average for points is 0.255, slightly lower than his season rate. Given his away game rate of 0.43 points per game, tonight's away split suggests a possible increase in points, but no specific prop is clear."
+    },
+    "8479638": {
+      "prop": null,
+      "synopsis": "Justin Brazeau's closest prop rate is 1+ shot, with a 7.7% simulation rate and 7.7% season rate. His most recent game against CBJ on 2026-12-27 resulted in 0 shots. Opponent Washington Capitals allow 9.51 shots per game on average, which is slightly higher than Brazeau's recent performance."
+    },
+    "8483512": {
+      "prop": null,
+      "synopsis": "Matt Savoie, playing away tonight, has an away rate of 0.19 assists per game, which is close to his simulation average of 0.173 assists. His most recent game on 2026-12-27 saw him record 1 assist in 7.8 minutes. Given the opponent's average allowed of 2.03 assists per game, the simulation suggests a slightly higher assist rate for Savoie tonight."
+    },
+    "8486161": {
+      "prop": null,
+      "synopsis": "Owen Michaels is set to play away tonight, with an away average of 0.14 goals per game. His closest simulation rate for goals is 0.063, and his most recent game saw him score 1 goal against CBJ. The opponent's average allowed per game for goals is 3.31, and for this specific shot, it is 1.23."
+    },
+    "8475218": {
+      "prop": null,
+      "synopsis": "Mattias Ekholm's closest prop rate is 1+ point, with a rate of 0.447. His most recent game against CBJ on 2026-12-27 resulted in 0 points. The simulation average for 1+ points is 0.325, while his away game rate for points is 0.48. Given his opponent's average allowed per game of 8.97 points, the prop of 1+ points seems plausible."
+    },
+    "8480803": {
+      "prop": "1+ assist",
+      "synopsis": "Evan Bouchard is projected to have a 1+ assist prop with an 85.7% rate away from home, based on his recent performance and simulation averages. His most recent game saw him record 1 assist in 26.7 minutes against Columbus. Bouchard's away averages show a slightly higher assist rate compared to his home games, making him a favorable pick for this prop."
+    },
+    "8478854": {
+      "prop": null,
+      "synopsis": "No prop is clear for Ryan Shea. The simulations average 0.27 points, and the season and last-five rates do not support a single prop."
+    },
+    "8476473": {
+      "prop": null,
+      "synopsis": "Connor Murphy is set to play away tonight, with a rate of 0.1 assists per game. His closest simulation rate for assists is 0.158, and his most recent game saw him record 0 assists. Opponents allow an average of 2.03 assists per game against Murphy's shot type."
+    },
+    "8480834": {
+      "prop": null,
+      "synopsis": "Ty Emberson, playing away tonight, has a closest simulation rate of 0.185 for 1+ assists. His most recent game on 2026-12-27 against CBJ resulted in 0 assists. The opponent's average allowed per game for assists is 5.66, and Emberson's closest simulation rate for assists is 0.185."
+    },
+    "8478013": {
+      "prop": null,
+      "synopsis": "Jake Walman, playing away for Edmonton Oilers against Washington Capitals, has a closest simulation rate of 1+ shots (42.1%) but no clear prop. His closest season rate is 2+ shots (15.8%). The most recent game saw him record 2 shots in 12 minutes away from home against Columbus Blue Jackets on 2026-12-27. The opponent's average allowed per game for shots is 16.11."
+    },
+    "8477465": {
+      "prop": "20+ saves",
+      "synopsis": "Tristan Jarry is set to play away against Washington Capitals. With an away rate of 71.4% for 20+ saves, Jarry is expected to perform well. The simulation average suggests he could save 25.8 shots, aligning closely with his recent 80.0% success rate in his last five games."
+    },
+    "8481656": {
+      "prop": "2+ shots",
+      "synopsis": "Aliaksei Protas has a 52.6% chance of taking 2+ shots tonight at home, with a strong recent game where he took 4 shots in his last match. His season average of 2.11 shots per game and a simulation average of 61.8% support this prop. The opponent's average allowed 15.45 shots per game, slightly favoring Protas."
+    },
+    "8476880": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Tom Wilson, but his closest rate is 1+ point with a season rate of 28.6%. His most recent game on 2026-12-26 against CBJ resulted in 0 points, which is below his season average. Wilson is expected to play a significant role with 19.3 minutes per game according to the simulation, and his home rate of 0.26 points per game is slightly higher than his overall season average of 0.37 points."
+    },
+    "8479400": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Pierre-Luc Dubois, but his recent game saw him record 2 points (2 assists) in 19.2 minutes against the Columbus Blue Jackets. His closest simulation rate for points is 0.509, which aligns with his season average of 0.67 points per game. Given his home game tonight, his closest home rate for points is 0.73, slightly above his season average of 0.67 points per game."
+    },
+    "8484999": {
+      "prop": null,
+      "synopsis": "Ilya Protas is set to play at home against Edmonton Oilers. While no specific prop is clear, his closest prop rate is 1+ point, which he averages 0.54 per game. His most recent game saw him record 1 point in 16.9 minutes. Protas faces an opponent allowing 2.62 goals per game, suggesting a moderate scoring environment. His simulation average of 0.71 points per game provides a reference."
+    },
+    "8477949": {
+      "prop": "2+ shots",
+      "synopsis": "Alex Tuch has an 89.5% chance of recording 2+ shots tonight at home, based on his recent home performance. His most recent game saw him rack up 6 shots in 20.8 minutes against the Columbus Blue Jackets. Tuch's home simulation average of 2.9 shots per game aligns closely with his tonight's rate."
+    },
+    "8484186": {
+      "prop": "2+ shots",
+      "synopsis": "Ryan Leonard is expected to have 2+ shots tonight at home, with a rate of 100.0% based on the simulation average of 2.7 shots per game. His most recent game on 2026-12-26 saw him take 2 shots in 17.2 minutes. The opponent, EDM, allows 1.07 shots per game to right-shooting players, which is favorable for Leonard."
+    },
+    "8478440": {
+      "prop": null,
+      "synopsis": "Dylan Strome's closest prop rate is his season 1+ point rate of 54.3%. His most recent game saw him record 2 points in 14 minutes against CBJ. The simulation average for 1+ points is 39.8%, while his tonight's home rate for points is 0.84. Given his recent performance and the simulation average, no clear prop is evident, but his season rate suggests a slightly higher likelihood of hitting the 1+ point mark."
+    },
+    "8478463": {
+      "prop": null,
+      "synopsis": "Anthony Beauvillier is set to play at home against Edmonton Oilers. While no specific prop is clear, his closest prop rate is for 2+ shots, with a rate of 8.1%. His most recent game on December 26 against Columbus Blue Jackets saw him record 1 shot. The simulation average suggests a higher rate of 48.4% for 2+ shots. Considering his recent performance and the simulation average, it appears that Beauvillier is likely to generate at least 2 shots tonight."
+    },
+    "8471214": {
+      "prop": null,
+      "synopsis": "No prop is clear for Alex Ovechkin tonight, but his closest prop rate is 1+ shot (54.3%). He is playing at home against the Oilers (EDM), where he averages 1.84 shots per game. His most recent game on 2026-12-26 against Columbus Blue Jackets saw him take 1 shot. The Oilers allow 26.6 shots per game against, which is slightly above Ovechkin's recent rate."
+    },
+    "8483491": {
+      "prop": null,
+      "synopsis": "Ivan Miroshnichenko's closest prop rate is his season average of 0.27 points per game. His most recent game on 2026-12-26 saw him record 0 points in 8.2 minutes. The simulation average for points is 0.231, which is close to his season rate. Given his home split, Miroshnichenko's rate of 0.27 points per game is the closest to his current performance."
+    },
+    "8483573": {
+      "prop": null,
+      "synopsis": "Ethen Frank's closest prop rate is his season average of 0.22 goals per game. His most recent game on 2026-12-26 saw him play 6.3 minutes with no goals, assists, or points. The simulation average for goals is 0.101, which is slightly lower than his season rate. The opponent's average allowed per game for goals is 2.62, and for his specific shot, it is 1.07 goals. }<tool_call>RAYNOTE: The synopsis provided does not specify a clear prop to focus on since the selected prop is"
+    },
+    "8482088": {
+      "prop": null,
+      "synopsis": "Justin Sourdif is set to play at home against Edmonton Oilers (EDM). While no specific prop is clear, his closest prop rate is for 2+ shots, with a rate of 12.1%. His most recent game saw him record 3 shots in 10.5 minutes. The simulation average for shots is 1.2, slightly below his home average of 1.59. Opponents allow an average of 11.15 shots per game to players like Sourdif, which is slightly higher than his recent performance."
+    },
+    "8480873": {
+      "prop": null,
+      "synopsis": "Rasmus Sandin's closest prop rate is his 1+ point rate of 37.5% for the season. His most recent game saw him score 3 points, outperforming his simulation average of 0.49 points per game. Despite the strong performance, his tonight's rate for any prop is not clear, with the closest simulation rate being 38.6% for 1+ points."
+    },
+    "8478911": {
+      "prop": null,
+      "synopsis": "Matt Roy is set to play at home against Edmonton Oilers (EDM). While no specific prop is clear, his closest rate is for 1+ points at 34.5% based on his season averages. His most recent game on 2026-12-26 against Columbus Blue Jackets (CBJ) saw him record 0 points. The simulation average for 1+ points is 31.5%, and his season average is 38.0% in points. Considering his current injury status as Day-To-Day with an undisclosed injury, his closest rate for points remains relevant."
+    },
+    "8480796": {
+      "prop": null,
+      "synopsis": "Martin Feh\u00e9rv\u00e1ry's closest prop rate is 1+ assist at 22.9%, with a simulation average of 0.25 assists per game. His most recent game on 2026-12-26 against CBJ resulted in 0 assists. Given his home split, his rate for tonight is 0.21 assists, which is close to his home average of 0.21 assists per game."
+    },
+    "8479576": {
+      "prop": null,
+      "synopsis": "No prop is clear for Vincent Desharnais. The simulations average 0.34 points, and the season and last-five rates do not support a single prop."
+    },
+    "8484873": {
+      "prop": "2+ shots",
+      "synopsis": "Cole Hutson is expected to have 2+ shots tonight at home, with a rate of 68.4% based on the simulation average of 64.1%. His most recent game on 2026-12-26 saw him with 0 shots, but his season rate of 74.3% and the last 5 games rate of 60.0% suggest he is a solid bet. The opponent's average allowed per shot is 1.55 goals, which is slightly higher than Hutson's recent performance."
+    },
+    "8480043": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Timothy Liljegren, but his closest simulation rate for points is 22.8% (2+ points). His most recent game on 2026-12-26 against CBJ saw him record 1 assist in 15.8 minutes. The simulation rate for points is slightly higher than his home average of 17% (0.17 points per game), suggesting a potential positive tilt tonight. Opponents allow an average of 2.77 points per game against defenseman shots, which is favorable for Liljegren."
+    },
+    "8480313": {
+      "prop": "20+ saves",
+      "synopsis": "Logan Thompson is expected to record 20+ saves at a 75.0% rate tonight as the home team. His recent performance, including a 24-save game against Columbus, supports this projection. The simulation average suggests he could save 25.2 shots, aligning closely with his home averages."
+    },
+    "8482201": {
+      "prop": null,
+      "synopsis": "Gage Goncalves is set to play away tonight, with an away average of 0.18 goals per game. While his closest simulation rate for goals is 0.099, his season rate is 0.114 goals per game. His most recent game against Florida on 2026-12-26 saw him record 0 goals. The opponent's average allowed per game is 2.11 goals, and for this specific shot, the opponent allows 1.41 goals."
+    },
+    "8478010": {
+      "prop": "2+ shots",
+      "synopsis": "Brayden Point is expected to have 2+ shots tonight, with a rate of 64.7% away from home. His most recent game on 2026-12-26 saw him record 0 shots, but his recent 5-game performance has a hit rate of 80.0%. Point's season average of 2.23 shots per game and a simulation average of 2.3 shots per game support this prop, with the opponent allowing 8.51 shots per game against him."
+    },
+    "8476453": {
+      "prop": "2+ shots",
+      "synopsis": "Nikita Kucherov is projected to have 2+ shots in tonight's away game against the Carolina Hurricanes, with a rate of 60.0%. His recent performance in the last five games has shown a hit rate of 80.0%, and the simulation average suggests he is likely to meet this prop. Kucherov's most recent game on 2026-12-26 against Florida saw him take 1 shot, falling slightly short of the prop. The opponent's average allowed shots per game is 22.81, which is higher than Kucherov's rate, providing some favorable context."
+    },
+    "8478519": {
+      "prop": null,
+      "synopsis": "Anthony Cirelli's closest prop rate is his 1+ point rate of 0.433 from his season averages. Tonight, playing away, his rate for points is 0.53, slightly above his simulation average of 0.44. His most recent game against Florida on 2026-12-26 saw him record 0 points. The opponent's average allowed per game for points is 5.65, and for shots is 22.81."
+    },
+    "8479542": {
+      "prop": "2+ shots",
+      "synopsis": "Brandon Hagel is away for tonight's game against CAR, with a 75.0% chance of hitting the 2+ shots prop based on his away game rate. Despite being out with a lower body injury, his closest simulation average for shots is 73.3%, slightly below his season rate of 78.3%. His most recent game on 2026-12-26 saw him record zero shots."
+    },
+    "8477404": {
+      "prop": "2+ shots",
+      "synopsis": "Jake Guentzel is set to play away tonight with a 68.4% chance of hitting 2+ shots, based on his away game simulation average of 2.9 shots on goal. His most recent game against Florida on 2026-12-26 saw him take 2 shots on goal in 21.9 minutes. The Carolina Hurricanes allow 14.3 shots on goal per game against, which is slightly higher than Guentzel's recent rate."
+    },
+    "8476878": {
+      "prop": null,
+      "synopsis": "No prop is clear for Zemgus Girgensons tonight, with his closest simulation rate being 1+ points at 26.7%. His most recent game against Florida on 2026-12-26 saw him record 0 points, which aligns with his away game average of 0.22 points per game. Girgensons is set to play away against Carolina, where he averages 0.22 points per game, slightly higher than his overall season average of 0.24 points per game."
+    },
+    "8481624": {
+      "prop": null,
+      "synopsis": "Ilya Mikheyev's closest prop rate is 1+ shots, with a rate of 47.4% based on his simulation averages. Tonight, as an away player, his rate for shots is 1.26, which is slightly below his simulation average of 1.6 shots per game. His most recent game against Florida on 2026-12-26 saw him record 0 shots. The opponent's average allowed line against Mikheyev is 14.3 shots per game, which is higher than his recent performance."
+    },
+    "8484770": {
+      "prop": null,
+      "synopsis": "Sam O'Reilly is set to play away tonight, with a rate of 0.38 points per game away, which is slightly higher than his simulation average of 0.14 points. His most recent game against Florida on 2026-12-26 saw him record 0 points. Given his injury status of 'Out' due to an upper body injury, his performance may be impacted. The closest simulation rate for points is 0.134, while his season average is 0.31 points per game."
+    },
+    "8477149": {
+      "prop": null,
+      "synopsis": "Scott Sabourin is set to play away tonight, with a rate of 0.07 goals per game away. His closest simulation rate is 0.047 for 1+ goals, and his most recent game saw him record 0 goals in 6.9 minutes against Florida on 2026-12-26. The opponent's average allowed per game is 2.11 goals, and Sabourin's shot rate against this opponent is 0.7 goals. Given his away performance and recent game, no clear prop is evident, but his closest rate for goals is 0.07 away, slightly higher than the simulation average of 0.047."
+    },
+    "8479705": {
+      "prop": null,
+      "synopsis": "Jeffrey Viel is set to play away tonight, with a closest simulation rate of 1+ shots at 24.2%. His most recent game saw him record 0 points in 6.6 minutes against Florida. Given his away game rate of 0.06 points per game, no clear prop is evident, but his closest rates suggest a higher likelihood of recording at least 2 shots."
+    },
+    "8474590": {
+      "prop": "2+ shots",
+      "synopsis": "John Carlson is expected to record 2+ shots in tonight's away game against CAR, with a rate of 63.2% based on his away averages. His most recent game on 2026-12-26 saw him take 5 shots, and he has a strong recent performance with a 100.0% rate over his last five games. The opponent's average allowed per shot is 0.7 goals, which is favorable for Carlson."
+    },
+    "8482655": {
+      "prop": null,
+      "synopsis": "J.J. Moser's closest prop rate is 1+ points at 7.9%, with a simulation average of 0.36 points per game. His most recent game on 2026-12-26 against FLA resulted in 0 points. Tonight, as an away player, his rate for points is 0.05, slightly below his simulation average."
+    },
+    "8474151": {
+      "prop": null,
+      "synopsis": "Ryan McDonagh is set to play away tonight, with an away average of 0.26 points per game. His closest simulation rate for points is 0.22, and his most recent game saw him record 1 block in 15.2 minutes against Florida on 2026-12-26. The opponent's average allowed per game for points is 5.65, which is higher than McDonagh's production."
+    },
+    "8478416": {
+      "prop": null,
+      "synopsis": "Erik Cernak's closest prop rate is 1+ assists at 0.31. Tonight, as an away player, his rate is 0.43 assists per game. His most recent game against Florida on 2026-12-26 saw him record 0 assists. The opponent's average allowed for assists is 3.54, and Cernak's shot rate against this defense is 8.51 shots. The simulation average for assists is 0.316."
+    },
+    "8481719": {
+      "prop": null,
+      "synopsis": "Max Crozier is set to play away tonight, with a closest simulation rate of 0.253 for 1+ assists. His most recent game against Florida on 2026-12-26 saw him record 0 assists. The opponent's average allowed for assists is 3.54, which is higher than Crozier's closest simulation rate, suggesting a potential positive outlook for assists tonight."
+    },
+    "8480426": {
+      "prop": null,
+      "synopsis": "Charle-Edouard D'Astous is set to play away tonight, with an away average of 0.63 points per game. His closest simulation rate for points is 0.44, and his most recent game saw him record 0 points. The opponent's average allowed per game is 5.65 points, which is slightly higher than his closest simulation rate."
+    },
+    "8475167": {
+      "prop": null,
+      "synopsis": "Victor Hedman is set to play away tonight, and while no specific prop is clear, his closest prop rate is 1+ point, which he achieves in 21.2% of his games. His most recent game against Florida on 2026-12-26 saw him record no points. Opponents allow an average of 3.95 points per game against defenseman shots, which is slightly higher than Hedman's recent performance."
+    },
+    "8476883": {
+      "prop": "20+ saves",
+      "synopsis": "Andrei Vasilevskiy is set to face the Carolina Hurricanes away from home, with a 61.5% chance of recording 20+ saves based on tonight's split. His recent performance is strong, as he saved 38 shots in his last game against Florida, maintaining a season rate of 63.0% for 20+ saves. The simulation average suggests he is likely to exceed this prop, with a 97.5% rate."
+    },
+    "8480830": {
+      "prop": "2+ shots",
+      "synopsis": "Andrei Svechnikov has an 87.5% chance of taking 2+ shots tonight at home, based on his home game rate. His most recent game saw him take 2 shots in 18.1 minutes against PIT. The simulation average suggests a 78.5% rate, while his season average is 71.4%. The opponent allows 1.66 goals per game on shots, which is slightly higher than Svechnikov's recent rate."
+    },
+    "8478427": {
+      "prop": "1+ assist",
+      "synopsis": "Sebastian Aho has a 61.1% chance of recording 1+ assist at home tonight, based on his simulation average of 0.81 assists per game. His most recent home game on 2026-12-26 saw him assist once, maintaining a strong recent performance rate of 60.0% for this prop."
+    },
+    "8477478": {
+      "prop": null,
+      "synopsis": "William Carrier is set to play at home against Tampa Bay Lightning. While no specific prop is clear, his closest simulation rate for points is 0.137, slightly above his season average of 0.46 points per game. His most recent game saw him record 0 points in 13.8 minutes. The opponent's average allowed line against every shooter is 7.76 points per game, which is higher than Carrier's recent performance."
+    },
+    "8475791": {
+      "prop": null,
+      "synopsis": "Taylor Hall's closest prop rate is his season average of 0.59 points per game, which aligns with the simulation average of 0.59 points. His most recent game saw him record 2 points in 13.8 minutes against Pittsburgh. Given the home split and the opponent's average of 7.76 points per game against every shooter, no clear prop is evident, but his recent performance suggests a slightly higher than average chance of hitting the points prop."
+    },
+    "8482702": {
+      "prop": "2+ shots",
+      "synopsis": "Logan Stankoven has a 61.1% chance of taking 2+ shots tonight at home, according to the simulation average. His most recent game on 2026-12-26 saw him take 3 shots, and he has a strong 80.0% rate in his last five games. The opponent, Tampa Bay Lightning, allows 9.92 shots per game on average, which is slightly higher than Stankoven's recent rate."
+    },
+    "8482809": {
+      "prop": "2+ shots",
+      "synopsis": "Jackson Blake has a 66.7% chance of hitting 2+ shots at home tonight, based on his recent home performance. His most recent game saw him record 2 shots in 17.9 minutes against PIT. The simulation average suggests a 73.3% chance, and his season rate is 70.3%. His opponent, TBL, allows 1.24 shots per game to right-shooting players."
+    },
+    "8482093": {
+      "prop": "2+ shots",
+      "synopsis": "Seth Jarvis is projected to have 2+ shots at 85.7% based on his home game rate. His most recent home game on 2026-12-26 saw him take 5 shots, contributing 1 goal and 1 assist. Jarvis has a season shooting rate of 73.1%, with a simulation average of 76.0% for this prop."
+    },
+    "8473533": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jordan Staal. The simulations average 0.39 points, and the season and last-five rates do not support a single prop."
+    },
+    "8477940": {
+      "prop": "2+ shots",
+      "synopsis": "Nikolaj Ehlers has a 61.5% chance of taking 2+ shots tonight at home, with a simulation average of 68.4%. His most recent game on 2026-12-26 saw him take 3 shots in 15.2 minutes."
+    },
+    "8476921": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Jordan Martinook tonight, with his closest simulation rate for points being 0.4 (40%). His most recent game on 2026-12-26 saw him score 1+ points, hitting the closest simulation rate. Opponents allow an average of 4.55 assists per game against him, and he has a 43.2% chance of hitting 2+ shots in a game."
+    },
+    "8480762": {
+      "prop": null,
+      "synopsis": "Eric Robinson is set to play at home against Tampa Bay (TBL). While no specific prop is clear, his closest simulation rate for points is 0.3, matching his season average of 0.43 points per game. His most recent game saw him score 1 goal in 11.5 minutes, outperforming his season average. Opponents allow an average of 4.55 assists and 7.76 points per game, providing a favorable environment for assists and points."
+    },
+    "8476873": {
+      "prop": null,
+      "synopsis": "Mark Jankowski's closest prop rate is his 1+ point rate of 33.3%, which aligns with his simulation average of 18% points per game. His most recent game on 2026-12-26 against PIT resulted in 0 points, consistent with his season average of 0.42 points per game. Given his home split, Jankowski's rate of 0.39 points per game is slightly higher, but tonight's simulation average of 0.18 points per game suggests a potential drop in performance."
+    },
+    "8478970": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jalen Chatfield. The simulations average 0.4 points, and the season and last-five rates do not support a single prop."
+    },
+    "8476958": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jaccob Slavin tonight, but his closest rate is 1+ assist at 16.2%. His most recent game saw him record 1 assist in 20.2 minutes against PIT. The simulation average for assists is 0.26, while his home average is 0.17 assists per game. Given the opponent's average allowed per game of 4.87 assists, Slavin's assist chances are favorable."
+    },
+    "8480817": {
+      "prop": null,
+      "synopsis": "K'Andre Miller's closest prop rate is 1+ assists at 0.25. His most recent game saw him record 2 assists in 21.4 minutes against Pittsburgh. The simulation average for 1+ assists is 0.383, while his season average is 0.25 assists per game. Given his recent performance and the simulation rate, there is a moderate chance he will hit the assist prop tonight."
+    },
+    "8480336": {
+      "prop": "2+ shots",
+      "synopsis": "Sean Walker has a 55.6% chance of recording 2+ shots at home tonight, based on his simulation average of 65.8% and the recent 60.0% rate in his last five games. His most recent game on 2026-12-26 saw him record 1 shot in 19.9 minutes at home against PIT."
+    },
+    "8476906": {
+      "prop": null,
+      "synopsis": "Shayne Gostisbehere is set to play at home against Tampa Bay. His closest simulation rate for points is 0.79, slightly above his season average of 0.78. His most recent game saw him score 1 goal and 1 assist, contributing 2 points in 17.6 minutes. Given the simulation rate and his recent performance, no clear prop is evident, but his recent game suggests he could be a solid contributor in points."
+    },
+    "8482100": {
+      "prop": null,
+      "synopsis": "Alexander Nikishin's closest prop rate is 1+ point, with a season rate of 39.4% and a simulation rate of 22.8%. His most recent game against Pittsburgh on 2026-12-26 resulted in 0 points. Given the home split and opponent's average allowed line, the simulation rate of 22.8% for 1+ points is the closest match."
+    },
+    "8481611": {
+      "prop": null,
+      "synopsis": "No prop is clear for Pyotr Kochetkov, but his closest rate is 25+ saves with a rate of 13.6%. His most recent game saw him play 60 minutes, save 15 shots, and allow 2 goals against Pittsburgh on 2026-12-26. Kochetkov's simulation average suggests he is likely to save 25 or more shots tonight, given his rate of 86.2%."
+    },
+    "8486103": {
+      "prop": null,
+      "synopsis": "Ivar Stenberg, playing away tonight, has a closest season rate of 0.28 goals per game, slightly lower than his simulation average of 0.28 goals per game. His most recent game on 2026-12-26 saw him record 1 assist in 23 minutes. Given the opponent's average allowed of 3.08 goals per game, the prop of 1+ goal is not clear, but his recent assist performance suggests a higher likelihood of contributing positively to the team."
+    },
+    "8484227": {
+      "prop": "2+ shots",
+      "synopsis": "Will Smith is projected to have 2+ shots in tonight's away game against WPG, with a rate of 63.6%. His recent performance shows an 80.0% success rate in his last five games, and his season average of 70.7% also supports this projection. Smith's opponent, WPG, allows 1.12 shots per game, which is slightly higher than his average, further increasing the likelihood of this prop."
+    },
+    "8484801": {
+      "prop": "1+ assist",
+      "synopsis": "Macklin Celebrini has a 60.0% chance of recording 1+ assist tonight away from home, based on his away averages of 0.8 assists per game. His most recent away game saw him record 1 assist, and he has a strong 100.0% success rate in his last five away games. The simulation average suggests he is slightly below his recent form with 0.81 assists per game, but his recent performance is encouraging."
+    },
+    "8477505": {
+      "prop": null,
+      "synopsis": "Alexander Wennberg is set to play away tonight, with his closest simulation rate for points being 0.536. His most recent game saw him record 2 points in 23.6 minutes against VGK. Given his away averages of 0.53 points per game, and considering his season average of 0.48 points, no specific prop is clear, but his recent performance suggests a higher likelihood of hitting the 1+ point mark."
+    },
+    "8480748": {
+      "prop": "2+ shots",
+      "synopsis": "Kiefer Sherwood is projected to have 2+ shots in tonight's away game against WPG, with a rate of 55.6%. His recent performance shows an 80.0% hit rate in his last five games, and his season average of 57.6% also supports this projection. The simulation average of 59.2% further backs this expectation."
+    },
+    "8475726": {
+      "prop": null,
+      "synopsis": "Tyler Toffoli is set to play away tonight, with an away average of 0.23 goals per game. His closest simulation rate for goals is 0.176, and his most recent game saw him score 1 goal. Opponents allow an average of 1.12 goals per game against Toffoli, which is slightly higher than his away average."
+    },
+    "8478975": {
+      "prop": null,
+      "synopsis": "Mason Marchment's closest prop rate is his 1+ shot rate of 48.7%, which he has hit in 25.6% of his games. Tonight, as an away player, his rate for shots is 1.71, slightly below his season average of 1.74. His most recent game against VGK saw him record no shots. Opponents allow an average of 19.27 shots per game to Marchment, which is slightly higher than his recent rate."
+    },
+    "8484911": {
+      "prop": null,
+      "synopsis": "Collin Graf, playing away, has a closest simulation rate of 0.251 for 1+ points. His most recent game on 2026-12-26 against VGK resulted in 0 points. The opponent's average allowed per game for points is 8.45, and for shots is 29.48."
+    },
+    "8478874": {
+      "prop": null,
+      "synopsis": "Adam Gaudette is set to play away tonight, with a rate of 0.1 goals per game, which is slightly lower than his season average of 0.14 goals per game. His closest prop rate is for 1+ goal, at 14.3%, but his recent game against VGK on 2026-12-26 did not yield any goals. Given the opponent's average allowed of 1.12 goals per game, the simulation average of 0.105 goals is a reasonable expectation for tonight."
+    },
+    "8476624": {
+      "prop": null,
+      "synopsis": "Barclay Goodrow's closest prop rate is his season average of 0.075 points per game, with a simulation average of 0.09 points per game. His most recent game on 2026-12-26 against VGK resulted in 0 points. Given he is playing away tonight, his away average of 0.1 points per game is the closest rate."
+    },
+    "8480848": {
+      "prop": null,
+      "synopsis": "Ty Dellandrea, playing away, has an away average of 0.12 assists and 0.12 points per game. His closest simulation rate for assists is 0.032, and for points is 0.091. His most recent game against VGK saw him record 0 assists and 0 points."
+    },
+    "8482859": {
+      "prop": null,
+      "synopsis": "No prop is clear for Zack Ostapchuk tonight, but his away rate of 0.11 goals per game is closest to his season average of 0.08 goals. His most recent game on 2026-12-26 against VGK resulted in 0 goals, 0 assists, and 0 points. The opponent's average allowed per game is 3.08 goals, which is higher than his closest prop rate."
+    },
+    "8480891": {
+      "prop": null,
+      "synopsis": "Michael Kesselring is set to play away tonight, with an away average of 0.27 points per game. His closest simulation rate for points is 0.348, and his most recent game saw him record 0 points in 15.6 minutes. The opponent's average allowed per game is 8.45 points, which is slightly higher than Kesselring's closest simulation rate."
+    },
+    "8477498": {
+      "prop": null,
+      "synopsis": "Darnell Nurse's closest prop rate is 1+ assists at 0.175. His away game rate of 0.24 assists per game is slightly higher than his season average of 0.17. Nurse's most recent game against VGK saw him record 1 assist in 17.8 minutes. The simulation average for assists is 0.35, which is higher than his season average."
+    },
+    "8484806": {
+      "prop": null,
+      "synopsis": "Sam Dickinson is set to play away tonight, with a rate of 1.1 shots on goal per game. His closest simulation rate for shots is 1.2, and his most recent game saw him take 0 shots on goal in 22.9 minutes against VGK. The opponent's average allowed line for shots is 19.27, which is slightly higher than his recent performance."
+    },
+    "8476885": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jacob Trouba tonight, but his closest rate is 1+ point with a 35.1% season rate. His most recent game saw him score 1 point in 24.9 minutes against VGK at home. The simulation average for points is 0.56, slightly higher than his season average of 0.46."
+    },
+    "8475200": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Dmitry Orlov tonight, with his closest rates being 0.268 for 2+ shots and 0.317 for 1+ assist. His most recent game saw him play 15.3 minutes away from home, recording 0 assists and 1 shot on goal against Winnipeg (WPG). The simulation average for shots is 1.0, slightly below his away average of 1.18 shots per game. Given his opponent's average allowed line of 19.27 shots per game, Orlov's shot rate is in line with historical performance."
+    },
+    "8484152": {
+      "prop": null,
+      "synopsis": "Luca Cagnoni is set to play away tonight, with a closest simulation rate of 0.137 for 1+ goals. His most recent game saw him record 1 assist in 22 minutes. The simulation suggests a slightly lower rate compared to his season average of 0.09 goals per game, but his recent performance indicates a 47.8% chance of hitting 2+ shots. Given the opponent's average allowed per game of 3.08 goals, Cagnoni's chances of scoring are within the expected range."
+    },
+    "8477968": {
+      "prop": "20+ saves",
+      "synopsis": "Alex Nedeljkovic is expected to have a strong away performance, with a 90.9% chance of recording 20+ saves based on tonight's split. His simulation average of 25 saves aligns closely with his away rate of 25.27 saves per game. Nedeljkovic's most recent away game against WPG saw him save 25 shots, maintaining a solid performance."
+    },
+    "8486025": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Viggo Bj\u00f6rck tonight, with his closest simulation rate for points being 0.49 per game, slightly above his season average of 0.3 points per game. His most recent game against MIN on 2026-12-26 resulted in 0 points, aligning with his season-long performance where he averages 0.3 points per game."
+    },
+    "8476460": {
+      "prop": "2+ shots",
+      "synopsis": "Mark Scheifele has a 73.7% chance of recording 2+ shots at home tonight, based on his simulation average of 2.4 shots per game. His most recent game saw him record only 1 shot in 21.9 minutes against the Minnesota Wild. Given the simulation rate and his recent performance, Scheifele is a solid pick for this prop."
+    },
+    "8478398": {
+      "prop": "2+ shots",
+      "synopsis": "Kyle Connor is set to play at home against the San Jose Sharks, with a prop bet of 2+ shots. His home rate for shots is 100.0%, and the simulation average is 92.5%. He also has a strong recent game performance with 4.2 shots on goal in his last five games, including 4 shots in his most recent game against Minnesota on 2026-12-26. The Sharks allow 18.68 shots on goal per game, slightly higher than Connor's average."
+    },
+    "8482110": {
+      "prop": null,
+      "synopsis": "Dawson Mercer is set to play at home tonight, and while no specific prop is clear, his closest simulation rate for points is 0.47 per game. His most recent game saw him score 1 goal in 15.2 minutes against MIN, outscoring the opponent's average of 1.12 goals per shot. With a home game tonight, his closest simulation rate of 0.47 points per game aligns with his season average of 0.47 points per game."
+    },
+    "8482149": {
+      "prop": "2+ shots",
+      "synopsis": "Cole Perfetti has a home rate of 63.2% for 2+ shots, slightly above his season average of 70.0%. His most recent game against MIN saw him take 5 shots, hitting the prop. Given his strong recent performance and favorable home split, he is a solid pick for 2+ shots."
+    },
+    "8480289": {
+      "prop": null,
+      "synopsis": "Morgan Barron is set to play at home against the San Jose Sharks. While no specific prop is clear, his closest prop rate is 1+ point, with a rate of 0.45. His most recent game saw him score 1 goal and 1 point in 16.5 minutes against Minnesota. The Sharks allow an average of 3.63 goals per game, which could be favorable for Barron's performance."
+    },
+    "8476392": {
+      "prop": null,
+      "synopsis": "Adam Lowry's closest prop rate is his season average of 0.325 for 1+ points. His most recent game against MIN on 2026-12-26 resulted in 0 points. The simulation average for 1+ points is 0.181, which is lower than his season rate. Given tonight's home split, his rate of 0.53 points per game is the closest to his season average."
+    },
+    "8482765": {
+      "prop": null,
+      "synopsis": "Isak Rosen's closest prop rate is 1+ point, with a season rate of 11.1% and a simulation rate of 17.7%. His most recent game against MIN on 2026-12-26 resulted in 0 points. The simulation suggests a higher rate of 17.7% for points tonight, but no specific prop is clear."
+    },
+    "8480113": {
+      "prop": null,
+      "synopsis": "No prop is clear for Alex Iafallo tonight, but his closest rate is for 1+ points (27%). His most recent game against Minnesota on 2026-12-26 resulted in 0 points, which is below his season average of 0.35 points per game. The simulation average for 1+ points is 0.36, slightly higher than his season rate. Iafallo is set to play at home against San Jose, where he averages 0.35 points per game, the same as his overall season average."
+    },
+    "8476480": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Vladislav Namestnikov tonight, with his closest rates being 0.143 for 1+ assist and 0.241 for 1+ point. His most recent game against MIN on 2026-12-26 saw him record 0 points. The simulation average suggests a 0.282 rate for 2+ shots, which is the closest relevant rate. Considering his home game tonight, his rate of 0.1 for points aligns closely with his season average of 0.143 points per game. Despite the Day-To-Day injury status due to illness, his opponent's average allowed per game for shots is 18.68, which is slightly higher than his recent rate of 1.0 shots per game."
+    },
+    "8479393": {
+      "prop": null,
+      "synopsis": "Noah Gregor is set to play at home tonight, but no specific prop is clear. The closest prop rate is for 1+ points, with a rate of 1.0. His most recent game, played away against MIN on 2026-12-26, saw him score 1 point. The simulation average for 1+ points is 0.167, which is significantly lower than his recent performance."
+    },
+    "8483510": {
+      "prop": null,
+      "synopsis": "Elias Salomonsson is expected to play at home tonight, with a home rate of 0.33 points per game. His closest simulation rate for points is 0.41, and his most recent game saw him record 0 points against MIN. The opponent's average allowed per game is 9.83 points, and they allowed 3.66 points per shot to this player in their last game."
+    },
+    "8477504": {
+      "prop": "2+ shots",
+      "synopsis": "Josh Morrissey has a 50.0% chance of recording 2+ shots at home tonight, based on his home game simulation average of 64.2% and the most recent game where he had 2 shots. His season rate for shots is 52.0%, and the last five games have seen him hit this prop 80.0% of the time. The opponent's average allowed for shots is 18.68, which is slightly lower than Morrissey's recent performance."
+    },
+    "8480049": {
+      "prop": null,
+      "synopsis": "Dylan Samberg's closest prop rate is 1+ points at 35%, with a simulation average of 0.5 points per game. His most recent game saw him record 1 point in 21.4 minutes against MIN. Given his home rate of 0.42 points per game, there is no clear prop, but his recent performance suggests a slightly higher than average chance of hitting the 1+ point mark."
+    },
+    "8480145": {
+      "prop": null,
+      "synopsis": "Neal Pionk's closest prop rate is 1+ points, with a rate of 0.375. His most recent game against MIN on 2026-12-26 saw him record 1 assist, contributing to 0.3 points. Given his home split, which shows a rate of 0.42 points per game, and the simulation average of 0.48 points, Pionk is a solid bet to hit the 1+ point prop."
+    },
+    "8479983": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Mario Ferraro, but his closest rate is 1+ shots (35.0%), which aligns with the simulation average of 25.6%. His most recent game saw him record 0 shots, playing 18.2 minutes against MIN. The simulation suggests he has a higher chance of achieving 2+ shots, given his recent performance and the opponent's average allowed line of 18.68 shots per game."
+    },
+    "8481567": {
+      "prop": null,
+      "synopsis": "Henry Thrun is set to play at home tonight, but no specific prop is clear. The closest prop rate is for 2+ shots, with a rate of 5.9%. Thrun's most recent game against MIN on 2026-12-26 saw him record 0 shots. The simulation average for 2+ shots is 11.2%, while his season average is 5.9%. Given the opponent's average allowed line of 18.68 shots per game, Thrun's shot rate is slightly below the simulation average."
+    },
+    "8479973": {
+      "prop": "20+ saves",
+      "synopsis": "Stuart Skinner is expected to record 20+ saves at a 58.3% rate tonight, playing at home. His recent performance in the most recent game against MIN saw him save 30 shots, which aligns with his home simulation average of 25.5 saves per game. Skinner's home simulation rate for saves is 87.5%, making him a strong candidate to hit the prop."
+    },
+    "8482155": {
+      "prop": "2+ shots",
+      "synopsis": "Alex Laferriere is expected to have 2+ shots tonight as the away player, with an 89.5% rate based on the simulation. His recent game against UTA showed a 100.0% rate for this prop, and his season average is 91.7%. The opponent allows 11.43 shots per game, which is slightly higher than his recent rate."
+    },
+    "8477960": {
+      "prop": "2+ shots",
+      "synopsis": "Adrian Kempe has a 78.9% chance of hitting 2+ shots according to tonight's away split, with a strong recent game where he took 5 shots in his last match against UTA. His season rate is 80.0%, and the simulation average suggests a similar 76.7% chance."
+    },
+    "8478550": {
+      "prop": "1+ assist",
+      "synopsis": "Artemi Panarin is expected to record 1+ assist in tonight's away game against Vancouver, with a rate of 56.2%. His recent performance shows an 80.0% success rate in his last five games, and his season average of 0.94 assists per game aligns closely with the simulation average of 0.95 assists. Panarin added 2 assists in his most recent home game against Utah on 2026-12-26. } Note: The synopsis is crafted based on the provided data, focusing on the assist prop and relevant recent performance metrics. The closest season rates and simulation rates are not provided as they are null. The assist rate of 56.2% is derived from the"
+    },
+    "8482124": {
+      "prop": "2+ shots",
+      "synopsis": "Quinton Byfield is projected to have 2+ shots in tonight's away game against VAN, with a rate of 75.0%. His recent performance shows an 80.0% success rate in his last five games. The simulation average suggests a 67.0% chance of hitting the prop, slightly lower than his season rate of 68.8%. Opponents typically allow 2.77 shots per game to Byfield, which is slightly higher than his away average of 2.56 shots."
+    },
+    "8475692": {
+      "prop": null,
+      "synopsis": "Mats Zuccarello's closest prop rate is his 1+ point rate of 33.3% from the season. Tonight, playing away, his rate of 0.5 points per game is slightly higher than his season average of 0.41 points per game. His most recent game against UTA on 2026-12-26 resulted in 0 points, which is consistent with his season performance."
+    },
+    "8477942": {
+      "prop": "2+ shots",
+      "synopsis": "Kevin Fiala is projected to have 2+ shots tonight, with an away rate of 50.0%. His most recent game saw him record 5 shots, and he has hit this prop in 80.0% of his last five games. The simulation average suggests a 68.1% chance, slightly higher than his season rate of 63.2%. Opponents allow an average of 18.15 shots per game to players like Fiala."
+    },
+    "8479675": {
+      "prop": null,
+      "synopsis": "Trevor Moore's closest prop rate is his season average of 0.324 points per game, with a recent game showing 0 points. Opponent Vancouver allows 11.28 points per game against forwards, and Moore's shot rate of 2.12 shots per game is slightly higher than his simulation average of 1.9 shots. Given his away game rate of 0.24 points per game, no clear prop is evident, but his recent game did not meet any prop expectations."
+    },
+    "8476469": {
+      "prop": null,
+      "synopsis": "Joel Armia is set to play away tonight, with a closest simulation rate of 0.135 for 1+ goals. His most recent game on 2026-12-26 against UTA resulted in 0 goals, 0 assists, and 0 points. The opponent's average allowed per game for goals is 4.17, and for shots is 29.57."
+    },
+    "8475287": {
+      "prop": null,
+      "synopsis": "Erik Haula is set to play away tonight, and his closest prop rate is his season average of 0.44 points per game. His most recent game on 2026-12-26 saw him record 0 points in 16.9 minutes. The simulation average for points is 0.46, which is very close to his season rate. Given his away game rate of 0.53 points per game, Haula is slightly overperforming his season average, but no specific prop is clear for tonight."
+    },
+    "8481532": {
+      "prop": null,
+      "synopsis": "Alex Turcotte is set to play away tonight, with an away average of 0.33 points per game. His closest simulation rate for points is 0.2, and his most recent game saw him record 0 points. The opponent's average allowed per game for points is 11.28, which is slightly higher than Turcotte's away average. Given the simulation rate, no clear prop is evident, but his recent performance and the opponent's defensive metrics suggest a moderate chance of reaching his average."
+    },
+    "8476872": {
+      "prop": null,
+      "synopsis": "Scott Laughton, playing away, has an away average of 0.12 goals per game, which is the closest rate to his season average of 0.09 goals. His most recent game against UTA saw him record 2 shots, slightly above his 1.29 shots per game average. Given the simulation average of 0.1 goals, the closest season rate of 0.09 goals, and his recent performance, no prop is clear, but his recent shot rate suggests he might be slightly overvalued in this game."
+    },
+    "8481732": {
+      "prop": null,
+      "synopsis": "Andre Lee is set to play away tonight, with an away average of 0.17 goals per game. His closest simulation rate for goals is 0.114, and his most recent game saw him record 0 goals in 7.8 minutes. The simulation suggests a lower goal-scoring probability, but his opponent's average allowed per game is 4.17 goals, which could provide some offensive support."
+    },
+    "8476979": {
+      "prop": null,
+      "synopsis": "Erik Gustafsson is set to play away tonight, and while no specific prop is clear, his closest simulation rate for points is 0.65. His most recent game saw him record 1 point in 20 minutes against UTA. Gustafsson's season average points rate is 0.61, and his closest season rate for points is 0.65."
+    },
+    "8482730": {
+      "prop": null,
+      "synopsis": "Brandt Clarke, playing away, has an away rate of 0.53 points per game, which is close to his simulation average of 0.71 points. His most recent game saw him record 0 points in 19.5 minutes. Given the opponent's average allowed of 11.28 points per game, no prop is clear, but his closest simulation rate for points is 0.503."
+    },
+    "8474563": {
+      "prop": null,
+      "synopsis": "Drew Doughty is set to play away tonight, with an away average of 0.44 points per game. His closest simulation rate for points is 0.299, and his most recent game saw him record 0 points. Opponents allow an average of 4.5 points per game against Doughty, which is slightly higher than his simulation rate."
+    },
+    "8476441": {
+      "prop": null,
+      "synopsis": "Joel Edmundson, playing away tonight, has a closest simulation rate of 2+ shots (34.1%) and a season average of 0.81 shots per game. His most recent game saw him record 2 shots against UTA on 12/26. Given his away game rate of 0.58 shots, no clear prop is evident, but his recent performance suggests a higher likelihood of contributing shots."
+    },
+    "8475208": {
+      "prop": null,
+      "synopsis": "Brian Dumoulin is set to play away tonight, with his closest rate being 0.222 for 2+ shots based on his away averages. His most recent game saw him record 1 assist in 17 minutes against UTA. The simulation average for 2+ shots is 0.2, slightly higher than his closest rate."
+    },
+    "8479998": {
+      "prop": null,
+      "synopsis": "Mikey Anderson, playing away tonight, has a season rate of 0.22 points per game, with his closest simulation rate at 0.276 for 1+ points. His most recent game on 2026-12-26 against UTA resulted in 0 points. Despite his injury status (Lower Body, IR), his opponent's average allowed per game for points is 11.28, which is higher than his season rate."
+    },
+    "8476341": {
+      "prop": "20+ saves",
+      "synopsis": "Anton Forsberg is expected to have a strong performance away from home, with an 85.7% chance of recording 20+ saves based on tonight's split. His recent game against UTA saw him save 31 shots, and his season average of 87.5% for this prop further supports this outlook. However, the simulation average of 70.6% suggests a slightly lower probability."
+    },
+    "8483499": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Liam Ohgren tonight, with his closest simulation rate for points being 0.71 per game. His most recent game on 2026-12-26 against CGY resulted in 0 points. Given his home game tonight, his closest simulation rate of 0.71 points per game aligns with his home averages of 0.59 points per game."
+    },
+    "8482079": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Marco Rossi, but his closest simulation rate for 2+ shots is 0.575. Rossi played 22.2 minutes in his most recent game against CGY, recording 1 assist. His home simulation average for shots is 1.9, slightly higher than his season average of 1.68 shots per game. Given the strong opponent allowed rate of 16.53 shots against per game, Rossi has a good chance of hitting the 2+ shots prop."
+    },
+    "8478444": {
+      "prop": null,
+      "synopsis": "Brock Boeser is set to play at home against the LA Kings. His closest simulation rate for points is 0.57, slightly above his season average of 0.82. His most recent game saw him score a goal, but the simulation suggests a lower likelihood of multiple points tonight."
+    },
+    "8484406": {
+      "prop": null,
+      "synopsis": "Ty Mueller is set to play at home against the LA Kings. His closest rate is 0.26 for 1+ assists, based on his simulation averages. In his most recent game, Mueller played 15.5 minutes and recorded 2 hits. The Kings allow an average of 3.19 goals per game, which is slightly higher than Mueller's closest simulation rate."
+    },
+    "8482055": {
+      "prop": null,
+      "synopsis": "Drew O'Connor is set to play at home against the LA Kings. His closest simulation rate for points is 0.303, which is higher than his season average of 0.25. In his most recent game, O'Connor played 19.1 minutes and had 3 shots on goal, which aligns with his 60.9% simulation rate for 2+ shots. Given the opponent's average allowed line of 2.08 goals per game, no prop is clear, but his recent performance and simulation rates suggest he could be a solid play for 2+ shots."
+    },
+    "8481024": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Linus Karlsson, but his closest simulation rate for shots is 2+ shots at 57.4%. He played his most recent game on 2026-12-26 against CGY, recording 2 shots. The opponent's average allowed per game for shots is 11.64, which is slightly higher than Karlsson's recent performance."
+    },
+    "8483476": {
+      "prop": null,
+      "synopsis": "Jonathan Lekkerim\u00e4ki's closest prop rate is 1+ point at 45%, with a simulation average of 0.28 points per game. His most recent game against CGY saw him record 0 points. Opponents allow an average of 3.31 points per game, and Lekkerim\u00e4ki's shot rate of 3+ shots (24.1%) is close to his season average."
+    },
+    "8484901": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Jacob Quillan tonight, with his closest simulation rate being 1+ points at 24.1%. His most recent game on 2026-12-26 against CGY resulted in 0 points, aligning with his season average of 0.26 points per game. Opponents allow an average of 5.31 assists per game, which is slightly higher than Quillan's assist rate."
+    },
+    "8475848": {
+      "prop": null,
+      "synopsis": "Brendan Gallagher's closest prop rate is 1+ point, with a season rate of 19.2%. His most recent game against Calgary on 2026-12-26 resulted in 0 points. The simulation average for 1+ points is 19.3%, and his tonight's home rate for points is 0.17."
+    },
+    "8481163": {
+      "prop": null,
+      "synopsis": "Chase Wouters has a closest simulation rate of 7.5% for 1+ goals and 30.3% for 2+ shots. His most recent game on 2026-12-26 saw him record 1 shot in 10.6 minutes against the Oilers, who allow 1.11 goals per shot on average. With a home game tonight, his closest simulation rate of 33.3% for 2+ shots is the closest prop rate available."
+    },
+    "8481032": {
+      "prop": null,
+      "synopsis": "Paul Cotter's closest prop rate is 1+ point, with a season rate of 20.5%. His most recent game against Calgary on 2026-12-26 resulted in 0 points. The simulation average for 1+ points is 12.4%, and his tonight's home rate for points is 0.35."
+    },
+    "8483678": {
+      "prop": null,
+      "synopsis": "Elias Pettersson is set to play at home against the LA Kings. While no specific prop is clear, his closest prop rate is for 2+ shots, with a rate of 0.282. His most recent game against Calgary saw him record 1 shot, falling short of this prop. Opponents typically allow 16.53 shots per game to defenseman shots, which is slightly higher than Pettersson's recent performance."
+    },
+    "8479425": {
+      "prop": null,
+      "synopsis": "Filip Hronek is set to play at home against the LA Kings. His closest rate for the selected prop is his season average of 0.6 points per game. His most recent game against Calgary saw him record 0 points in 27.7 minutes. The simulation average for points is 0.59, slightly above his season average."
+    },
+    "8484240": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Tom Willander, but his closest simulation rate for points is 0.3, slightly above his season average of 0.14. His most recent game against CGY saw him record 0 points. Given his home rate of 0.25 points per game, which is higher than his overall season average, and considering the simulation average, Willander could be a marginal play for points tonight."
+    },
+    "8476467": {
+      "prop": null,
+      "synopsis": "Jamie Oleksiak is set to play at home tonight, with a simulation rate of 0.29 points per game, slightly higher than his season average of 0.26 points. His most recent game against Calgary on 2026-12-26 saw him record no points. Given the opponent's average allowed of 8.61 points per game, there is a moderate chance he could hit the prop, though his recent performance suggests caution."
+    },
+    "8474568": {
+      "prop": null,
+      "synopsis": "No clear prop is evident for Luke Schenn, but his closest rate is for 1+ points (21.4%) based on his season averages. His most recent game against CGY saw him record 3.25 minutes, 6 hits, and 1 block. Opponents allow an average of 3.31 points per game against Schenn, which is slightly higher than his season average of 0.21 points per game."
+    },
+    "8483467": {
+      "prop": null,
+      "synopsis": "Kirill Kudryavtsev's closest prop rate is 1+ assist at 9.1%, with a simulation average of 0.22 assists per game. His most recent game against Calgary on 2026-12-26 saw him record 0 assists. Given his home split, his rate for tonight is 0.2 assists, which is slightly above his closest simulation average."
+    },
+    "8482447": {
+      "prop": "20+ saves",
+      "synopsis": "Leevi Meril\u00e4inen is the clearest prop at 20+ saves. The simulations average 25.7 saves. The season rate for that prop is 0.714, and the last-five rate is 0.6."
+    }
+  }
+}
