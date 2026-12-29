@@ -11,7 +11,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-PREFERRED_MODELS = ("qwen2.5:7b", "llama3.1:8b", "llama3.2:latest", "llama3.2")
+PREFERRED_MODELS = ("llama3.2:latest", "llama3.2", "qwen2.5:7b", "llama3.1:8b", "llama3.2:1b")
 OLLAMA = "http://127.0.0.1:11434"
 SEASON = "20262027"
 PROPS = (
@@ -76,7 +76,7 @@ def write_synopses(out_dir: Path, day: str, raw: Path) -> None:
         written = _ask_game(model, dossier)
         print(f"  {len(written)} of {len(dossier['players'])} players", flush=True)
         payload["players"].update(written)
-    (out_dir / "synopses.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
+        (out_dir / "synopses.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
     print(f"Wrote {len(payload['players'])} player synopses.", flush=True)
 
 
