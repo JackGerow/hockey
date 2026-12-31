@@ -1,0 +1,1215 @@
+{
+  "date": "2026-12-31",
+  "model": "qwen2.5:7b",
+  "facts_version": 2,
+  "players": {
+    "8471675": {
+      "prop": "2+ shots",
+      "synopsis": "Sidney Crosby has a simulation hit rate of 69.1% for 2+ shots on goal, which is higher than his season hit rate of 61.5%. The hit rate is slightly lower tonight compared to his season average, but still supports the line. Given the strong simulation performance, this line is chosen."
+    },
+    "8475810": {
+      "prop": "2+ shots",
+      "synopsis": "Bryan Rust is expected to have 2+ shots on goal tonight, with a simulation hit rate of 67.9%, which is higher than his season hit rate of 55.0%. His last five games show an 80.0% hit rate, and the away hit rate is 50.0%, still supporting the line."
+    },
+    "8481582": {
+      "prop": null,
+      "synopsis": "No prop is clear for Nick Robertson. The simulations average 0.48 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8485414": {
+      "prop": null,
+      "synopsis": "No prop is clear for Ben Kindel. The simulations average 0.45 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8471215": {
+      "prop": "2+ shots",
+      "synopsis": "Evgeni Malkin is expected to have 2+ shots on goal with a simulation hit rate of 63.0%, which is higher than his season hit rate of 59.4%. The simulation also shows a higher hit rate compared to his last five games and the venue hit rate, making this a strong choice for tonight's game."
+    },
+    "8478438": {
+      "prop": "2+ shots",
+      "synopsis": "Tommy Novak has a simulation hit rate of 60.2% for 2+ shots on goal, which is higher than his season hit rate of 56.4%. However, his tonight away hit rate of 44.4% is lower than his season hit rate of 56.4%. Despite this, the simulation supports the line, making 2+ shots a viable prop choice for Tommy Novak tonight."
+    },
+    "8482758": {
+      "prop": null,
+      "synopsis": "No prop is clear for Ville Koivunen. The simulations average 0.42 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8485351": {
+      "prop": null,
+      "synopsis": "No prop is clear for Bill Zonnon. The simulations average 0.38 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8483487": {
+      "prop": null,
+      "synopsis": "No prop is clear for Rutger McGroarty. The simulations average 0.4 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8483833": {
+      "prop": null,
+      "synopsis": "No prop is clear for Atley Calvert. The simulations average 0.24 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480980": {
+      "prop": null,
+      "synopsis": "No prop is clear for Connor Dewar. The simulations average 0.33 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481725": {
+      "prop": null,
+      "synopsis": "No prop is clear for Elmer Soderblom. The simulations average 0.29 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8474578": {
+      "prop": "2+ shots",
+      "synopsis": "Erik Karlsson is expected to have 2+ shots on goal tonight, with a simulation hit rate of 65.6%, which is higher than his season hit rate of 59.0% and his away game hit rate of 61.1%. This line is supported by the simulations and venue hit rates."
+    },
+    "8481056": {
+      "prop": null,
+      "synopsis": "No prop is clear for Spencer Stastney. The simulations average 0.19 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481527": {
+      "prop": null,
+      "synopsis": "No prop is clear for Kaedan Korczak. The simulations average 0.14 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8483398": {
+      "prop": null,
+      "synopsis": "No prop is clear for Declan Carlile. The simulations average 0.29 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8477845": {
+      "prop": null,
+      "synopsis": "No prop is clear for Trevor van Riemsdyk. The simulations average 0.18 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8471724": {
+      "prop": null,
+      "synopsis": "No prop is clear for Kris Letang. The simulations average 0.4 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481668": {
+      "prop": "20+ saves",
+      "synopsis": "Arturs Silovs has a simulation hit rate of 86.3% for 20+ saves, which is higher than his season hit rate of 86.4%. Additionally, his tonight away hit rate of 88.9% is also higher than his season hit rate, making 20+ saves a strong choice for this game."
+    },
+    "8480188": {
+      "prop": null,
+      "synopsis": "No prop is clear for Fabian Zetterlund. The simulations average 0.6 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482116": {
+      "prop": "2+ shots",
+      "synopsis": "Tim St\u00fctzle is expected to have 2+ shots on goal with a simulation hit rate of 72.5%, which is higher than his season hit rate of 67.5% and his last five games hit rate of 100%. The simulation and venue hit rates support this line, making it a strong choice for tonight\u2019s game."
+    },
+    "8481528": {
+      "prop": "2+ shots",
+      "synopsis": "Dylan Cozens has a simulation hit rate of 62.8% for 2+ shots on goal, which is higher than his season hit rate of 62.5% and his last five games hit rate of 40.0%. Tonight, as a home player, his hit rate is 66.7%, which is higher than his season hit rate. Against this particular opponent, his hit rate is 100.0%, making a 2+ shots prop a strong choice."
+    },
+    "8480208": {
+      "prop": "1+ point",
+      "synopsis": "Drake Batherson has a simulation hit rate of 60.2% for 1+ point, which is higher than his season hit rate of 50.0%. Although the last five games show a lower hit rate of 40.0%, the simulation supports this line, making it a strong choice for tonight's game."
+    },
+    "8481596": {
+      "prop": "1+ point",
+      "synopsis": "Shane Pinto is expected to have a 55.3% chance of scoring 1+ point based on the simulation, which is higher than his season hit rate of 52.5%. His home game hit rate of 52.4% is slightly lower than his season average, but still supports the line. Given the strong simulation hit rate and the recent performance, Pinto is a solid choice for 1+ point."
+    },
+    "8477444": {
+      "prop": null,
+      "synopsis": "No prop is clear for Andre Burakovsky. The simulations average 0.38 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482092": {
+      "prop": "1+ point",
+      "synopsis": "Ridly Greig has a 35.0% hit rate at home, which is higher than his season hit rate of 33.3%, and the simulation supports this line with a 57.5% hit rate. This line is chosen based on the strong simulation and venue hit rates."
+    },
+    "8478020": {
+      "prop": null,
+      "synopsis": "No prop is clear for Michael Amadio. The simulations average 0.5 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8473512": {
+      "prop": null,
+      "synopsis": "No prop is clear for Claude Giroux. The simulations average 0.65 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8483676": {
+      "prop": null,
+      "synopsis": "No prop is clear for Stephen Halliday. The simulations average 0.48 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476393": {
+      "prop": null,
+      "synopsis": "No prop is clear for Nick Cousins. The simulations average 0.19 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478173": {
+      "prop": null,
+      "synopsis": "No prop is clear for Hayden Hodgson. The simulations average 0.17 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482105": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jake Sanderson. The simulations average 0.66 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482245": {
+      "prop": null,
+      "synopsis": "No prop is clear for Artem Zub. The simulations average 0.38 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481606": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jordan Spence. The simulations average 0.22 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478469": {
+      "prop": "1+ point",
+      "synopsis": "Thomas Chabot has a 38.9% hit rate at home, which is lower than his season average of 44.4%, but his simulation hit rate of 57.2% is significantly higher. His performance against the Pittsburgh Penguins is particularly strong, with a 100% hit rate, supporting the higher line."
+    },
+    "8484321": {
+      "prop": null,
+      "synopsis": "No prop is clear for Nikolas Matinpalo. The simulations average 0.41 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482095": {
+      "prop": null,
+      "synopsis": "No prop is clear for Tyler Kleven. The simulations average 0.53 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476999": {
+      "prop": "20+ saves",
+      "synopsis": "Linus Ullmark has a simulation hit rate of 83.5% for 20+ saves, which is higher than his season hit rate of 68.0%. Tonight, as a home player, his hit rate is 64.3%, which is lower than his season hit rate but still supports the higher line."
+    },
+    "8480830": {
+      "prop": "2+ shots",
+      "synopsis": "Andrei Svechnikov has a 78.3% simulation hit rate for 2+ shots on goal, which is higher than his season hit rate of 73.0%. Although the simulation hit rate is slightly lower when compared to the venue hit rate of 60.0%, the higher simulation rate supports choosing this line."
+    },
+    "8478427": {
+      "prop": "2+ shots",
+      "synopsis": "Sebastian Aho is expected to have 2+ shots on goal, with a simulation hit rate of 74.9%, which is higher than his season hit rate of 71.8% and his tonight home/away hit rate of 75.0%. This line is supported by both the simulation and venue hit rates."
+    },
+    "8477478": {
+      "prop": null,
+      "synopsis": "No prop is clear for William Carrier. The simulations average 0.13 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8475791": {
+      "prop": null,
+      "synopsis": "No prop is clear for Taylor Hall. The simulations average 0.48 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482702": {
+      "prop": "2+ shots",
+      "synopsis": "Logan Stankoven has a simulation hit rate of 62.0% for 2+ shots on goal, which is higher than his season hit rate of 65.8% and his last five games hit rate of 40.0%. Tonight, as an away player, his hit rate is 73.7%, significantly higher than his season average. This line is supported by the simulation and venue hit rates."
+    },
+    "8482809": {
+      "prop": "2+ shots",
+      "synopsis": "Jackson Blake has a simulation hit rate of 70.3% for 2+ shots on goal, which is higher than his season hit rate of 69.2% and his away game hit rate of 70.0%. This line is supported by the simulations and the venue hit rate."
+    },
+    "8482093": {
+      "prop": "2+ shots",
+      "synopsis": "Seth Jarvis is expected to have 2+ shots on goal tonight, with a simulation hit rate of 75.4%, which is higher than his season hit rate of 75.0%. Although the simulation hit rate is slightly lower when compared to the season hit rate, the venue hit rate of 61.5% is still supportive, making this a strong choice."
+    },
+    "8473533": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jordan Staal. The simulations average 0.4 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8477940": {
+      "prop": "2+ shots",
+      "synopsis": "Nikolaj Ehlers is expected to have 2+ shots on goal, with a simulation hit rate of 65.7%, which is higher than his season hit rate of 58.1% and his last five games hit rate of 40.0%. Tonight, as an away player, his hit rate is 58.8%, which is also higher than his season average."
+    },
+    "8476921": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jordan Martinook. The simulations average 0.4 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480762": {
+      "prop": null,
+      "synopsis": "No prop is clear for Eric Robinson. The simulations average 0.26 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476873": {
+      "prop": null,
+      "synopsis": "No prop is clear for Mark Jankowski. The simulations average 0.28 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478970": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jalen Chatfield. The simulations average 0.42 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476958": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jaccob Slavin. The simulations average 0.3 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480817": {
+      "prop": null,
+      "synopsis": "No prop is clear for K'Andre Miller. The simulations average 0.5 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480336": {
+      "prop": "2+ shots",
+      "synopsis": "Sean Walker has a simulation hit rate of 63.4% for 2+ shots on goal, which is higher than his season hit rate of 61.5% and his last five games hit rate of 60.0%. Additionally, the hit rate for tonight's away game is 65.0%, which is higher than his season hit rate. Given these strong simulation and venue hit rates, the line is supported."
+    },
+    "8476906": {
+      "prop": "2+ shots",
+      "synopsis": "Shayne Gostisbehere is expected to have 2+ shots on goal, with a simulation hit rate of 55.4%, which is higher than his season hit rate of 59.0% and his last five games hit rate of 80.0%, especially given that his away game hit rate is 65.0%, significantly higher than his season average."
+    },
+    "8482100": {
+      "prop": null,
+      "synopsis": "No prop is clear for Alexander Nikishin. The simulations average 0.19 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481611": {
+      "prop": "20+ saves",
+      "synopsis": "Pyotr Kochetkov has a simulation hit rate of 75.5% for 20+ saves, which is higher than his season hit rate of 39.1%. Although the simulation hit rate is strong, the venue hit rate is lower than the season hit rate, but the simulation still supports a higher line. Given the simulation hit rate and the season hit rate, 20+ saves is a reasonable choice for Pyotr Kochetkov tonight."
+    },
+    "8479337": {
+      "prop": "2+ shots",
+      "synopsis": "Alex DeBrincat is the clearest prop at 2+ shots. The simulations average 3.3 shots on goal. The season hit rate for that prop is 0.9, and the last-five hit rate is 1.0."
+    },
+    "8484471": {
+      "prop": "2+ shots",
+      "synopsis": "Emmitt Finnie has a 76.2% hit rate at home, which is higher than his season average of 60.0%, and the simulation supports this with a 59.6% hit rate. Given the strong home performance and the simulation's favorable outcome, betting on 2+ shots on goal is a reasonable choice."
+    },
+    "8484794": {
+      "prop": null,
+      "synopsis": "No prop is clear for Michael Brandsegg-Nyg\u00e5rd. The simulations average 0.49 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8477429": {
+      "prop": "2+ shots",
+      "synopsis": "Andrew Copp has a 50.0% simulation hit rate for 2+ shots on goal, which is higher than his season hit rate of 37.5% and his last five games hit rate of 40.0%. Additionally, the simulation hit rate is higher when he plays at home, supporting the chosen line."
+    },
+    "8482078": {
+      "prop": "1+ point",
+      "synopsis": "Lucas Raymond has a 52.4% hit rate for 1+ point at home, which is lower than his season hit rate of 60.0%, but still supports a line. His simulation hit rate of 64.5% is higher than his season rate, and the venue hit rate is lower, but the last five games show a higher hit rate of 80.0%, suggesting a strong performance."
+    },
+    "8483464": {
+      "prop": "2+ shots",
+      "synopsis": "Marco Kasper is expected to have 2+ shots on goal, with a simulation hit rate of 56.3%, which is higher than his season hit rate of 52.2% and his last five games hit rate of 40.0%. Tonight, as a home player, his hit rate is 50.0%, which is lower than his season hit rate but still supports the chosen line."
+    },
+    "8478434": {
+      "prop": null,
+      "synopsis": "No prop is clear for Keegan Kolesar. The simulations average 0.29 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481523": {
+      "prop": null,
+      "synopsis": "No prop is clear for Kirby Dach. The simulations average 0.48 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8477456": {
+      "prop": null,
+      "synopsis": "No prop is clear for J.T. Compher. The simulations average 0.38 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8484160": {
+      "prop": null,
+      "synopsis": "No prop is clear for Nate Danielson. The simulations average 0.14 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482802": {
+      "prop": null,
+      "synopsis": "No prop is clear for Carter Mazur. The simulations average 0.25 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8483459": {
+      "prop": null,
+      "synopsis": "No prop is clear for Dylan James. The simulations average 0.02 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481542": {
+      "prop": "1+ point",
+      "synopsis": "Moritz Seider has a simulation hit rate of 55.0% for 1+ point, which is higher than both his season hit rate of 47.5% and his last five games hit rate of 80.0%. Additionally, his home/away hit rate of 52.4% is also higher than his season hit rate, making this a strong choice for tonight's game."
+    },
+    "8481607": {
+      "prop": null,
+      "synopsis": "No prop is clear for Albert Johansson. The simulations average 0.27 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482762": {
+      "prop": null,
+      "synopsis": "No prop is clear for Simon Edvinsson. The simulations average 0.62 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8475753": {
+      "prop": "2+ shots",
+      "synopsis": "Justin Faulk has a simulation hit rate of 52.2% for 2+ shots on goal, which is higher than his season hit rate of 47.5% and his last-five hit rate of 60.0%. Additionally, his home/away hit rate of 57.1% is also higher, making the 2+ shots line a strong choice for tonight's game."
+    },
+    "8483679": {
+      "prop": null,
+      "synopsis": "No prop is clear for Anton Johansson. The simulations average 0.11 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8475279": {
+      "prop": null,
+      "synopsis": "No prop is clear for Ben Chiarot. The simulations average 0.3 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8485545": {
+      "prop": "20+ saves",
+      "synopsis": "Michal Postava has a simulation hit rate of 96.9% for 20+ saves, which is significantly higher than his season hit rate of 77.8%. Additionally, his home game hit rate of 75.0% is lower than his season hit rate, but the simulation strongly supports this line."
+    },
+    "8482737": {
+      "prop": "1+ point",
+      "synopsis": "Zachary Bolduc is projected to have a 1+ point game with a 50.1% simulation hit rate, which is higher than his season hit rate of 41.2%. His last five games show a 80.0% hit rate, and the simulation supports this trend, making the 1+ point line a strong choice."
+    },
+    "8480018": {
+      "prop": "1+ point",
+      "synopsis": "Nick Suzuki is the clearest prop at 1+ point. The simulations average 1.22 points. The season hit rate for that prop is 0.657, and the last-five hit rate is 0.6."
+    },
+    "8481540": {
+      "prop": "2+ shots",
+      "synopsis": "Cole Caufield is expected to have at least 2 shots on goal, with a simulation hit rate of 86.3%, which is higher than his season average of 68.3%. This performance is also better than his recent five-game average of 40.0%, and his away game average of 57.9%. Given that he is playing away, the home/away comparison suggests a slightly lower probability compared to his season average, but the simulation still indicates a strong likelihood of success."
+    },
+    "8480074": {
+      "prop": null,
+      "synopsis": "No prop is clear for Alexandre Texier. The simulations average 0.22 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482775": {
+      "prop": null,
+      "synopsis": "No prop is clear for Oliver Kapanen. The simulations average 0.56 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481618": {
+      "prop": null,
+      "synopsis": "No prop is clear for Alex Newhook. The simulations average 0.5 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476981": {
+      "prop": null,
+      "synopsis": "No prop is clear for Josh Anderson. The simulations average 0.21 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8475184": {
+      "prop": "2+ shots",
+      "synopsis": "Chris Kreider has a simulation hit rate of 51.0% for 2+ shots on goal, which is higher than his season hit rate of 26.1% and his last five games hit rate of 40.0%. Given the strong simulation support and the fact that he is away tonight, the line is supported."
+    },
+    "8478133": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jake Evans. The simulations average 0.18 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476479": {
+      "prop": null,
+      "synopsis": "No prop is clear for Phillip Danault. The simulations average 0.41 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8484403": {
+      "prop": null,
+      "synopsis": "No prop is clear for Florian Xhekaj. The simulations average 0.14 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8483424": {
+      "prop": null,
+      "synopsis": "No prop is clear for Owen Beck. The simulations average 0.24 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476875": {
+      "prop": null,
+      "synopsis": "No prop is clear for Mike Matheson. The simulations average 0.58 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480865": {
+      "prop": "2+ shots",
+      "synopsis": "Noah Dobson has a simulation hit rate of 58.7% for 2+ shots on goal, which is lower than his season hit rate of 61.0%, but still supports the line. The venue hit rate of 52.6% is lower than his season hit rate, but the simulation hit rate is strong enough to justify the line. Tonight, as an away player, Dobson has a hit rate of 52.6%, which is lower than his season rate but still indicates a reasonable chance of success."
+    },
+    "8483686": {
+      "prop": null,
+      "synopsis": "No prop is clear for Adam Engstrom. The simulations average 0.11 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8483457": {
+      "prop": "1+ point",
+      "synopsis": "Lane Hutson has a simulation hit rate of 66.6% for 1+ point, which is higher than his season hit rate of 63.4%. Although his tonight home/away hit rate is lower, his versus tonight opponent hit rate is 100%, making this a strong choice."
+    },
+    "8482964": {
+      "prop": null,
+      "synopsis": "No prop is clear for Arber Xhekaj. The simulations average 0.11 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478851": {
+      "prop": null,
+      "synopsis": "No prop is clear for Alexandre Carrier. The simulations average 0.41 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8484170": {
+      "prop": "20+ saves",
+      "synopsis": "Jacob Fowler is expected to record 20+ saves tonight, with a simulation hit rate of 81.1%, which is higher than his season hit rate of 79.2%. Additionally, his away game hit rate of 100% is significantly higher than his overall season hit rate, supporting this line."
+    },
+    "8482201": {
+      "prop": null,
+      "synopsis": "No prop is clear for Gage Goncalves. The simulations average 0.38 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478010": {
+      "prop": "1+ point",
+      "synopsis": "Brayden Point has a simulation hit rate of 55.5% for 1+ point, which is higher than his season hit rate of 54.1%. Additionally, his home/away hit rate of 57.9% is also higher than his season hit rate, and he has a strong versus tonight's opponent hit rate of 100%. This supports the selection of the 1+ point prop."
+    },
+    "8477404": {
+      "prop": "2+ shots",
+      "synopsis": "Jake Guentzel has a 68.4% hit rate at home, which is higher than his season hit rate of 66.7%, and a 100% hit rate against the Montreal Canadiens. The simulation supports this line with a hit rate of 76.5%, making it a strong choice for tonight's game."
+    },
+    "8476878": {
+      "prop": null,
+      "synopsis": "No prop is clear for Zemgus Girgensons. The simulations average 0.33 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478519": {
+      "prop": "2+ shots",
+      "synopsis": "Anthony Cirelli is expected to have 2+ shots on goal, with a simulation hit rate of 54.6%, which is higher than his season hit rate of 40.6%. The home/away hit rate of 31.2% is lower than his season hit rate, but the simulation supports this line."
+    },
+    "8481624": {
+      "prop": "2+ shots",
+      "synopsis": "Ilya Mikheyev has a simulation hit rate of 55.9% for 2+ shots on goal, which is higher than his season hit rate of 45.0% and his last five games hit rate of 20.0%. The simulation also shows a higher hit rate of 55.0% when playing at home, which is consistent with his home game hit rate of 45.0%. Against the Montreal Canadiens, his hit rate is 100.0%, making this a strong choice for tonight's game."
+    },
+    "8483752": {
+      "prop": null,
+      "synopsis": "No prop is clear for Dominic James. The simulations average 0.21 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481720": {
+      "prop": null,
+      "synopsis": "No prop is clear for Nick Abruzzese. The simulations average 0.05 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481592": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jakob Pelletier. The simulations average 0.17 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482518": {
+      "prop": null,
+      "synopsis": "No prop is clear for Lucas Mercuri. The simulations average 0.3 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8477149": {
+      "prop": null,
+      "synopsis": "No prop is clear for Scott Sabourin. The simulations average 0.27 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8479705": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jeffrey Viel. The simulations average 0.51 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8474590": {
+      "prop": "2+ shots",
+      "synopsis": "John Carlson is expected to have 2+ shots on goal with a simulation hit rate of 71.7%, which is higher than his season hit rate of 62.5%. The simulation also shows a higher hit rate when compared to his last five games and the home/away venue, making this a strong choice for tonight's game."
+    },
+    "8482655": {
+      "prop": null,
+      "synopsis": "No prop is clear for J.J. Moser. The simulations average 0.52 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8474151": {
+      "prop": null,
+      "synopsis": "No prop is clear for Ryan McDonagh. The simulations average 0.37 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478416": {
+      "prop": null,
+      "synopsis": "No prop is clear for Erik Cernak. The simulations average 0.34 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481719": {
+      "prop": "2+ shots",
+      "synopsis": "Max Crozier has a simulation hit rate of 57.0% for 2+ shots on goal, which is higher than his season hit rate of 51.7%. Although the last five games show a lower hit rate of 20.0%, the simulation supports a higher line, making 2+ shots a strong choice for tonight's game."
+    },
+    "8475167": {
+      "prop": null,
+      "synopsis": "No prop is clear for Victor Hedman. The simulations average 0.55 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476883": {
+      "prop": "20+ saves",
+      "synopsis": "Andrei Vasilevskiy has a strong simulation hit rate of 83.9% for 20+ saves, which is higher than his season hit rate of 60.7%. Additionally, his home game hit rate of 64.3% supports this line, making 20+ saves a viable choice for tonight's game."
+    },
+    "8481656": {
+      "prop": "2+ shots",
+      "synopsis": "Aliaksei Protas has a 60.3% simulation hit rate for 2+ shots on goal, which is higher than his season hit rate of 56.8% and his last five games hit rate of 100%. The away hit rate of 58.8% is also higher than his season hit rate, and he is expected to perform well against the CBJ. Given these strong rates, 2+ shots is a solid choice for tonight's game."
+    },
+    "8476880": {
+      "prop": null,
+      "synopsis": "No prop is clear for Tom Wilson. The simulations average 0.47 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8479400": {
+      "prop": "1+ point",
+      "synopsis": "Pierre-Luc Dubois has a simulation hit rate of 58.8% for 1+ point, which is higher than his season hit rate of 50.0% and his last-five hit rate of 40.0%. Additionally, his tonight home/away hit rate of 56.2% is higher than his season hit rate, making this a strong choice for the away game."
+    },
+    "8484999": {
+      "prop": "1+ point",
+      "synopsis": "Ilya Protas is expected to score 1+ point against the Columbus Blue Jackets, with a simulation hit rate of 60.4%, which is significantly higher than his season hit rate of 51.4%. His last five games have shown a 100% hit rate for 1+ point, and the venue hit rate of 52.9% is also higher than his season average. Given these strong supporting rates, the line is well-justified."
+    },
+    "8477949": {
+      "prop": "3+ shots",
+      "synopsis": "Alex Tuch is expected to have 3+ shots on goal, with a simulation hit rate of 51.2%, which is higher than his season hit rate of 45.9%. His last five games show a strong 60.0% hit rate, and the simulation supports this trend, making 3+ shots a viable choice."
+    },
+    "8484186": {
+      "prop": "2+ shots",
+      "synopsis": "Ryan Leonard is expected to have at least 2 shots on goal, with a simulation hit rate of 72.8%, which is higher than his season hit rate of 94.6% and venue hit rate of 88.2%. This line is supported by his strong performance against the Columbus Blue Jackets, where he hit the line 100% of the time."
+    },
+    "8478440": {
+      "prop": null,
+      "synopsis": "No prop is clear for Dylan Strome. The simulations average 0.57 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478463": {
+      "prop": null,
+      "synopsis": "No prop is clear for Anthony Beauvillier. The simulations average 0.29 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8471214": {
+      "prop": null,
+      "synopsis": "No prop is clear for Alex Ovechkin. The simulations average 0.41 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8483491": {
+      "prop": null,
+      "synopsis": "No prop is clear for Ivan Miroshnichenko. The simulations average 0.23 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482088": {
+      "prop": null,
+      "synopsis": "No prop is clear for Justin Sourdif. The simulations average 0.37 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8479385": {
+      "prop": "2+ shots",
+      "synopsis": "Jordan Kyrou has a simulation hit rate of 52.8% for 2+ shots on goal, which is higher than his season hit rate of 36.0%. The last five games show a hit rate of 40.0%, and the away game hit rate is 30.0%, which is lower than his season hit rate. Given the strong simulation and last five games hit rates, 2+ shots is a viable prop choice for Jordan Kyrou tonight."
+    },
+    "8478911": {
+      "prop": null,
+      "synopsis": "No prop is clear for Matt Roy. The simulations average 0.46 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8479345": {
+      "prop": "2+ shots",
+      "synopsis": "Jakob Chychrun is expected to have 2+ shots on goal tonight, with a simulation hit rate of 59.7%, which is higher than his season hit rate of 80.8% and his away game hit rate of 90.0%. This line is supported by the venue hit rate, making it a strong choice."
+    },
+    "8480873": {
+      "prop": null,
+      "synopsis": "No prop is clear for Rasmus Sandin. The simulations average 0.4 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480796": {
+      "prop": null,
+      "synopsis": "No prop is clear for Martin Feh\u00e9rv\u00e1ry. The simulations average 0.4 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8484873": {
+      "prop": "1+ assist",
+      "synopsis": "Cole Hutson has a 47.1% hit rate for 1+ assist when playing away, which is higher than his season hit rate of 43.2%. Additionally, his last five games show a hit rate of 60.0%, and the simulation supports this with a 45.2% hit rate, making it a strong choice for tonight's game."
+    },
+    "8479576": {
+      "prop": null,
+      "synopsis": "No prop is clear for Vincent Desharnais. The simulations average 0.3 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8479292": {
+      "prop": "20+ saves",
+      "synopsis": "Charlie Lindgren has a simulation hit rate of 84.1% for 20+ saves, which is higher than his season hit rate of 50.0%, and his tonight home/away hit rate of 66.7% is also higher than the season rate. Given these strong hit rates, 20+ saves is a viable prop bet for Lindgren tonight."
+    },
+    "8482720": {
+      "prop": "1+ point",
+      "synopsis": "Matthew Knies has a strong simulation hit rate of 60.3% for 1+ point, which is higher than his season hit rate of 48.7%. His home game hit rate of 42.9% is lower than his season average, but the simulation supports this line with a higher rate compared to the season. Additionally, his performance against the Washington Capitals in the last five games shows an 80.0% hit rate, further backing this line."
+    },
+    "8482660": {
+      "prop": "1+ point",
+      "synopsis": "Kent Johnson has a 53.6% simulation hit rate for 1+ point, which is lower than his season hit rate of 66.7%, but still supports the line. His last five games show an 80.0% hit rate, which is strong, and he is playing at home, where he has a 57.1% hit rate. Given these factors, the 1+ point line is supported by the simulations."
+    },
+    "8483432": {
+      "prop": null,
+      "synopsis": "No prop is clear for Luca Del Bel Belluz. The simulations average 0.68 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8477501": {
+      "prop": "1+ point",
+      "synopsis": "Valeri Nichushkin is the clearest prop at 1+ point. The simulations average 0.97 points. The season hit rate for that prop is 0.487, and the last-five hit rate is 0.8."
+    },
+    "8475745": {
+      "prop": "1+ point",
+      "synopsis": "Charlie Coyle has a simulation hit rate of 58.6% for 1+ point, which is higher than his season hit rate of 48.7%. Although the venue hit rate is lower than the season hit rate, the simulation supports this line, making it a strong choice for tonight's game."
+    },
+    "8484166": {
+      "prop": "2+ shots",
+      "synopsis": "Adam Fantilli has a simulation hit rate of 66.0% for 2+ shots on goal, which is higher than his season hit rate of 77.8% and his home/away hit rate of 89.5%. This line is supported by the simulation and venue hit rates."
+    },
+    "8477497": {
+      "prop": "2+ shots",
+      "synopsis": "Sean Monahan has a 54.8% simulation hit rate for 2+ shots on goal, which is higher than his season hit rate of 32.4%. Although the last five games show a 60.0% hit rate, the home/away hit rate is lower at 30.0%, but still supports the line. Given the simulation and season hit rates, the 2+ shots line is supported."
+    },
+    "8482705": {
+      "prop": null,
+      "synopsis": "No prop is clear for Cole Sillinger. The simulations average 0.46 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478856": {
+      "prop": null,
+      "synopsis": "No prop is clear for Conor Garland. The simulations average 0.5 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482451": {
+      "prop": null,
+      "synopsis": "No prop is clear for Mikael Pyyhtia. The simulations average 0.21 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480806": {
+      "prop": null,
+      "synopsis": "No prop is clear for Isac Lundestr\u00f6m. The simulations average 0.37 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8485469": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jack Williams. The simulations average 0.25 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476923": {
+      "prop": null,
+      "synopsis": "No prop is clear for Damon Severson. The simulations average 0.6 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478460": {
+      "prop": "2+ shots",
+      "synopsis": "Zach Werenski is expected to have 2+ shots on goal, with a simulation hit rate of 86.0%, which is higher than his season hit rate of 76.9% and his last five games hit rate of 80.0%. This line is supported by both the simulation and his recent performance."
+    },
+    "8483485": {
+      "prop": null,
+      "synopsis": "No prop is clear for Denton Mateychuk. The simulations average 0.62 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478500": {
+      "prop": null,
+      "synopsis": "No prop is clear for Ivan Provorov. The simulations average 0.44 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8475790": {
+      "prop": null,
+      "synopsis": "No prop is clear for Erik Gudbranson. The simulations average 0.09 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8479371": {
+      "prop": null,
+      "synopsis": "No prop is clear for Dante Fabbro. The simulations average 0.34 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8475660": {
+      "prop": "20+ saves",
+      "synopsis": "Cam Talbot has a simulation hit rate of 87.7% for 20+ saves, which is higher than his season hit rate of 76.2%. Additionally, his home game hit rate of 66.7% supports this line, making it a strong choice for tonight's game."
+    },
+    "8482089": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jake Neighbours. The simulations average 0.33 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480023": {
+      "prop": "2+ shots",
+      "synopsis": "Robert Thomas has a simulation hit rate of 53.1% for 2+ shots on goal, which is higher than his season hit rate of 48.7% and his last five games hit rate of 80.0%. Additionally, his away game hit rate of 57.9% is also higher than his season hit rate, making this a strong choice for tonight's game."
+    },
+    "8483516": {
+      "prop": "2+ shots",
+      "synopsis": "Jimmy Snuggerud is expected to have a high chance of recording 2+ shots on goal tonight, with a simulation hit rate of 74.4%, which is higher than his season hit rate of 73.7% and significantly better when playing away from home, hitting 84.2% of the time."
+    },
+    "8482745": {
+      "prop": "2+ shots",
+      "synopsis": "Mason McTavish has a 75.0% hit rate for 2+ shots on goal when playing away, which is higher than his season average of 56.1%. The simulation supports this line with a 57.2% hit rate, making it a strong choice."
+    },
+    "8481013": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jonatan Berggren. The simulations average 0.4 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481580": {
+      "prop": null,
+      "synopsis": "No prop is clear for Connor McMichael. The simulations average 0.49 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482077": {
+      "prop": "2+ shots",
+      "synopsis": "Dylan Holloway is expected to have 2+ shots on goal, with a simulation hit rate of 65.7%, which is higher than his season hit rate of 63.4%. The simulation also shows a strong 100% hit rate against tonight's opponent, supporting this line."
+    },
+    "8483463": {
+      "prop": null,
+      "synopsis": "No prop is clear for Aleksanteri Kaskimaki. The simulations average 0.34 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8477402": {
+      "prop": null,
+      "synopsis": "No prop is clear for Pavel Buchnevich. The simulations average 0.67 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480459": {
+      "prop": null,
+      "synopsis": "No prop is clear for Pius Suter. The simulations average 0.4 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480281": {
+      "prop": null,
+      "synopsis": "No prop is clear for Alexey Toropchenko. The simulations average 0.38 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8484230": {
+      "prop": null,
+      "synopsis": "No prop is clear for Otto Stenberg. The simulations average 0.35 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476892": {
+      "prop": null,
+      "synopsis": "No prop is clear for Colton Parayko. The simulations average 0.32 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481598": {
+      "prop": "2+ shots",
+      "synopsis": "Philip Broberg has a 50.0% simulation hit rate for 2+ shots on goal, which is lower than his season hit rate of 51.2%, but matches the venue hit rate of 50.0%. Given the strong 100.0% hit rate against tonight's opponent, this line is supported."
+    },
+    "8482111": {
+      "prop": null,
+      "synopsis": "No prop is clear for Justin Barron. The simulations average 0.33 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482733": {
+      "prop": null,
+      "synopsis": "No prop is clear for Logan Mailloux. The simulations average 0.28 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8475764": {
+      "prop": null,
+      "synopsis": "No prop is clear for Cam Fowler. The simulations average 0.35 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478443": {
+      "prop": null,
+      "synopsis": "No prop is clear for Brandon Carlo. The simulations average 0.19 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480981": {
+      "prop": "20+ saves",
+      "synopsis": "Joel Hofer has a simulation hit rate of 93.0% for 20+ saves, which is higher than his season hit rate of 86.7% and his last five games hit rate of 80.0%. Additionally, his away game hit rate of 87.5% is higher than his season hit rate, supporting the line. Given the strong simulation and venue hit rates, 20+ saves is a viable prop bet for Joel Hofer tonight."
+    },
+    "8484803": {
+      "prop": "2+ shots",
+      "synopsis": "Trevor Connelly has a simulation hit rate of 66.1% for 2+ shots on goal, which is higher than his season hit rate of 58.5% and his last five games hit rate of 60.0%. Additionally, his home/away hit rate of 70.0% is also higher than his season hit rate, making this a strong choice for tonight's game."
+    },
+    "8478403": {
+      "prop": "2+ shots",
+      "synopsis": "Jack Eichel is expected to have 2+ shots on goal, with a simulation hit rate of 85.2%, which is higher than his season hit rate of 73.2%. The simulation also shows a higher hit rate when he plays at home, aligning with the 65.0% home hit rate. Given the strong simulation support and the higher hit rate compared to his season average, this line is well-supported."
+    },
+    "8478483": {
+      "prop": "1+ point",
+      "synopsis": "Mitch Marner is the clearest prop at 1+ point. The simulations average 1.05 points. The season hit rate for that prop is 0.821, and the last-five hit rate is 1.0."
+    },
+    "8475913": {
+      "prop": "2+ shots",
+      "synopsis": "Mark Stone has a simulation hit rate of 68.5% for 2+ shots on goal, which is higher than his season hit rate of 51.4%. His home game hit rate of 41.2% is lower than his season average, but the simulation supports this line with a high hit rate. Against the St. Louis Blues, he has a 100% hit rate, making this an attractive prop bet."
+    },
+    "8476448": {
+      "prop": "2+ shots",
+      "synopsis": "William Karlsson has a strong simulation hit rate of 62.6% for 2+ shots on goal, which is higher than his season hit rate of 53.7% and his last five games hit rate of 80.0%. The simulation and venue hit rates support this line, making it a solid choice for tonight's game."
+    },
+    "8477964": {
+      "prop": null,
+      "synopsis": "No prop is clear for Ivan Barbashev. The simulations average 0.59 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8483890": {
+      "prop": null,
+      "synopsis": "No prop is clear for Braeden Bowman. The simulations average 0.47 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481534": {
+      "prop": null,
+      "synopsis": "No prop is clear for Raphael Lavoie. The simulations average 0.38 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476881": {
+      "prop": "2+ shots",
+      "synopsis": "Tomas Hertl has a 70.0% hit rate at home, which is higher than his season average of 65.9%, and the simulation supports this with a 67.2% hit rate. Against the St. Louis Blues, he has a 100.0% hit rate, making this a strong choice for 2+ shots on goal."
+    },
+    "8480007": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jonas Rondbjerg. The simulations average 0.23 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8483553": {
+      "prop": null,
+      "synopsis": "No prop is clear for Marc Gatcomb. The simulations average 0.2 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8475343": {
+      "prop": null,
+      "synopsis": "No prop is clear for Nic Dowd. The simulations average 0.24 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8477447": {
+      "prop": "2+ shots",
+      "synopsis": "Shea Theodore has a simulation hit rate of 58.1% for 2+ shots on goal, which is higher than his season hit rate of 51.2% and his last five games hit rate of 60.0%. Tonight, as a home player, his hit rate is 45.0%, which is lower than his season average but still supports the 2+ shots line."
+    },
+    "8475188": {
+      "prop": null,
+      "synopsis": "No prop is clear for Brayden McNabb. The simulations average 0.25 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478468": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jeremy Lauzon. The simulations average 0.36 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478396": {
+      "prop": null,
+      "synopsis": "No prop is clear for Noah Hanifin. The simulations average 0.16 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8479639": {
+      "prop": null,
+      "synopsis": "No prop is clear for Dylan Coghlan. The simulations average 0.2 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478450": {
+      "prop": null,
+      "synopsis": "No prop is clear for Parker Wotherspoon. The simulations average 0.13 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8479394": {
+      "prop": "20+ saves",
+      "synopsis": "Carter Hart has a simulation hit rate of 75.9% for 20+ saves, which is higher than his season hit rate of 71.4%. Although the home/away hit rate is lower, the simulation performance strongly supports this line."
+    },
+    "8477492": {
+      "prop": "2+ shots",
+      "synopsis": "Nathan MacKinnon has a simulation hit rate of 87.8% for 2+ shots on goal, which is higher than his season hit rate of 82.6%. Although the simulation hit rate is slightly lower when playing away, it still supports a line of 2+ shots on goal."
+    },
+    "8480039": {
+      "prop": "2+ shots",
+      "synopsis": "Martin Necas has a simulation hit rate of 70.3% for 2+ shots on goal, which is higher than his season hit rate of 73.5% and his last five games hit rate of 40.0%. Tonight, as an away player, his hit rate is 75.0%, which is higher than his season hit rate. Against the Utah Golden Kings, he has a perfect 100.0% simulation hit rate, making this a strong choice for the prop bet."
+    },
+    "8477476": {
+      "prop": "2+ shots",
+      "synopsis": "Artturi Lehkonen has a 78.9% hit rate for 2+ shots on goal when playing away, which is higher than his season average of 76.3%. The simulation supports this line with a 60.9% hit rate, making it a strong choice."
+    },
+    "8486171": {
+      "prop": "2+ shots",
+      "synopsis": "T.J. Hughes is expected to have 2+ shots on goal, with a simulation hit rate of 55.7%, which is lower than his season hit rate of 65.8%, but still supports the line. The away hit rate of 52.6% is lower than his season hit rate, but the last five games show a 100% hit rate, indicating strong recent performance."
+    },
+    "8476455": {
+      "prop": "2+ shots",
+      "synopsis": "Gabriel Landeskog has a simulation hit rate of 63.3% for 2+ shots on goal, which is higher than his season hit rate of 42.1% and his last five games hit rate of 80.0%. The away game hit rate of 47.4% is also higher than his season hit rate, supporting the 2+ shots line."
+    },
+    "8475754": {
+      "prop": "2+ shots",
+      "synopsis": "Brock Nelson has a simulation hit rate of 64.6% for 2+ shots on goal, which is higher than his season hit rate of 63.2%. Despite the lower home/away hit rate of 52.6%, the simulation supports this line, making it a strong choice for tonight's game against the Utah Golden State Warriors."
+    },
+    "8475768": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jaden Schwartz. The simulations average 0.38 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480448": {
+      "prop": null,
+      "synopsis": "No prop is clear for Parker Kelly. The simulations average 0.27 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8475172": {
+      "prop": "2+ shots",
+      "synopsis": "Nazem Kadri is the clearest prop at 2+ shots. The simulations average 2.5 shots on goal. The season hit rate for that prop is 0.763, and the last-five hit rate is 0.8."
+    },
+    "8481186": {
+      "prop": null,
+      "synopsis": "No prop is clear for Logan O'Connor. The simulations average 0.32 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482742": {
+      "prop": null,
+      "synopsis": "No prop is clear for Zachary L'Heureux. The simulations average 0.1 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478462": {
+      "prop": null,
+      "synopsis": "No prop is clear for Nicolas Roy. The simulations average 0.35 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476967": {
+      "prop": null,
+      "synopsis": "No prop is clear for Brett Kulak. The simulations average 0.35 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480069": {
+      "prop": "1+ point",
+      "synopsis": "Cale Makar has a strong simulation hit rate of 71.7% for 1+ point, which is higher than his season hit rate of 64.7%. Additionally, his last five games show a 100% hit rate, and the venue hit rate is 62.5%, which is lower than his season rate but still supports the line. Given the high simulation hit rate and the strong performance in recent games, 1+ point is a solid choice for Cale Makar tonight."
+    },
+    "8484258": {
+      "prop": "2+ shots",
+      "synopsis": "Sam Malinski has a 61.1% hit rate for 2+ shots on goal when playing away, which is higher than his season average of 51.4%. The simulation supports this line with a 58.8% hit rate, making it a strong choice."
+    },
+    "8478038": {
+      "prop": null,
+      "synopsis": "No prop is clear for Devon Toews. The simulations average 0.2 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476312": {
+      "prop": null,
+      "synopsis": "No prop is clear for Josh Manson. The simulations average 0.14 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8470613": {
+      "prop": null,
+      "synopsis": "No prop is clear for Brent Burns. The simulations average 0.44 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8475809": {
+      "prop": "20+ saves",
+      "synopsis": "Scott Wedgewood has a simulation hit rate of 90.5% for 20+ saves, which is significantly higher than his season hit rate of 78.6%. Additionally, his away game hit rate of 75% is lower than his season average, but still supports the higher line."
+    },
+    "8479343": {
+      "prop": "1+ point",
+      "synopsis": "Clayton Keller is expected to score 1+ points tonight, with a simulation hit rate of 65.9%, which is higher than his season hit rate of 67.5% and his home/away hit rate of 75.0%. His performance against this opponent is exceptionally strong, with a hit rate of 100.0%."
+    },
+    "8478474": {
+      "prop": null,
+      "synopsis": "No prop is clear for Lawson Crouse. The simulations average 0.14 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8477951": {
+      "prop": "2+ shots",
+      "synopsis": "Nick Schmaltz has a simulation hit rate of 72.7% for 2+ shots on goal, which is higher than his season hit rate of 64.3% and his home/away hit rate of 70.0%. Additionally, his performance against the Colorado Avalanche is exceptional, with a hit rate of 100.0%, making this a strong choice for tonight's game."
+    },
+    "8479977": {
+      "prop": null,
+      "synopsis": "No prop is clear for Kailer Yamamoto. The simulations average 0.27 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482699": {
+      "prop": "2+ shots",
+      "synopsis": "Dylan Guenther is expected to have 2+ shots on goal with a simulation hit rate of 81.6%, which is higher than his season hit rate of 74.3% and his home/away hit rate of 91.7%. This line is strongly supported by the simulations and his recent performance."
+    },
+    "8483431": {
+      "prop": "1+ point",
+      "synopsis": "Logan Cooley is the clearest prop at 1+ point. The simulations average 1.1 points. The season hit rate for that prop is 0.722, and the last-five hit rate is 0.6."
+    },
+    "8485594": {
+      "prop": "2+ shots",
+      "synopsis": "Yegor Borikov has a 50.0% simulation hit rate for 2+ shots on goal, which is equal to his season hit rate of 50.0%. The last five games show a 60.0% hit rate, and the home/away hit rate is also 50.0%, supporting this line."
+    },
+    "8475314": {
+      "prop": "2+ shots",
+      "synopsis": "Anders Lee has a 57.2% simulation hit rate for 2+ shots on goal, which is higher than his season hit rate of 46.3% and his last five games hit rate of 40.0%. His home/away hit rate of 52.9% is also higher than his season hit rate, making the 2+ shots line a strong choice for tonight's game."
+    },
+    "8476389": {
+      "prop": "1+ assist",
+      "synopsis": "Vincent Trocheck has a 1+ assist prop with a simulation hit rate of 40.5%, which is higher than his season hit rate of 29.3%. The simulation also shows a higher hit rate of 29.4% when playing at home, compared to his season average. Against the Colorado Avalanche, his hit rate is even higher at 50.0%, making this a strong choice for tonight's game."
+    },
+    "8480849": {
+      "prop": null,
+      "synopsis": "No prop is clear for Barrett Hayton. The simulations average 0.3 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478831": {
+      "prop": null,
+      "synopsis": "No prop is clear for Kevin Stenlund. The simulations average 0.18 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480855": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jack McBain. The simulations average 0.37 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8479410": {
+      "prop": "2+ shots",
+      "synopsis": "Mikhail Sergachev has a 69.2% hit rate at home, which is lower than his season average of 75.8%, but still supports the 2+ shots line. The simulation hit rate of 52.1% is lower than his season rate, but the home game simulation supports the line better."
+    },
+    "8477346": {
+      "prop": null,
+      "synopsis": "No prop is clear for MacKenzie Weegar. The simulations average 0.49 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478507": {
+      "prop": null,
+      "synopsis": "No prop is clear for John Marino. The simulations average 0.3 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8477220": {
+      "prop": null,
+      "synopsis": "No prop is clear for Nate Schmidt. The simulations average 0.44 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8484386": {
+      "prop": null,
+      "synopsis": "No prop is clear for Dmitri Simashev. The simulations average 0.16 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8479369": {
+      "prop": null,
+      "synopsis": "No prop is clear for Andrew Peeke. The simulations average 0.4 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478872": {
+      "prop": "20+ saves",
+      "synopsis": "Karel Vejmelka has a simulation hit rate of 96.9% for 20+ saves, which is significantly higher than his season hit rate of 62.1% and his last five games hit rate of 60.0%. Additionally, his home/away hit rate of 69.2% is also higher than his season hit rate, supporting the choice of this line."
+    },
+    "8486025": {
+      "prop": null,
+      "synopsis": "No prop is clear for Viggo Bj\u00f6rck. The simulations average 0.46 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476460": {
+      "prop": "2+ shots",
+      "synopsis": "Mark Scheifele has a 65.8% simulation hit rate for 2+ shots on goal, which is lower than his season hit rate of 70.7%, but the last five games show an 80.0% hit rate. Given the strong recent performance and the venue hit rate of 66.7%, the 2+ shots line is supported."
+    },
+    "8478398": {
+      "prop": "3+ shots",
+      "synopsis": "Kyle Connor is expected to have 3+ shots on goal tonight, with a simulation hit rate of 77.3%, which is higher than his season hit rate of 70.7% and his last five games hit rate of 80.0%. This line is supported by both the simulation and venue hit rates."
+    },
+    "8482110": {
+      "prop": null,
+      "synopsis": "No prop is clear for Dawson Mercer. The simulations average 0.45 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482149": {
+      "prop": "2+ shots",
+      "synopsis": "Cole Perfetti is the clearest prop at 2+ shots. The simulations average 2.3 shots on goal. The season hit rate for that prop is 0.707, and the last-five hit rate is 0.8."
+    },
+    "8480289": {
+      "prop": "2+ shots",
+      "synopsis": "Morgan Barron has a simulation hit rate of 58.9% for 2+ shots on goal, which is higher than his season hit rate of 48.8%. Additionally, his last five games show a hit rate of 60.0%, and while the away hit rate is lower, the simulation strongly supports this line."
+    },
+    "8476392": {
+      "prop": null,
+      "synopsis": "No prop is clear for Adam Lowry. The simulations average 0.18 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482765": {
+      "prop": null,
+      "synopsis": "No prop is clear for Isak Rosen. The simulations average 0.21 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480113": {
+      "prop": null,
+      "synopsis": "No prop is clear for Alex Iafallo. The simulations average 0.44 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476480": {
+      "prop": null,
+      "synopsis": "No prop is clear for Vladislav Namestnikov. The simulations average 0.29 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8479393": {
+      "prop": null,
+      "synopsis": "No prop is clear for Noah Gregor. The simulations average 0.17 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8483510": {
+      "prop": null,
+      "synopsis": "No prop is clear for Elias Salomonsson. The simulations average 0.39 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8477504": {
+      "prop": "1+ point",
+      "synopsis": "Josh Morrissey has a simulation hit rate of 50.2% for 1+ point, which is higher than his season hit rate of 46.2% and his tonight home/away hit rate of 53.8%. This line is supported by the simulations and his recent performance."
+    },
+    "8480049": {
+      "prop": null,
+      "synopsis": "No prop is clear for Dylan Samberg. The simulations average 0.47 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480145": {
+      "prop": "2+ shots",
+      "synopsis": "Neal Pionk has a simulation hit rate of 50.1% for 2+ shots on goal, which is higher than his season hit rate of 53.7% and his last five games hit rate of 60.0%. Given that he is playing away tonight, his hit rate of 71.4% is significantly higher than his season average, making the '2+ shots' prop a strong choice."
+    },
+    "8479983": {
+      "prop": null,
+      "synopsis": "No prop is clear for Mario Ferraro. The simulations average 0.42 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476331": {
+      "prop": null,
+      "synopsis": "No prop is clear for Dylan DeMelo. The simulations average 0.1 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8479973": {
+      "prop": "20+ saves",
+      "synopsis": "Stuart Skinner is expected to make at least 20 saves, with a simulation hit rate of 89.2%, which is significantly higher than his season hit rate of 64.3% and his last five games hit rate of 60.0%. Tonight, as an away player, his hit rate is even higher at 73.3%, making this a strong choice."
+    },
+    "8484860": {
+      "prop": "1+ point",
+      "synopsis": "Matvei Gridin is expected to score 1+ points tonight, with a simulation hit rate of 57.6%, which is higher than his season hit rate of 45.0% and his home/away hit rate of 55.6%. This line is supported by the simulations and his recent performance."
+    },
+    "8481028": {
+      "prop": null,
+      "synopsis": "No prop is clear for Martin Pospisil. The simulations average 0.38 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476456": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jonathan Huberdeau. The simulations average 0.53 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8474150": {
+      "prop": "2+ shots",
+      "synopsis": "Mikael Backlund has a simulation hit rate of 71.1% for 2+ shots on goal, which is lower than his season hit rate of 73.7% but still supports a line. The home/away hit rate of 62.5% is lower than his season rate, but the last five games show a higher hit rate of 80.0%. Given the simulation hit rate is above 70%, this line is chosen."
+    },
+    "8482679": {
+      "prop": "2+ shots",
+      "synopsis": "Matt Coronato is the clearest prop at 2+ shots. The simulations average 2.5 shots on goal. The season hit rate for that prop is 0.725, and the last-five hit rate is 0.8."
+    },
+    "8481068": {
+      "prop": null,
+      "synopsis": "No prop is clear for Yegor Sharangovich. The simulations average 0.28 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8484234": {
+      "prop": null,
+      "synopsis": "No prop is clear for Aydar Suniev. The simulations average 0.35 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480028": {
+      "prop": null,
+      "synopsis": "No prop is clear for Morgan Frost. The simulations average 0.65 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480797": {
+      "prop": "2+ shots",
+      "synopsis": "Joel Farabee has a simulation hit rate of 65.1% for 2+ shots on goal, which is higher than his season hit rate of 72.5% and his home/away hit rate of 77.8%. This line is supported by the simulation and venue hit rates, making it a strong choice for tonight's game."
+    },
+    "8483609": {
+      "prop": null,
+      "synopsis": "No prop is clear for Adam Klapka. The simulations average 0.33 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8484154": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jonathan Castagna. The simulations average 0.21 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476458": {
+      "prop": null,
+      "synopsis": "No prop is clear for Ryan Strome. The simulations average 0.32 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8483495": {
+      "prop": null,
+      "synopsis": "No prop is clear for Simon Nemec. The simulations average 0.69 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8478136": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jake Middleton. The simulations average 0.42 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480727": {
+      "prop": null,
+      "synopsis": "No prop is clear for Zach Whitecloud. The simulations average 0.26 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8477810": {
+      "prop": null,
+      "synopsis": "No prop is clear for Joel Hanley. The simulations average 0.09 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8484768": {
+      "prop": null,
+      "synopsis": "No prop is clear for Zayne Parekh. The simulations average 0.36 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482165": {
+      "prop": null,
+      "synopsis": "No prop is clear for Yan Kuznetsov. The simulations average 0.18 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481692": {
+      "prop": "20+ saves",
+      "synopsis": "Dustin Wolf has a simulation hit rate of 82.4% for 20+ saves, which is lower than his season hit rate of 84.0%, but still supports the line. The home/away hit rate of 70.0% is lower than his season hit rate, but the simulation hit rate is strong enough to justify the line. Given the simulation and season hit rates, 20+ saves is a reasonable choice for tonight."
+    },
+    "8482109": {
+      "prop": "2+ shots",
+      "synopsis": "Alexis Lafreni\u00e8re has a simulation hit rate of 66.3% for 2+ shots on goal, which is higher than his season hit rate of 65.0%. Although the last five games show a lower hit rate of 60.0%, the away game hit rate of 52.6% supports this line, making it a reasonable choice for tonight's game."
+    },
+    "8484210": {
+      "prop": "2+ shots",
+      "synopsis": "Gabe Perreault is expected to have 2+ shots on goal tonight, with a simulation hit rate of 57.5%, which is higher than his season hit rate of 57.1% and his last five games hit rate of 60.0%. This line is supported by both the simulation and his recent performance."
+    },
+    "8476459": {
+      "prop": "2+ shots",
+      "synopsis": "Mika Zibanejad is the clearest prop at 2+ shots. The simulations average 2.9 shots on goal. The season hit rate for that prop is 0.615, and the last-five hit rate is 0.8."
+    },
+    "8481789": {
+      "prop": null,
+      "synopsis": "No prop is clear for Tye Kartye. The simulations average 0.38 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481604": {
+      "prop": "2+ shots",
+      "synopsis": "Pavel Dorofeyev is expected to have 2+ shots on goal tonight, with a simulation hit rate of 65.6%, which is higher than his season hit rate of 80.8% and his last five games hit rate of 80.0%, especially given the 92.3% hit rate when playing away. This line is supported by the venue and simulation hit rates."
+    },
+    "8476468": {
+      "prop": "2+ shots",
+      "synopsis": "J.T. Miller is the clearest prop at 2+ shots. The simulations average 2.1 shots on goal. The season hit rate for that prop is 0.625, and the last-five hit rate is 0.6."
+    },
+    "8482157": {
+      "prop": "2+ shots",
+      "synopsis": "Will Cuylle is expected to have 2+ shots on goal, with a simulation hit rate of 55.5%, which is lower than his season hit rate of 67.5% and his last five games hit rate of 80.0%. Given the lower rates, but considering his away performance, this line is still within the acceptable range."
+    },
+    "8475765": {
+      "prop": null,
+      "synopsis": "No prop is clear for Vladimir Tarasenko. The simulations average 0.41 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480802": {
+      "prop": null,
+      "synopsis": "No prop is clear for Ryan McLeod. The simulations average 0.37 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8484136": {
+      "prop": null,
+      "synopsis": "No prop is clear for Max Sasson. The simulations average 0.09 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8483690": {
+      "prop": null,
+      "synopsis": "No prop is clear for Noah Laba. The simulations average 0.12 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482877": {
+      "prop": null,
+      "synopsis": "No prop is clear for Jaroslav Chmelar. The simulations average 0.12 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8479323": {
+      "prop": "2+ shots",
+      "synopsis": "Adam Fox has a simulation hit rate of 54.2% for 2+ shots on goal, which is higher than his season hit rate of 43.6%. Although the last five games show a lower hit rate of 20.0%, the simulation supports this line, making it a strong choice for tonight's game."
+    },
+    "8478882": {
+      "prop": null,
+      "synopsis": "No prop is clear for Vladislav Gavrikov. The simulations average 0.38 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8482666": {
+      "prop": null,
+      "synopsis": "No prop is clear for Scott Morrow. The simulations average 0.27 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8477969": {
+      "prop": null,
+      "synopsis": "No prop is clear for Marcus Pettersson. The simulations average 0.24 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481525": {
+      "prop": null,
+      "synopsis": "No prop is clear for Matthew Robertson. The simulations average 0.22 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480434": {
+      "prop": null,
+      "synopsis": "No prop is clear for Sean Durzi. The simulations average 0.36 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476914": {
+      "prop": "20+ saves",
+      "synopsis": "Joonas Korpisalo is the clearest prop at 20+ saves. The simulations average 24.2 saves. The season hit rate for that prop is 0.846, and the last-five hit rate is 0.6."
+    },
+    "8484829": {
+      "prop": "1+ point",
+      "synopsis": "Justin Hryckowian has a strong simulation hit rate of 63.1% for 1+ point, which is higher than his season hit rate of 28.9% and his home/away hit rate of 35.0%. This line is supported by both the simulation and his recent performance, making it a strong choice for tonight's game."
+    },
+    "8482740": {
+      "prop": "1+ point",
+      "synopsis": "Wyatt Johnston is expected to score 1+ points with a 71.7% simulation hit rate, which is slightly lower than his season average but still supports a line. His last five games show a 100% hit rate, and he performs well at home with a 63.2% hit rate."
+    },
+    "8473994": {
+      "prop": "2+ shots",
+      "synopsis": "Jamie Benn has a simulation hit rate of 60.2% for 2+ shots on goal, which is higher than his season hit rate of 44.7% and his last five games hit rate of 80.0%. Tonight, as a home player, his hit rate is 50.0%, which is higher than his season hit rate."
+    },
+    "8484938": {
+      "prop": "2+ shots",
+      "synopsis": "Arttu Hyry is expected to have 2+ shots on goal, with a simulation hit rate of 65.7%, which is higher than his season hit rate of 52.6% and his last five games hit rate of 60.0%. This line is supported by the simulation and venue hit rates, making it a strong choice for tonight's game."
+    },
+    "8478449": {
+      "prop": "1+ point",
+      "synopsis": "Roope Hintz has a simulation hit rate of 57.7% for 1+ point, which is higher than his season hit rate of 50.0% and his home/away hit rate of 60.0%. This line is supported by the simulation and venue hit rates, making it a strong choice for tonight's game."
+    },
+    "8481641": {
+      "prop": null,
+      "synopsis": "No prop is clear for Joel Kiviranta. The simulations average 0.14 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8474102": {
+      "prop": null,
+      "synopsis": "No prop is clear for David Perron. The simulations average 0.19 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480840": {
+      "prop": null,
+      "synopsis": "No prop is clear for Oskar B\u00e4ck. The simulations average 0.29 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8479351": {
+      "prop": null,
+      "synopsis": "No prop is clear for Sam Steel. The simulations average 0.43 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8483514": {
+      "prop": null,
+      "synopsis": "No prop is clear for Matthew Seminoff. The simulations average 0.19 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476278": {
+      "prop": null,
+      "synopsis": "No prop is clear for Colin Blackwell. The simulations average 0.52 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8476902": {
+      "prop": null,
+      "synopsis": "No prop is clear for Esa Lindell. The simulations average 0.29 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8480036": {
+      "prop": "1+ point",
+      "synopsis": "Miro Heiskanen is projected to have a 50.2% chance of scoring 1+ point based on the simulation, which is higher than his season hit rate of 48.5%. Additionally, his home game hit rate of 50.0% supports this line, making it a strong choice for tonight's game."
+    },
+    "8480878": {
+      "prop": null,
+      "synopsis": "No prop is clear for Nils Lundkvist. The simulations average 0.44 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8481581": {
+      "prop": "2+ shots",
+      "synopsis": "Thomas Harley has a simulation hit rate of 60.0% for 2+ shots on goal, which is higher than his season hit rate of 52.6% and his home/away hit rate of 55.0%. This line is supported by the simulation and venue hit rates, making it a strong choice."
+    },
+    "8474574": {
+      "prop": null,
+      "synopsis": "No prop is clear for Tyler Myers. The simulations average 0.31 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8483425": {
+      "prop": null,
+      "synopsis": "No prop is clear for Lian Bichsel. The simulations average 0.42 points, and the season and last-five hit rates do not support a single prop."
+    },
+    "8479979": {
+      "prop": "20+ saves",
+      "synopsis": "Jake Oettinger has a simulation hit rate of 76.4% for 20+ saves, which is higher than his season hit rate of 63.3%. Although his home/away hit rate is lower than his season rate, the simulation strongly supports this line."
+    }
+  }
+}
